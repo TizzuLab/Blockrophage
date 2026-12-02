@@ -87,6 +87,7 @@ and the analysis code.
 - Code: R scripts
   - `code/00_setup.R`
   - `code/elisa/elisa_standard_curve.R`
+  - `code/flow/panel_spectra.R`
   - `code/scrnaseq/01_load_and_qc.R`
   - `code/scrnaseq/02_cluster.R`
   - `code/scrnaseq/03_markers.R`
@@ -1145,7 +1146,7 @@ the photograph of each condition on Wednesday morning.
 | | |
 |---|---|
 | ID | C3 |
-| Used in | Exp 1 (core: polarized J774A.1 cells on the minimal panel, week 2); X02 (extension: peritoneal cells on the full panel) |
+| Used in | Exp 1 (core: polarized J774A.1 cells on the minimal panel, week 2); X02 (extension: peritoneal cells on the full panel, listed in X02) |
 | Hands-on time | 3 h staining including fixation and permeabilization, 1 h acquisition |
 | Wall-clock time | half a day; fixed samples can be acquired the next day |
 | Resources | hood, cooled centrifuge with plate rotor, heating block, BD FACSymphony A5 SE slot reserved by the facility `[TODO: slot dates]`, FlowJo seat |
@@ -1162,78 +1163,86 @@ control must not; only then does the polarizer's result count. Flow on challenge
 cells (week 3) is an extension and needs a slot from the facility's regular booking
 calendar.
 
-There are two panels. The core runs the **minimal panel** (five colours) on
-J774A.1 cells: a pure macrophage line needs no lineage markers. The **full panel**
-(sixteen colours) is for primary peritoneal cells in the extension X02. It carries
-the five colours of the minimal panel on the same fluorochromes, so in vitro and
-tissue cells can be compared directly in the same session.
+The core runs a **minimal panel** of five colours on J774A.1 cells: a pure
+macrophage line needs no lineage markers. Primary peritoneal cells in the extension
+X02 run a sixteen-colour full panel, listed there; it carries these five colours on
+the same fluorochromes, so in vitro and tissue cells can be compared directly in the
+same session.
 
 ### Materials
 
-Two antibody panels, collapsed below: click a panel to open it. Copy a table
-straight into Excel, or download both as one workbook:
-[C3_panels.xlsx](C3_panels.xlsx). **lab** = in the lab's stock, dilution from the
-lab's panel workbook (titrated with 1 × 10^6 cells in 50 µL); **order** = to order
-and titrate before the course. Detectors are for the BD FACSymphony A5 SE.
+Click the panel to open it. Copy the table straight into Excel, or download both
+course panels as one workbook: [flow_panels.xlsx](flow_panels.xlsx). **lab** = in
+the lab's stock, dilution from the lab's panel workbook (titrated with 1 × 10^6
+cells in 50 µL); **order** = to order and titrate before the course. Detectors are
+for the BD FACSymphony A5 SE.
 
-<!-- The tables below are the source. After editing them, rebuild the workbook:
-     python3 stuff/tools/panels/c3_panels_xlsx.py -->
+<!-- The panel tables in C3 and X02 are the source. After editing them, rebuild the
+     workbook: python3 stuff/tools/panels/flow_panels_xlsx.py
+     and the spectra: Rscript code/flow/panel_spectra.R -->
 
 <details>
 <summary><b>Minimal panel</b>: core, J774A.1, 5 colours + Fc block</summary>
 
-| Fluorochrome | Detector | Target | Purpose | Clone | Cat. no. | Compartment | Dilution | Status |
-|---|---|---|---|---|---|---|---|---|
-| eFluor 506 | V510 | live/dead | exclude dead cells | n/a | Thermo 65-0866-18 | before fixation | 1:700 | lab |
-| BV421 | V450 | CD86 | M(IFNγ), LPS | GL-1 | BioLegend 105031 | surface | titrate | order |
-| BV650 | V655 | CD206 (MMR) | M(IL-4) | C068C2 | BioLegend 141723 | intracellular | titrate | order |
-| AF700 | R730 | MHCII (I-A/I-E) | M(IFNγ) | M5/114 | Thermo 56-5321-82 | surface | 1:100 | lab |
-| PE-Cy7 | YG780 | Arginase 1 | M(IL-4) | A1exF5 | Thermo 25-3697-82 | intracellular | titrate | order |
-| none | n/a | CD16/32 (Fc block) | block Fc receptors | n/a | BioLegend 101302 | surface | 1:100 | lab |
+Rows by laser: ⬛ UV 355 nm, 🟪 violet 405 nm, 🟦 blue 488 nm, 🟨 yellow-green 561 nm, 🟥 red 637 nm.
+
+| Laser | Fluorochrome | Detector | Target | Purpose | Clone | Cat. no. | Compartment | Dilution | Status |
+|---|---|---|---|---|---|---|---|---|---|
+| 🟪 Violet 405 | BV421 | V450 | CD86 | M(IFNγ), LPS | GL-1 | BioLegend 105031 | surface | titrate | order |
+| 🟪 Violet 405 | eFluor 506 | V510 | live/dead | exclude dead cells | n/a | Thermo 65-0866-18 | before fixation | 1:700 | lab |
+| 🟪 Violet 405 | BV650 | V655 | CD206 (MMR) | M(IL-4) | C068C2 | BioLegend 141723 | intracellular | titrate | order |
+| 🟨 YG 561 | PE-Cy7 | YG780 | Arginase 1 | M(IL-4) | A1exF5 | Thermo 25-3697-82 | intracellular | titrate | order |
+| 🟥 Red 637 | AF700 | R730 | MHCII (I-A/I-E) | M(IFNγ) | M5/114 | Thermo 56-5321-82 | surface | 1:100 | lab |
+| n/a | none | n/a | CD16/32 (Fc block) | block Fc receptors | n/a | BioLegend 101302 | surface | 1:100 | lab |
+
+![Emission spectra of the minimal panel by laser](figures/C3_minimal_panel_spectra.png)
+
+![Theoretical spillover matrix of the minimal panel](figures/C3_minimal_panel_spillover.png)
+
+Spectra from [FPbase](https://www.fpbase.org) and filters of a published A5 SE
+configuration, plotted by [code/flow/panel_spectra.R](../code/flow/panel_spectra.R).
+The matrix is theoretical (no laser power, no voltages): it shows where to expect
+spillover, BV421 into the live/dead detector here. The matrix you compensate with
+comes from the single stains of the day.
 
 </details>
 
 <details>
-<summary><b>Full panel</b>: extension X02, primary peritoneal cells, 16 colours + Fc block</summary>
+<summary>Proposed main panel, 7 colours (proposal, not yet the course panel)</summary>
 
-| Fluorochrome | Detector | Target | Purpose | Clone | Cat. no. | Compartment | Dilution | Status |
-|---|---|---|---|---|---|---|---|---|
-| BUV395 | UV379 | F4/80 | macrophages | T45-2342 | BD 565614 | surface | 1:150 | lab |
-| BUV496 | UV515 | CD45 | leukocytes | I3/2 | BD 752411 | surface | 1:300 | lab |
-| BUV563 | UV585 | CD11c | dendritic cells | N418 | BD 749040 | surface | 1:200 | lab |
-| BV421 | V450 | CD86 | M(IFNγ), LPS | GL-1 | BioLegend 105031 | surface | titrate | order |
-| eFluor 506 | V510 | live/dead | exclude dead cells | n/a | Thermo 65-0866-18 | before fixation | 1:700 | lab |
-| BV605 | V585 | CD3 | T cells (exclude) | 17A2 | BioLegend 100237 | surface | 1:100 | lab |
-| BV650 | V655 | CD206 (MMR) | M(IL-4) | C068C2 | BioLegend 141723 | intracellular | titrate | order |
-| BV786 | V785 | CD117 (c-Kit) | mast cells (exclude) | ACK2 | BD 752699 | surface | 1:200 | lab |
-| AF488 | B510 | Ly-6G | neutrophils (exclude) | 1A8 | BioLegend 127625 | surface | titrate | order |
-| Spark Blue 550 | B537 | CD19 | B cells (exclude) | `[TODO]` | BioLegend 115566 | surface | 1:400 | lab |
-| PerCP-Cy5.5 | B710 | Ly-6C | monocytes | HK1.4 | Thermo 45-5932-82 | surface | 1:200 | lab |
-| PE-Dazzle 594 | PE-Texas Red | CD170 (Siglec-F) | eosinophils (exclude) | S17007L | BioLegend 155529 | surface | 1:300 | lab |
-| PE-Cy7 | YG780 | Arginase 1 | M(IL-4) | A1exF5 | Thermo 25-3697-82 | intracellular | titrate | order |
-| AF700 | R730 | MHCII (I-A/I-E) | M(IFNγ); small peritoneal macrophages | M5/114 | Thermo 56-5321-82 | surface | 1:100 | lab |
-| APC-Cy7 | R780 | CD11b | myeloid cells | M1/70 | BioLegend 101226 | surface | 1:400 | lab |
-| none | n/a | CD16/32 (Fc block) | block Fc receptors | n/a | BioLegend 101302 | surface | 1:100 | lab |
+> [!NOTE]
+> **Proposal for the course lead to decide.** Compared with the minimal panel:
+> CD86 moves to RB705, live/dead to Near-IR, iNOS (BUV737) and F4/80 (PE) are new.
+> RB705 and Near-IR would share detectors with Ly-6C PerCP-Cy5.5 and CD11b APC-Cy7
+> in the X02 full panel. Dilutions and detectors `[TODO]`; compensation on beads
+> `[TODO]`; Ly-6C open; no Fc block listed yet.
 
-Changes from the lab's earlier sheet: Ly-6G moves from PE-Cy7 to AF488 and from
-clone RB6-8C5 (Gr-1, binds Ly-6G and Ly-6C) to the Ly-6G-specific 1A8, the better
-partner for Ly-6C HK1.4; Arg1 takes PE-Cy7, CD86 BV421, CD206 BV650. The PE
-detector stays empty.
+| Fluorochrome | Target | Clone | Isotype | Cat. no. | Compartment | Antigen density | Pack | Cost, small pack | Cost, large pack | Status |
+|---|---|---|---|---|---|---|---|---|---|---|
+| LIVE/DEAD Fixable Near-IR | live/dead | n/a | n/a | BioLegend 423105 `[TODO: check supplier and cat. no.]` | invasive | | 100 tests | 72 | 72 | order |
+| BUV737 | iNOS | CXNFT | rat IgG2a, κ | Thermo 367-5920-82 | cytoplasm | | 100 µg | 283 | 283 | order |
+| RB705 | CD86 | GL1 | rat LOU/M IgG2a, κ | BD 570689 | cell membrane | | 25 µg / 100 µg | 163 | 441 | order |
+| BV650 | CD206 (MMR) | C068C2 | rat IgG2a, κ | BioLegend 141723 | endosome and cell membrane | 2 | 50 µg | 243 | 243 | order |
+| PE | F4/80 | BM8 | rat IgG2a, κ | BioLegend 123110 | surface | | | 0 | 0 | lab |
+| PE-Cy7 | Arginase 1 | A1exF5 | rat IgG2a, κ | Thermo 25-3697-82 | cytoplasm | 3 | 25 µg / 100 µg | 156.31 | 444 | order |
+| AF700 | MHCII (I-A/I-E) | M5/114 | rat IgG2b, κ | BioLegend 56-5321-82 `[TODO: check supplier]` | surface | 2 | | 0 | 0 | lab |
+| | **Total** | | | | | | | **917.31** | **1483** | |
+
+Costs `[TODO: currency]`; antigen density as given in the proposal `[TODO: scale]`.
 
 </details>
 
 > [!IMPORTANT]
 > **To verify:** check every detector name against the facility's configuration of
-> the A5 SE (BV605 in particular: the lab sheet says V585, but BV605 is normally
-> read near 605 nm), and confirm that it resolves AF488 (Ly-6G) and Spark Blue 550
-> (CD19) in separate detectors before Ly-6G is ordered. Titrate CD86, CD206, Arg1
-> and Ly-6G before the course by stain index on a positive and a negative
-> population (Arg1 and CD206 after fixation and permeabilization); the vendor
-> suggests 0.5 µg per test for Arg1. CD86 GL-1 and CD206 C068C2 have been used on
-> J774A.1 by flow (J Neuroinflammation 2020, doi:10.1186/s12974-020-01860-y); for
-> Arg1 A1exF5 no J774A.1 flow data were found, so the IL-4 control decides.
-> Pack sizes: CD86 105031 (125 µL) or 105032 (50 µg); Arg1 25-3697-82 (100 µg) or
-> 25-3697-80 (25 µg); Ly-6G 127625 (25 µg) or 127626 (100 µg).
+> the A5 SE. A published A5 SE configuration (Cornell BRC, used for the shaded
+> filter bands in the figure) has no V655; BV650 is read in V660 (660/30) there.
+> Titrate CD86, CD206 and Arg1 before the course by stain index on a
+> positive and a negative population (CD206 and Arg1 after fixation and
+> permeabilization); the vendor suggests 0.5 µg per test for Arg1. CD86 GL-1 and
+> CD206 C068C2 have been used on J774A.1 by flow (J Neuroinflammation 2020,
+> doi:10.1186/s12974-020-01860-y); for Arg1 A1exF5 no J774A.1 flow data were found,
+> so the IL-4 control decides. Pack sizes: CD86 105031 (125 µL) or 105032 (50 µg);
+> Arg1 25-3697-82 (100 µg) or 25-3697-80 (25 µg).
 
 Reagents:
 
@@ -1803,7 +1812,7 @@ state and stimulus, housekeepers named.
 | Hands-on time | 30 min receiving, counting and lysis, then staining as C3 |
 | Wall-clock time | half a day, coordinated with a cytometer slot |
 | Resources | ice, cooled centrifuge, counter, cytometer slot |
-| Depends on | C3 full panel and a reserved cytometer slot; polarized J774A.1 cells ready on the same day; a surplus peritoneal cell suspension provided by staff |
+| Depends on | C3 staining procedure, the full panel below and a reserved cytometer slot; polarized J774A.1 cells ready on the same day; a surplus peritoneal cell suspension provided by staff |
 | Lab SOP | Zindel lab "Flow cytometry" (v1.2) and "Flow cytometry antibody titration" for the staining; the SOP wins over this page. |
 
 ### Purpose
@@ -1821,6 +1830,68 @@ macrophage gate.
 - ACK erythrocyte lysis buffer if the suspension is bloody (recipe in the protocol
   index)
 - Counter, FACS reagents as in C3
+
+Full panel: the five colours of the C3 minimal panel on the same fluorochromes,
+plus lineage markers. Click to open; copy into Excel or download
+[flow_panels.xlsx](flow_panels.xlsx). **lab** = in the lab's stock, dilution from
+the lab's panel workbook; **order** = to order and titrate before the course.
+Detectors are for the BD FACSymphony A5 SE.
+
+<details>
+<summary><b>Full panel</b>: primary peritoneal cells, 16 colours + Fc block</summary>
+
+Rows by laser: ⬛ UV 355 nm, 🟪 violet 405 nm, 🟦 blue 488 nm, 🟨 yellow-green 561 nm, 🟥 red 637 nm.
+
+| Laser | Fluorochrome | Detector | Target | Purpose | Clone | Cat. no. | Compartment | Dilution | Status |
+|---|---|---|---|---|---|---|---|---|---|
+| ⬛ UV 355 | BUV395 | UV379 | F4/80 | macrophages | T45-2342 | BD 565614 | surface | 1:150 | lab |
+| ⬛ UV 355 | BUV496 | UV515 | CD45 | leukocytes | I3/2 | BD 752411 | surface | 1:300 | lab |
+| ⬛ UV 355 | BUV563 | UV585 | CD11c | dendritic cells | N418 | BD 749040 | surface | 1:200 | lab |
+| 🟪 Violet 405 | BV421 | V450 | CD86 | M(IFNγ), LPS | GL-1 | BioLegend 105031 | surface | titrate | order |
+| 🟪 Violet 405 | eFluor 506 | V510 | live/dead | exclude dead cells | n/a | Thermo 65-0866-18 | before fixation | 1:700 | lab |
+| 🟪 Violet 405 | BV605 | V585 | CD3 | T cells (exclude) | 17A2 | BioLegend 100237 | surface | 1:100 | lab |
+| 🟪 Violet 405 | BV650 | V655 | CD206 (MMR) | M(IL-4) | C068C2 | BioLegend 141723 | intracellular | titrate | order |
+| 🟪 Violet 405 | BV786 | V785 | CD117 (c-Kit) | mast cells (exclude) | ACK2 | BD 752699 | surface | 1:200 | lab |
+| 🟦 Blue 488 | AF488 | B510 | Ly-6G | neutrophils (exclude) | 1A8 | BioLegend 127625 | surface | titrate | order |
+| 🟦 Blue 488 | Spark Blue 550 | B537 | CD19 | B cells (exclude) | `[TODO]` | BioLegend 115566 | surface | 1:400 | lab |
+| 🟦 Blue 488 | PerCP-Cy5.5 | B710 | Ly-6C | monocytes | HK1.4 | Thermo 45-5932-82 | surface | 1:200 | lab |
+| 🟨 YG 561 | PE-Dazzle 594 | PE-Texas Red | CD170 (Siglec-F) | eosinophils (exclude) | S17007L | BioLegend 155529 | surface | 1:300 | lab |
+| 🟨 YG 561 | PE-Cy7 | YG780 | Arginase 1 | M(IL-4) | A1exF5 | Thermo 25-3697-82 | intracellular | titrate | order |
+| 🟥 Red 637 | AF700 | R730 | MHCII (I-A/I-E) | M(IFNγ); small peritoneal macrophages | M5/114 | Thermo 56-5321-82 | surface | 1:100 | lab |
+| 🟥 Red 637 | APC-Cy7 | R780 | CD11b | myeloid cells | M1/70 | BioLegend 101226 | surface | 1:400 | lab |
+| n/a | none | n/a | CD16/32 (Fc block) | block Fc receptors | n/a | BioLegend 101302 | surface | 1:100 | lab |
+
+![Emission spectra of the full panel by laser](figures/X02_full_panel_spectra.png)
+
+![Theoretical spillover matrix of the full panel](figures/X02_full_panel_spillover.png)
+
+Spectra from [FPbase](https://www.fpbase.org) and filters of a published A5 SE
+configuration, plotted by [code/flow/panel_spectra.R](../code/flow/panel_spectra.R).
+The matrix is theoretical (no laser power, no voltages); the one you compensate with
+comes from the single stains of the day. Read it for the hot spots: AF488 puts more
+light into B537 (Spark Blue 550) than into its own B510, BV605 spills 62% into V660
+(BV650, CD206), APC-Cy7 shows up in YG780 (PE-Cy7, Arg1), and eFluor 506 is excited
+by the UV laser and lands in UV515 (BUV496, CD45).
+
+Changes from the lab's earlier sheet: Ly-6G moves from PE-Cy7 to AF488 and from
+clone RB6-8C5 (Gr-1, binds Ly-6G and Ly-6C) to the Ly-6G-specific 1A8, the better
+partner for Ly-6C HK1.4; Arg1 takes PE-Cy7, CD86 BV421, CD206 BV650. The PE
+detector stays empty.
+
+</details>
+
+> [!IMPORTANT]
+> **To verify:** check every detector name against the facility's configuration of
+> the A5 SE. The published A5 SE configuration used for the figure has no V585,
+> V655 or "PE-Texas Red" detector: there BV605 goes to V615 (615/25) or V595,
+> BV650 to V660 (660/30) and PE-Dazzle 594 to YG602 (602/40). Before Ly-6G is
+> ordered, look hard at AF488 against Spark Blue 550: with B510 at 510/20 and B537
+> at 537/32, more AF488 light falls into B537 than into its own detector
+> (theoretical, see the spillover matrix above).
+> They mark different cells and both serve as exclusion gates, so it can work, but
+> a Ly-6G dye on another laser may be the cleaner choice. Titrate Ly-6G on cells with
+> neutrophils (pack sizes 127625, 25 µg, or 127626, 100 µg); CD86, CD206 and Arg1
+> are titrated for C3.
 
 ### Before you start
 
@@ -1844,7 +1915,7 @@ macrophage gate.
    buffer, **`room temperature, 2 min`**, top up with buffer and centrifuge again.
 3. Resuspend in FACS buffer and count. Expect large peritoneal macrophages to be
    roughly a third of the cells in a healthy sample.
-4. Stain with the full panel (C3), surface first, then fixation, permeabilization
+4. Stain with the full panel (below; procedure as in C3), surface first, then fixation, permeabilization
    and the intracellular CD206 and Arg1 stain, and acquire in the same session as
    the polarized J774A.1 cells.
 5. Gate: live single CD45+ cells; remove T cells (CD3), B cells (CD19),
@@ -5419,7 +5490,7 @@ Otto-Stern-Weg 7
 
 ## Admission sheet for the Blockrophage course: safety and data
 
-← Back to the [course script](../README.md#readme)
+← Back to the [course script](../README.md#readme) · [Printable PDF to sign](Blockrophage_admission_sheet.pdf)
 
 > **Under construction.** This course runs for the first time in spring 2027 and is being built in the open. Interested students are welcome to apply and to give input ([contact](https://zindellab.ch/contact.html), [issues](https://github.com/TizzuLab/Blockrophage/issues)). **Please do not use these protocols in the lab yet.** Values are unverified until this notice is gone.
 
@@ -5698,6 +5769,7 @@ introduced a couple bugs for teaching purposes.
 | Folder | Purpose | Input | Output |
 |---|---|---|---|
 | [`elisa/`](elisa/README.md) | Four-parameter logistic standard curve, concentration table, plots by condition (C5). Runs on the lab's IL-6 example data | tidy CSV (one row per well) | `elisa_results.csv`, `elisa_summary.csv`, figure |
+| [`flow/`](flow/panel_spectra.R) | Emission spectra of the flow panels by laser with the detector filters, and a theoretical spillover matrix (C3, X02) | public spectra from FPbase, downloaded by the script | four figures in `protocols/figures/`, matrices as CSV in `flow/output/` |
 | [`scrnaseq/`](scrnaseq/README.md) | Experiment 2, three parts (below), five scripts; run from GEO in about 3 min | GEO matrices and a published signature table, downloaded by the scripts | figures, Seurat objects, scores |
 
 ### Single-cell RNA-seq (Experiment 2), `scrnaseq/`
@@ -5897,6 +5969,263 @@ p2 <- ggplot(summ, aes(condition, mean_pg_ml)) +
 
 p1 + p2
 ggsave(file.path(outdir, "elisa_figure.png"), p1 + p2, width = 10, height = 4.25)
+```
+
+---
+
+<!-- file: code/flow/panel_spectra.R -->
+
+```r
+# Flow panels: emission spectra of every dye, one row per laser.
+#
+# Why: two dyes excited by the same laser and emitting close together spill into
+# each other's detectors. Seeing the curves on top of each other shows where
+# compensation will matter (C3 minimal panel, X02 full panel).
+#
+# Data: public spectra from FPbase (https://www.fpbase.org; Lambert, Nat Methods
+# 2019), downloaded when you run the script, so you need internet. Nothing is
+# stored in the repository.
+#
+# Output: protocols/figures/C3_minimal_panel_spectra.png and
+#         protocols/figures/X02_full_panel_spectra.png (spectra), and
+#         protocols/figures/C3_minimal_panel_spillover.png and
+#         protocols/figures/X02_full_panel_spillover.png (theoretical spillover
+#         matrix), with the matrices as CSV in code/flow/output/.
+
+## load packages
+library(ggplot2)
+library(dplyr)
+library(here)
+
+# 1. The panels. One row per dye: the laser that excites it, the target, and the
+#    FPbase spectrum ids of its emission and excitation spectra (look ids up on fpbase.org,
+#    "Spectra viewer", or ask us). Keep this in step with the panel tables in
+#    protocols/C3_flow_cytometry.md and protocols/X02_peritoneal_cells_flow.md.
+#    BV786 (BD) is plotted with the spectrum of BV785 (BioLegend), the same dye.
+#
+#    Detector and bandpass filter (centre/width in nm) for each dye. Taken from a
+#    published FACSymphony A5 SE configuration (Cornell BRC Flow Cytometry Core),
+#    because BD configures every A5 SE to order: [TODO: replace with the ETH
+#    facility's configuration sheet]. Not every detector name on the lab's panel
+#    sheet exists in it, so three are the nearest match: BV605 in V615 (sheet:
+#    V585), BV650 in V660 (sheet: V655), PE-Dazzle 594 in YG602 (sheet: PE-Texas Red).
+
+panel <- tribble(
+  ~dye,             ~target,      ~laser,          ~fpbase_em, ~fpbase_ex, ~minimal, ~detector, ~bp_centre, ~bp_width,
+  "BUV395",         "F4/80",      "UV 355 nm",      4727,      4726,  FALSE,    "UV379",   379,        34,
+  "BUV496",         "CD45",       "UV 355 nm",      4729,      4728,  FALSE,    "UV515",   515,        60,
+  "BUV563",         "CD11c",      "UV 355 nm",      4731,      4730,  FALSE,    "UV585",   585,        30,
+  "BV421",          "CD86",       "Violet 405 nm",  4739,      4738,  TRUE,     "V450",    450,        40,
+  "eFluor 506",     "live/dead",  "Violet 405 nm",  4205,      4204,  TRUE,     "V510",    510,        40,
+  "BV605",          "CD3",        "Violet 405 nm",  4745,      4744,  FALSE,    "V615",    615,        25,
+  "BV650",          "CD206",      "Violet 405 nm",  4747,      4746,  TRUE,     "V660",    660,        30,
+  "BV786",          "CD117",      "Violet 405 nm",  4753,      4752,  FALSE,    "V785",    785,        50,
+  "AF488",          "Ly-6G",      "Blue 488 nm",    205,       204,   FALSE,    "B510",    510,        20,
+  "Spark Blue 550", "CD19",       "Blue 488 nm",    6632,      6631,  FALSE,    "B537",    537,        32,
+  "PerCP-Cy5.5",    "Ly-6C",      "Blue 488 nm",    4545,      4544,  FALSE,    "B710",    710,        50,
+  "PE-Dazzle 594",  "Siglec-F",   "YG 561 nm",      4799,      4798,  FALSE,    "YG602",   602,        40,
+  "PE-Cy7",         "Arg1",       "YG 561 nm",      4336,      4335,  TRUE,     "YG780",   780,        60,
+  "AF700",          "MHCII",      "Red 637 nm",     197,       196,   TRUE,     "R730",    730,        50,
+  "APC-Cy7",        "CD11b",      "Red 637 nm",     4715,      4714,  FALSE,    "R780",    780,        60
+)
+
+lasers <- c("UV 355 nm" = 355, "Violet 405 nm" = 405, "Blue 488 nm" = 488,
+            "YG 561 nm" = 561, "Red 637 nm" = 637)
+
+# 2. Download the spectra: one CSV, a wavelength column plus one column per dye.
+url <- paste0("https://www.fpbase.org/spectra_csv/?q=",
+              paste(panel$fpbase_em, collapse = ","))
+wide <- read.csv(url, check.names = FALSE)
+
+# The columns are named after FPbase's dye names plus " em", in no fixed order;
+# this lookup maps them back to the names we use in the panel.
+fpbase_names <- c(
+  "BD Horizon BUV395" = "BUV395", "BD Horizon BUV496" = "BUV496",
+  "BD Horizon BUV563" = "BUV563", "Brilliant Violet 421" = "BV421",
+  "Fixable Viability Dye eFluor 506" = "eFluor 506",
+  "Brilliant Violet 605" = "BV605", "Brilliant Violet 650" = "BV650",
+  "Brilliant Violet 785" = "BV786", "Alexa Fluor 488" = "AF488",
+  "Spark Blue 550" = "Spark Blue 550", "PerCP-Cy5.5" = "PerCP-Cy5.5",
+  "PE/Dazzle 594" = "PE-Dazzle 594", "PE-Cy7" = "PE-Cy7",
+  "Alexa Fluor 700" = "AF700", "APC/Cy7" = "APC-Cy7")
+
+# 3. Long format: one row per dye and wavelength, emission scaled to a peak of 1.
+spectra <- bind_rows(lapply(names(wide)[-1], function(col) {
+  data.frame(dye = fpbase_names[[sub(" em$", "", col)]],
+             wavelength = wide$wavelength,
+             emission = wide[[col]])
+})) |>
+  filter(!is.na(emission), wavelength <= 850) |>
+  group_by(dye) |>
+  mutate(emission = emission / max(emission)) |>
+  ungroup() |>
+  left_join(panel, by = "dye") |>
+  mutate(laser = factor(laser, levels = names(lasers)),
+         label = paste0(dye, "\n", target))
+
+# 4. Colour every dye by the colour of light at its emission peak (what the eye
+#    would see), dark red for the far red and infrared it cannot see.
+wavelength_colour <- function(nm) {
+  r <- g <- b <- 0
+  if (nm < 440)      { r <- (440 - nm) / 60; b <- 1 }
+  else if (nm < 490) { g <- (nm - 440) / 50; b <- 1 }
+  else if (nm < 510) { g <- 1; b <- (510 - nm) / 20 }
+  else if (nm < 580) { r <- (nm - 510) / 70; g <- 1 }
+  else if (nm < 645) { r <- 1; g <- (645 - nm) / 65 }
+  else               { r <- 1 }
+  dim <- if (nm < 420) 0.4 + 0.6 * (nm - 380) / 40 else if (nm > 700) max(0.35, 1 - (nm - 700) / 150) else 1
+  rgb(max(r, 0) * dim, max(g, 0) * dim, max(b, 0) * dim)
+}
+
+peaks <- spectra |>
+  group_by(dye, label, laser, minimal, detector, bp_centre, bp_width) |>
+  slice_max(emission, n = 1, with_ties = FALSE) |>
+  ungroup()
+
+# Labels sit above the peak; when two peaks of one laser are closer than 40 nm,
+# the second label goes one step higher so they do not overlap.
+stagger <- function(pk) {
+  pk |>
+    arrange(laser, wavelength) |>
+    group_by(laser) |>
+    mutate(label_y = ifelse(c(Inf, diff(wavelength)) < 40, 1.45, 1.03)) |>
+    ungroup()
+}
+dye_colours <- setNames(sapply(pmax(peaks$wavelength, 380), wavelength_colour), peaks$dye)
+
+# 5. The figure: one row per laser, the laser line dashed, each dye labelled at
+#    its peak, and the bandpass filter of its detector as a shaded band with the
+#    detector name underneath. Where a curve runs into the band of another dye on
+#    the same laser, that dye spills into the other detector.
+filters <- function(pk) distinct(pk, dye, laser, detector, bp_centre, bp_width)
+
+plot_panel <- function(spec, pk, title) {
+  laser_lines <- data.frame(laser = factor(names(lasers), levels = names(lasers)),
+                            nm = lasers) |>
+    filter(laser %in% spec$laser)
+  ggplot(spec, aes(wavelength, emission, fill = dye, colour = dye)) +
+    geom_vline(data = laser_lines, aes(xintercept = nm), linetype = "dashed",
+               colour = "grey40", inherit.aes = FALSE) +
+    geom_rect(data = filters(pk), aes(xmin = bp_centre - bp_width / 2,
+                                      xmax = bp_centre + bp_width / 2,
+                                      ymin = -Inf, ymax = 1.15, fill = dye),
+              alpha = 0.12, colour = NA, inherit.aes = FALSE) +
+    geom_text(data = filters(pk), aes(x = bp_centre, y = -0.12, label = detector,
+                                      colour = dye),
+              size = 2.3, fontface = "bold", inherit.aes = FALSE) +
+    geom_area(alpha = 0.35, position = "identity", linewidth = 0.6) +
+    geom_text(data = stagger(pk), aes(y = label_y, label = label), vjust = 0, size = 2.8,
+              lineheight = 0.9, show.legend = FALSE) +
+    facet_wrap(~ laser, ncol = 1, drop = TRUE) +
+    scale_fill_manual(values = dye_colours, guide = "none") +
+    scale_colour_manual(values = dye_colours, guide = "none") +
+    scale_x_continuous(breaks = seq(350, 850, 50)) +
+    scale_y_continuous(breaks = c(0, 0.5, 1)) +
+    coord_cartesian(xlim = c(340, 850), ylim = c(-0.2, 1.8)) +
+    labs(title = title, x = "Wavelength (nm)", y = "Emission (normalized)",
+         caption = paste("Spectra: FPbase.org. Dashed line: excitation laser. Shaded bands: detector bandpass\n",
+                       "filters of a published A5 SE configuration, not yet the ETH instrument's.")) +
+    theme_minimal(base_size = 10) +
+    theme(panel.grid.minor = element_blank(),
+          strip.text = element_text(face = "bold", hjust = 0))
+}
+
+figdir <- here("protocols", "figures")
+
+minimal <- plot_panel(filter(spectra, minimal), filter(peaks, minimal),
+                      "C3 minimal panel: emission spectra by laser")
+ggsave(file.path(figdir, "C3_minimal_panel_spectra.png"), minimal,
+       width = 7, height = 4, dpi = 200, bg = "white")
+
+full <- plot_panel(spectra, peaks, "X02 full panel: emission spectra by laser")
+ggsave(file.path(figdir, "X02_full_panel_spectra.png"), full,
+       width = 7, height = 8, dpi = 200, bg = "white")
+
+# 6. Theoretical spillover matrix, the table FlowJo shows when you compensate.
+#    Row: the dye on a single-stained sample. Column: a detector. Value: the
+#    signal in that detector as % of the signal in the dye's own detector (100%).
+#    Signal = how well the detector's laser excites the dye (excitation spectrum
+#    at the laser line) x how much of the dye's emission passes the detector's
+#    bandpass filter. This includes cross-laser excitation, e.g. PE-Cy7 on the
+#    blue laser.
+#    What it leaves out: laser power, detector voltages, brightness of the
+#    antibody, and the filter sets of the ETH instrument. So it predicts where
+#    the problems are, not the numbers: the real matrix comes from the single
+#    stains on the day, recorded with the same settings as the samples.
+
+ex_url <- paste0("https://www.fpbase.org/spectra_csv/?q=",
+                 paste(panel$fpbase_ex, collapse = ","))
+ex_wide <- read.csv(ex_url, check.names = FALSE)
+excitation <- bind_rows(lapply(names(ex_wide)[-1], function(col) {
+  data.frame(dye = fpbase_names[[sub(" (ex|ab)$", "", col)]],
+             wavelength = ex_wide$wavelength,
+             excitation = ex_wide[[col]])
+})) |>
+  filter(!is.na(excitation)) |>
+  group_by(dye) |>
+  mutate(excitation = excitation / max(excitation)) |>
+  ungroup()
+
+# excitation of a dye at a laser line; 0 where FPbase has no data (far outside
+# the dye's absorption)
+excite_at <- function(d, nm) {
+  e <- excitation$excitation[excitation$dye == d & excitation$wavelength == nm]
+  if (length(e) == 0) 0 else e
+}
+in_band <- function(d, centre, width) {
+  sum(spectra$emission[spectra$dye == d & abs(spectra$wavelength - centre) <= width / 2])
+}
+signal <- function(d, det) {
+  row <- panel[panel$detector == det, ]
+  excite_at(d, lasers[[row$laser]]) * in_band(d, row$bp_centre, row$bp_width)
+}
+
+spillover <- function(p) {
+  m <- sapply(p$detector, function(det) sapply(p$dye, signal, det = det))
+  m <- 100 * m / diag(m)          # every row divided by its own detector
+  dimnames(m) <- list(p$dye, p$detector)
+  m
+}
+
+plot_spillover <- function(m, title) {
+  long <- data.frame(dye = rep(rownames(m), ncol(m)),
+                     detector = rep(colnames(m), each = nrow(m)),
+                     percent = as.vector(m))
+  long$dye <- factor(long$dye, levels = rev(rownames(m)))
+  long$detector <- factor(long$detector, levels = colnames(m))
+  ggplot(long, aes(detector, dye, fill = pmin(percent, 100))) +
+    geom_tile(colour = "white") +
+    geom_text(aes(label = ifelse(percent >= 0.5, round(percent), "")),
+              size = 2.8, colour = ifelse(long$percent > 60, "white", "grey20")) +
+    scale_fill_gradientn(colours = c("white", "#FDD49E", "#EF6548", "#7F0000"),
+                         values = c(0, 0.05, 0.3, 1), limits = c(0, 100),
+                         name = "% of own\ndetector") +
+    labs(title = title, x = "Detector", y = "Single-stained dye",
+         caption = paste("Theoretical: FPbase spectra x bandpass filters of a published A5 SE",
+                         "configuration;\nno laser power or voltages. The real matrix comes",
+                         "from the single stains.")) +
+    theme_minimal(base_size = 10) +
+    theme(axis.text.x = element_text(angle = 45, hjust = 1),
+          panel.grid = element_blank(),
+          plot.caption.position = "plot", plot.title.position = "plot")
+}
+
+outdir <- here("code", "flow", "output")
+dir.create(outdir, showWarnings = FALSE)
+
+m_min <- spillover(filter(panel, minimal))
+m_full <- spillover(panel)
+write.csv(round(m_min, 1), file.path(outdir, "C3_minimal_panel_spillover.csv"))
+write.csv(round(m_full, 1), file.path(outdir, "X02_full_panel_spillover.csv"))
+
+ggsave(file.path(figdir, "C3_minimal_panel_spillover.png"),
+       plot_spillover(m_min, "C3 minimal panel: theoretical spillover (%)"),
+       width = 6, height = 3.8, dpi = 200, bg = "white")
+ggsave(file.path(figdir, "X02_full_panel_spillover.png"),
+       plot_spillover(m_full, "X02 full panel: theoretical spillover (%)"),
+       width = 8, height = 6.5, dpi = 200, bg = "white")
+
+round(m_full)   # print the full matrix
 ```
 
 ---
