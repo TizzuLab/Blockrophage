@@ -190,7 +190,7 @@ No extra cells: E2 uses the 6-well counts of E1 (steps 9 and 10).
    cells slow down and the doubling time reads too long. If too few wells remain,
    lower the threshold in the script (`max_confluence`) and say so in the notebook.
 5. Put T_d and L into the E1 formula, recalculate the densities, and write T_d into
-   C1 step 13. Compare with the flask doubling time of C2 experimental, E2.
+   C1 step 13.
 
 > [!NOTE]
 > A negative lag means the cells grew faster on the first day than on the second:

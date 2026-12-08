@@ -6,8 +6,8 @@
 |---|---|
 | ID | C2 experimental (validation, staff) |
 | Used in | Before the first course run; not a student protocol |
-| Hands-on time | E1 1 h + 30 min per count; E2 none beyond C1; E3 and E4 1 h seed, 1 h challenge, 1 h harvest, plus C5 |
-| Wall-clock time | E1 4 days; E2 two weeks of normal passaging; E3 to E6 3 days each |
+| Hands-on time | E3 and E4 1 h seed, 1 h challenge, 1 h harvest, plus C5 |
+| Wall-clock time | E3 to E6 3 days each |
 | Resources | hood, incubator shelf, centrifuge, plate centrifuge, Neubauer chamber or Countess III, microscope with camera, plate reader (450 nm), −20 °C and −80 °C |
 | Depends on | a J774A.1 stock flask at 60–80% confluence (C1); ELISA plates coated the afternoon before each harvest (C5) |
 | Lab SOP | Zindel lab "Polarisation of RAW 264.7 Cell Line", A. Halbach: 202609_V1.0 (LPS ladder, 96-well, IL-6 ELISA) and 261124_V1.1 (cytokine working dilutions, 12-well, qPCR). Both written for RAW 264.7. The SOP wins over this page. |
@@ -22,8 +22,6 @@ it answers; the result goes back into that line.
 
 | Exp | Question | Answers |
 |---|---|---|
-| E1 | Growth curve in plates: doubling time, confluence at stimulation, 6-well yield, attachment time | C1 step 13, C1 checkpoints and step 14 callout, X05 step 3 |
-| E2 | Doubling time of the stock flask from the passaging log | C1 step 13 |
 | E3 | LPS dose-response on J774A.1, ± polymyxin B | C5 worked example, C4 LPS dose and polymyxin B control |
 | E4 | Polarizer panel ± LPS challenge, optional RNA arm | C2 menu test, C5 dilution for M(IFNγ) + LPS |
 | E5 | Vehicle tolerance, DMSO and ethanol | C2 step 2 |
@@ -32,7 +30,6 @@ it answers; the result goes back into that line.
 ## Materials
 
 - J774A.1 stock flask (C1), complete medium and DPBS, warm (C1)
-- DPBS + 2 mM EDTA, warm, for the detachment comparison in E1
 - LPS, E. coli O111:B4 ultrapure, lab stock 2.5 mg/mL
 - Polymyxin B, 100× stock at 1 mg/mL in complete medium (final 10 µg/mL)
 - IFNγ, IL-4, IL-10, recombinant mouse, stocks at 100 µg/mL `[TODO: confirm the
@@ -54,54 +51,6 @@ it answers; the result goes back into that line.
   day.
 - Outer ring of every 96-well plate: 200 µL DPBS, cells in the inner 60 wells only.
 - Coat the ELISA plate the afternoon before each harvest (C5).
-
-## E1 Growth curve in plates
-
-Day 0
-
-1. Detach the stock flask by scraping (C1, steps 9 to 11). If the suspension is not
-   single cells at >90% viability, repeat on a second flask with DPBS + 2 mM EDTA,
-   **`37 °C, 2–3 min`**, then scrape. Record the method, viability and clumping for
-   both.
-2. Count twice with trypan blue (C1, step 12).
-3. Seed 6-well plates, 2 mL per well: 8 wells at 6 × 10^5 (the C1 flow density)
-   and 8 wells at 2 × 10^5 (stays in log phase longer). Seed one 96-well plate,
-   6 inner wells at 2 × 10^4 in 200 µL (the C1 ELISA density). Record the seeding
-   time as t = 0. Use four 6-well plates, one per time point, so that the plates
-   not yet due stay closed in the incubator.
-4. Incubate at **`37 °C, 5% CO2`**. Photograph the 96-well wells at 10× at
-   **`2 h`** and **`4 h`**: are the cells attached and spreading?
-
-![E1 plate maps: four 6-well plates, one per time point, and the 96-well attachment plate](figures/C2exp_E1_plates.svg)
-
-Day 1 to day 4
-
-5. At about 19, 43, 67 and 91 h, take 2 wells per density: photograph at 10×, note
-   the medium colour, scrape each well into 1 mL medium, count twice, record live
-   and dead cells. Do not change the medium during the run.
-6. Photograph the 96-well wells at 19 and 43 h and estimate confluence.
-
-Analysis
-
-7. Plot ln(live cells per well) against hours. Fit a straight line to the points
-   that lie on one (the log phase, usually not the first and last).
-   Doubling time = ln 2 / slope. With two points: Td = Δt × ln 2 / ln(N2/N1).
-   Example: 6 × 10^5 to 1.5 × 10^6 in 24 h gives Td = 24 × 0.693 / 0.916 = 18 h.
-
-> [!NOTE]
-> The lag after scraping counts as part of the course day: the 19 h point is what
-> the cells look like at stimulation, whether or not they have started dividing.
-
-## E2 Doubling time of the stock flask
-
-1. At every split for two weeks (C1, Part B), record: date and time, live cells
-   harvested, live cells seeded into the new flask, flask size.
-2. For each interval: Td = Δt × ln 2 / ln(cells harvested / cells seeded at the
-   previous split). Report mean ± SD over at least four intervals and the confluence
-   at each harvest.
-3. From Td, check the C1 split rule: a 1:3 to 1:5 split every 2 to 3 days should
-   bring the flask back to about 80% at the next visit. Write down the ratio that
-   does.
 
 ## E3 LPS dose-response on J774A.1, ± polymyxin B
 
@@ -266,18 +215,13 @@ triplicates, IL-6 at 16 h.
 
 ## Checkpoints
 
-- After detachment: single cells, viability above 90% (C1). Below that, note it and
-  use the EDTA method.
+- After detachment: single cells, viability above 90% (C1). Below that, note it.
 - 19 h after seeding: even monolayer; the confluence is the number C1 asks for.
 - E3, day 2: LPS 100 wells visibly activated before harvest; if not, ask before
   harvesting.
 
 ## Known failure modes
 
-- Growth curve flat for the first day: lag after scraping. Fit from the second
-  point; say so.
-- Doubling time from flask and plate differ: the plate wells overgrow or acidify.
-  Use the low-density wells.
 - Polymyxin B tubes no different from LPS: PMB added without the 30 min
   pre-incubation, or LPS dose above what 10 µg/mL neutralises.
 - No polarizer effect: cytokine inactive (freeze-thawed aliquot, diluted in PBS
@@ -287,9 +231,6 @@ triplicates, IL-6 at 16 h.
 
 Per experiment, into the notebook and back into the protocol line it answers:
 
-- E1, E2: doubling time (plate, flask), split ratio, confluence at 19 h in the
-  96-well, live cells per 6-well at 43 h (C1 asks for at least 1 × 10^6), detachment
-  method, attachment by 2 h or 4 h.
 - E3: IL-6 per LPS dose with and without polymyxin B, the chosen course dose, the
   plot of IL-6 against log LPS; tidy CSV and the output of
   `code/elisa/elisa_standard_curve.R`.
