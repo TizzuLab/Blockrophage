@@ -6,9 +6,9 @@
 |---|---|
 | ID | C2 experimental (validation, staff) |
 | Used in | Before the first course run; not a student protocol |
-| Hands-on time | E3 and E4 1 h seed, 1 h challenge, 1 h harvest, plus C5 |
-| Wall-clock time | E3 to E6 3 days each |
-| Resources | hood, incubator shelf, centrifuge, plate centrifuge, Neubauer chamber or Countess III, microscope with camera, plate reader (450 nm), −20 °C and −80 °C |
+| Hands-on time | E3: 1 h seed, 1 h challenge, 1 h harvest, plus C5. E4 and E5 together: 1.5 h seed, 1 h challenge, 2 h harvest and lysis, plus C5 and X01 |
+| Wall-clock time | E3 to E6 3 days each; E4 and E5 plus about 2 days for the qPCR (X01) |
+| Resources | hood, incubator shelf, centrifuge, plate centrifuge, Neubauer chamber or Countess III, microscope with camera, plate reader (450 nm), −20 °C and −80 °C; for E4 and E5 the qPCR equipment of X01 |
 | Depends on | a J774A.1 stock flask at 60–80% confluence (C1); ELISA plates coated the afternoon before each harvest (C5) |
 | Lab SOP | Zindel lab "Polarisation of RAW 264.7 Cell Line", A. Halbach: 202609_V1.0 (LPS ladder, 96-well, IL-6 ELISA) and 261124_V1.1 (cytokine working dilutions, 12-well, qPCR). Both written for RAW 264.7. The SOP wins over this page. |
 
@@ -23,7 +23,7 @@ it answers; the result goes back into that line.
 | Exp | Question | Answers |
 |---|---|---|
 | E3 | LPS dose-response on J774A.1, ± polymyxin B | C5 worked example, C4 LPS dose and polymyxin B control |
-| E4 | Polarizer panel ± LPS challenge | C2 menu test, C5 dilution for M(IFNγ) + LPS |
+| E4 | Polarizer panel ± LPS challenge, IL-6 and qPCR from the same wells | C2 menu test, C5 dilution for M(IFNγ) + LPS |
 | E5 | Vehicle tolerance, DMSO and ethanol | C2 step 2 |
 | E6 | PAMP menu and TAK-242 on J774A.1 | C4 PAMP menu |
 
@@ -35,9 +35,12 @@ it answers; the result goes back into that line.
 - IFNγ, IL-4, IL-10, recombinant mouse, stocks at 100 µg/mL `[TODO: confirm the
   IFNγ and IL-10 stock concentrations on the vial; IL-4 is 100 µg/mL in the SOP]`
 - PBS for the cytokine working dilutions; DMSO and ethanol for E5
-- Plates: 96-well flat-bottom; 96-well V-bottom for clearing supernatants
-  (Faust 6091901)
+- Plates: 96-well flat-bottom and V-bottom (Faust 6091901) for E3 and E6; five
+  12-well plates for E4 and E5; 1.5 mL tubes for the supernatants
 - Invitrogen Mouse IL-6 Uncoated ELISA Kit (88-7064-88)
+- E4 and E5: RNA lysis buffer and RNA kit `[TODO: the lab's RNA SOP]`; cDNA and
+  qPCR reagents and primers as in X01 (Arg1, Chil3, Retnla, Mrc1, Nos2, Gapdh,
+  Rps29)
 - E6 only: Pam3CSK4, poly(I:C) HMW, R848, CpG ODN 1826, zymosan depleted, TAK-242,
   endotoxin-tested `[TODO: order; suppliers and catalogue numbers as in C4]`
 
@@ -118,54 +121,85 @@ stimuli.
 ## E4 Polarizer panel ± LPS challenge
 
 Tests the C2 menu on J774A.1 in the course timing (C2 then C4): polarize at
-seeding, challenge the next morning with the polarizer kept in the well.
+seeding, challenge the next morning with the polarizer kept in the well. Runs on
+12-well plates (lab SOP format) so that every well gives both readouts: the
+supernatant goes to the IL-6 ELISA (C5), the cells to qPCR (X01).
 
 Day 0, afternoon
 
-1. Working dilutions in PBS, vortexed: 5 µL cytokine stock + 495 µL PBS = 1 µg/mL,
+1. Count the stock flask (C1) and dilute to 2.6 × 10^5 live cells/mL in complete
+   medium: about 63 mL for E4 and E5 together, 1.6 × 10^7 live cells (two T75 at
+   70–80%).
+2. Working dilutions in PBS, vortexed: 5 µL cytokine stock + 495 µL PBS = 1 µg/mL,
    for IFNγ, IL-4 and IL-10. Used 1:50, they give 20 ng/mL in the well.
-2. Seeding suspensions, one per condition: 1,470 µL at 1 × 10^5 cells/mL + 30 µL of
-   the working dilution, or 30 µL PBS for M(-). Mix by inverting.
-3. Plate 200 µL per well, 6 wells per condition (3 for the challenge, 3 without),
-   inner wells, 3 medium-only wells. Record the time: start of polarization.
-   Plate map with E5 on the same plate: one condition per column, rows B to D
-   without challenge, rows E to G for the LPS challenge.
+3. Seeding suspensions, one per condition: 6,860 µL cells at 2.6 × 10^5/mL + 140 µL
+   of the working dilution, or 140 µL PBS for M(-). Mix by inverting.
+4. Plate 1 mL per well, 6 wells per condition: column 1 to 4 of plate 1 (no
+   challenge) and of plate 2 (challenge), in the order M(-), IFNγ, IL-4, IL-10.
+   Rock in a cross pattern (C1). Record the time: start of polarization.
 
-![E4 and E5 plate map: polarizers in columns 2 to 5, solvents in columns 6 to 10, medium-only in B11 to D11](figures/C2exp_E4_E5_plate.svg)
+![E4 and E5 plate map: five 12-well plates, one condition per column, triplicates](figures/C2exp_E4_E5_12well.svg)
 
 > [!NOTE]
 > C2 adds polarizers as 100× stocks in medium (10 µL per mL). This page uses the
 > lab SOP's 1:50 dilution in PBS; the final concentration is the same. After this
 > run, C2 takes whichever worked.
 
-4. Incubate at **`37 °C, 5% CO2, about 19 h`**.
+5. Incubate at **`37 °C, 5% CO2, about 19 h`**.
 
 Day 1, 09:00
 
-5. Photograph one field per condition at 10× before anything is touched: the only
+6. Photograph one field per well at 10× before anything is touched: the only
    record of the polarized state before the challenge.
-6. LPS L1 as in E3, step 3. Challenge tubes, 707 µL each, one per condition and
-   challenge:
+7. LPS L1 as in E3, step 3. Challenge tubes, 3,535 µL each (3 wells of 1 mL plus
+   extra), one per condition and challenge:
 
    | Tube | Medium | Polarizer 1 µg/mL (or PBS) | L1 (or medium) |
    |---|---|---|---|
-   | M(pol), no challenge | 686 µL | 14 µL | 7 µL medium |
-   | M(pol) + LPS | 686 µL | 14 µL | 7 µL L1 |
+   | M(pol), no challenge | 3,430 µL | 70 µL | 35 µL medium |
+   | M(pol) + LPS | 3,430 µL | 70 µL | 35 µL L1 |
 
-   Final: polarizer 20 ng/mL, LPS 100 ng/mL (or the dose E3 chose).
-7. Remove the medium, do not wash, and add 200 µL per well. Incubate
-   **`37 °C, 5% CO2, 16 h`**. Coat the ELISA plate at 16:30.
+   Final: polarizer 20 ng/mL, LPS 100 ng/mL (or the dose E3 chose). One L1 tube
+   (500 µL) covers the nine LPS tubes of E4 and E5.
+8. Remove the medium, do not wash, and add 1 mL per well. Incubate
+   **`37 °C, 5% CO2, 16 h`**. Coat the ELISA plate at 16:30 (C5).
 
 Day 2, 09:00
 
-8. Photograph, harvest and run the ELISA as in E3, steps 8 to 10. Run M(IFNγ) + LPS
-   neat and 1:5 (C5).
+9. Photograph one field per well at 10×.
+10. Supernatant: transfer 900 µL per well into a labelled 1.5 mL tube. Centrifuge
+    **`900 × g, 5 min`**. Cleared supernatant: 150 µL for the ELISA, the rest
+    in two aliquots to −20 °C (reserve), one freeze-thaw at most.
+11. Cells, right after their supernatant is off, plate by plate: wash once with
+    1 mL cold PBS, lyse in the well in RNA lysis buffer `[TODO: kit and volume per
+    well, the lab's RNA SOP]`, transfer to a labelled tube, −80 °C. Record the
+    freezer position per well.
 
-Reading the result: fold change of each M(pol) + LPS over M(-) + LPS. IFNγ above 1
-is priming, IL-10 below 1 is suppression, IL-4 around 1 or slightly below is
-expected at the protein level (its test is Arg1 and Retnla by qPCR, X01). Wells
-without LPS sit near baseline; one that does not is contaminated. Triplicates are
-technical: report mean ± SD, no statistics; repeat on a second day for that.
+> [!WARNING]
+> Work one plate at a time. Cells left without medium while the next plate is
+> harvested dry out, and their RNA degrades.
+
+12. ELISA (C5). The 12-well holds 2.6 × 10^5 cells per mL, the 96-well of C5
+    1 × 10^5: expect about 2.5 times more IL-6 per mL than in the C5 example, which
+    puts M(-) + LPS above the 500 pg/mL top standard. Run the wells without LPS
+    neat, the LPS wells 1:5, and M(IFNγ) + LPS 1:5 and 1:25, in assay diluent
+    `[TODO: confirm the dilutions in the first run]`.
+13. qPCR (X01, steps 2 to 8) on every lysate: RNA, NanoDrop, cDNA from 500 ng with
+    iScript, SYBR qPCR. Genes: Arg1, Chil3, Retnla, Mrc1 (IL-4), Nos2 (IFNγ and
+    LPS); housekeepers Gapdh and Rps29. ΔΔCt against M(-) without LPS.
+
+> [!NOTE]
+> X01 lyses 6 h after the challenge, at the peak of the early LPS genes. Here the
+> cells are lysed at 16 h so that ELISA and qPCR come from the same well. The
+> polarization markers and Nos2 are still up at 16 h; Il6 and Tnf mRNA have passed
+> their peak, which is why they are read as protein (ELISA), not by qPCR here.
+
+Reading the result. ELISA: fold change of each M(pol) + LPS over M(-) + LPS. IFNγ
+above 1 is priming, IL-10 below 1 is suppression, IL-4 around 1 or slightly below.
+qPCR: IL-4 shows as Arg1, Chil3, Retnla and Mrc1 up against M(-); IFNγ + LPS as
+Nos2 highest. Wells without LPS sit near baseline in the ELISA; one that does not is
+contaminated. Triplicates are technical: report mean ± SD, no statistics; repeat on
+a second day for that.
 
 > [!IMPORTANT]
 > **To verify:** the lab SOP polarizes for 24 h after a 24 h attachment and a PBS
@@ -174,55 +208,64 @@ technical: report mean ± SD, no statistics; repeat on a second day for that.
 
 ## E5 Vehicle tolerance
 
-Fits on the E4 plate (30 more inner wells). Answers whether 0.1% DMSO or ethanol,
-the vehicle of dexamethasone, ATRA and PGE2 in C2, changes the cells.
+Runs next to E4, from the same cells, on plates 3 to 5. Answers whether 0.1% DMSO
+or ethanol, the vehicle of dexamethasone, ATRA and PGE2 in C2, changes the cells.
 
-1. At seeding (E4, step 2), make suspensions with no solvent, DMSO 0.1% and 0.5%,
-   ethanol 0.1% and 0.5% (1.5 mL each; 1.5 µL or 7.5 µL solvent). They go into
-   columns 6 to 10 of the E4 plate map.
-2. Challenge with and without LPS as in E4, with the same solvent in the challenge
-   tube, triplicates. Read IL-6.
-3. Passes at a given percentage if LPS-induced IL-6 is within 20% of the no-solvent
-   wells and morphology is unchanged; check viability by trypan blue on one scraped
-   well per condition, or by MTT on the emptied wells (X05, step 10).
+1. At seeding (E4, step 3), make suspensions of 7 mL at 2.6 × 10^5 cells/mL with no
+   solvent, DMSO 0.1% and 0.5%, ethanol 0.1% and 0.5% (7 µL or 35 µL solvent).
+   Plate 1 mL per well as in the plate map: plates 3 and 4, and plate 5 for
+   ethanol 0.5%.
+2. Challenge as in E4, step 7, with the same solvent in the challenge tube instead
+   of the polarizer: 3,500 µL medium + 3.5 µL (0.1%) or 17.5 µL (0.5%) solvent +
+   35 µL L1 or medium. 1 mL per well.
+3. Harvest, ELISA and qPCR as in E4, steps 9 to 13.
+4. Passes at a given percentage if LPS-induced IL-6 is within 20% of the no-solvent
+   wells, the genes stay within the no-solvent wells, and morphology is unchanged.
+   The RNA yield per well (NanoDrop) and the housekeeper Cp are the cell-number
+   check: a solvent that kills cells gives less RNA and a later housekeeper Cp.
 
 ## E4 and E5 condition sheet
 
-Every condition on the E4/E5 plate (plate map above): why it is there, what it
-should show, and how it is measured. All of them are read by IL-6 ELISA (C5);
-Griess (X04) is not needed. IL-4 polarization itself does not show in IL-6: on this
-plate only its effect on the LPS response is read. Its own readout is qPCR of Arg1,
-Chil3, Retnla and Mrc1 (X01), not part of this page.
+Every condition on the five 12-well plates (plate map above): why it is there, what
+it should show, and how it is measured. Every well gives both readouts: IL-6 by
+ELISA (C5) from the supernatant, genes by qPCR (X01) from the cells. Griess (X04)
+is not needed.
 
-| Condition | Wells | Why this condition | Expected readout | Test |
+| Condition | Plate, column | Why this condition | Expected IL-6 (ELISA) | Expected genes (qPCR) |
 |---|---|---|---|---|
-| **E4, 96-well** | | | | |
-| M(-), no LPS | B2–D2 | baseline of unpolarized cells | IL-6 at baseline | IL-6 ELISA |
-| M(-) + LPS | E2–G2 | positive control; the reference every fold change is calculated against | IL-6 high (fold change 1 by definition) | IL-6 ELISA |
-| IFNγ, no LPS | B3–D3 | IFNγ alone primes, it gives little output: shows that the IL-6 needs the second signal | IL-6 at baseline | IL-6 ELISA |
-| IFNγ + LPS | E3–G3 | priming: signal 1 (IFNγ) plus signal 2 (LPS) | IL-6 above M(-) + LPS (fold change > 1); run neat and 1:5 | IL-6 ELISA |
-| IL-4, no LPS | B4–D4 | IL-4 alone polarizes, but not towards IL-6: background check | IL-6 at baseline | IL-6 ELISA |
-| IL-4 + LPS | E4–G4 | does M(IL-4) dampen the LPS response? | IL-6 about equal to M(-) + LPS or slightly below (fold change about 1) | IL-6 ELISA |
-| IL-10, no LPS | B5–D5 | suppression has nothing to act on without a stimulus: background check | IL-6 at baseline | IL-6 ELISA |
-| IL-10 + LPS | E5–G5 | suppression of the LPS response | IL-6 below M(-) + LPS (fold change < 1) | IL-6 ELISA |
-| **E5, 96-well** | | | | |
-| No solvent, no LPS | B6–D6 | E5 reference without solvent | IL-6 at baseline | IL-6 ELISA |
-| No solvent + LPS | E6–G6 | E5 reference for the LPS response | IL-6 high, like M(-) + LPS | IL-6 ELISA |
-| DMSO 0.1%, no LPS | B7–D7 | the C2 vehicle dose (ATRA): does the solvent alone make IL-6? | IL-6 at baseline | IL-6 ELISA |
-| DMSO 0.1% + LPS | E7–G7 | does the solvent change the LPS response? | IL-6 within 20% of no solvent + LPS | IL-6 ELISA; viability (trypan blue or MTT) |
-| DMSO 0.5%, no LPS | B8–D8 | five times the C2 dose: safety margin | IL-6 at baseline | IL-6 ELISA |
-| DMSO 0.5% + LPS | E8–G8 | as above, at the margin | IL-6 within 20% of no solvent + LPS; may drop | IL-6 ELISA; viability |
-| Ethanol 0.1%, no LPS | B9–D9 | the C2 vehicle dose (PGE2): does the solvent alone make IL-6? | IL-6 at baseline | IL-6 ELISA |
-| Ethanol 0.1% + LPS | E9–G9 | does the solvent change the LPS response? | IL-6 within 20% of no solvent + LPS | IL-6 ELISA; viability |
-| Ethanol 0.5%, no LPS | B10–D10 | safety margin | IL-6 at baseline | IL-6 ELISA |
-| Ethanol 0.5% + LPS | E10–G10 | as above, at the margin | IL-6 within 20% of no solvent + LPS; may drop | IL-6 ELISA; viability |
-| **Plate controls** | | | | |
-| Medium, no cells | B11–D11 | contamination of medium or reagents; ELISA background | IL-6 below the lowest standard | IL-6 ELISA |
+| **E4** | | | | |
+| M(-), no LPS | 1, col 1 | baseline of unpolarized cells; the qPCR reference | baseline | reference (fold change 1) |
+| M(-) + LPS | 2, col 1 | positive control; the reference for the ELISA fold changes | high (fold change 1) | Nos2 up |
+| IFNγ, no LPS | 1, col 2 | IFNγ alone primes, it gives little output | baseline | Nos2 slightly up |
+| IFNγ + LPS | 2, col 2 | priming: signal 1 (IFNγ) plus signal 2 (LPS) | above M(-) + LPS (> 1) | Nos2 highest of all |
+| IL-4, no LPS | 1, col 3 | IL-4 polarizes on its own, without a second signal | baseline | Arg1, Chil3, Retnla, Mrc1 up |
+| IL-4 + LPS | 2, col 3 | does M(IL-4) dampen the LPS response? | about M(-) + LPS (about 1) | IL-4 genes up; Nos2 below M(-) + LPS |
+| IL-10, no LPS | 1, col 4 | suppression has nothing to act on without a stimulus | baseline | about 1 |
+| IL-10 + LPS | 2, col 4 | suppression of the LPS response | below M(-) + LPS (< 1) | Nos2 below M(-) + LPS |
+| **E5** | | | | |
+| No solvent, no LPS | 3, col 1 | E5 reference without solvent | baseline | reference for E5 |
+| No solvent + LPS | 4, col 1 | E5 reference for the LPS response | high, like M(-) + LPS | Nos2 up |
+| DMSO 0.1%, no LPS | 3, col 2 | the C2 vehicle dose (ATRA): does the solvent alone act? | baseline | as no solvent |
+| DMSO 0.1% + LPS | 4, col 2 | does the solvent change the LPS response? | within 20% of no solvent + LPS | as no solvent + LPS |
+| DMSO 0.5%, no LPS | 3, col 3 | five times the C2 dose: safety margin | baseline | as no solvent |
+| DMSO 0.5% + LPS | 4, col 3 | as above, at the margin | within 20% of no solvent + LPS; may drop | as no solvent + LPS; may drop |
+| Ethanol 0.1%, no LPS | 3, col 4 | the C2 vehicle dose (PGE2): does the solvent alone act? | baseline | as no solvent |
+| Ethanol 0.1% + LPS | 4, col 4 | does the solvent change the LPS response? | within 20% of no solvent + LPS | as no solvent + LPS |
+| Ethanol 0.5%, no LPS | 5, col 1 | safety margin | baseline | as no solvent |
+| Ethanol 0.5% + LPS | 5, col 2 | as above, at the margin | within 20% of no solvent + LPS; may drop | as no solvent + LPS; may drop |
+| **Plate control** | | | | |
+| Medium, no cells | 5, col 3 | contamination of medium or reagents; ELISA background | below the lowest standard | none (no cells) |
 
 Baseline: at or near the lowest standard of the ELISA, like the M(-) wells without
-LPS. The expected directions come from the C2 menu (mostly shown in RAW 264.7) and
-are what E4 tests on J774A.1. The 20% limit of E5 is a working threshold
-`[TODO: agree with the course lead]`.
+LPS. The expected directions come from the C2 menu and the literature on mouse
+macrophages (mostly RAW 264.7); E4 tests them on J774A.1. The 20% limit of E5 is a
+working threshold `[TODO: agree with the course lead]`.
+
+ELISA size: 57 supernatants, with the dilutions of E4 step 12 about 60 wells plus
+the standard curve in duplicate (16 wells): one ELISA plate.
+
+qPCR size: 54 lysates × 7 genes in technical duplicates, plus no-RT and
+no-template controls, is about 800 wells: two 384-well plates.
 
 ## E6 PAMP menu and TAK-242
 
@@ -238,9 +281,12 @@ triplicates, IL-6 at 16 h.
 
 ## Controls
 
-- Medium-only wells on every plate: contamination of medium or reagents.
+- Medium-only wells on every 96-well plate, and on plate 5 of E4/E5: contamination
+  of medium or reagents.
 - Vehicle wells (PBS for cytokines, medium for LPS, solvent for E5 and E6).
-- M(-) + LPS on every challenge plate: the positive control all comparisons use.
+- M(-) + LPS (E3, E4, E6) and no solvent + LPS (E5): the positive control all
+  comparisons use.
+- qPCR: no-RT control per sample, no-template control per primer pair (X01).
 
 ## Checkpoints
 
@@ -263,9 +309,11 @@ Per experiment, into the notebook and back into the protocol line it answers:
 - E3: IL-6 per LPS dose with and without polymyxin B, the chosen course dose, the
   plot of IL-6 against log LPS; tidy CSV and the output of
   `code/elisa/elisa_standard_curve.R`.
-- E4, E5, E6: IL-6 per condition and fold changes, photographs before challenge and
-  before harvest; which polarizers, vehicles and PAMPs
-  stay on the menu.
+- E4, E5: IL-6 per condition and fold changes; Cp table and ΔΔCt per gene and
+  condition; NanoDrop values; lysate freezer positions; photographs before
+  challenge and before harvest; which polarizers and vehicles stay on the menu.
+- E6: IL-6 per condition and fold changes, photographs before challenge and
+  before harvest; which PAMPs stay on the menu.
 
 Commit one experiment at a time, with the date and the key value in the message.
 

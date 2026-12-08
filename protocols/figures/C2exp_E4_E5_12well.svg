@@ -1,0 +1,189 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1030' height='690' viewBox='0 0 1030 690'>
+<rect width='1030' height='690' fill='white'/>
+<text x='515.0' y='30.0' font-family='Helvetica, Arial, sans-serif' font-size='15' text-anchor='middle' font-weight='bold' fill='#222' >E4 and E5 on 12-well plates: one condition per column, rows A–C = triplicates, 1 mL per well</text>
+<rect x='40' y='90' width='290.0' height='240.0' rx='10' fill='#fafafa' stroke='#555' stroke-width='1.5'/>
+<text x='185.0' y='80.0' font-family='Helvetica, Arial, sans-serif' font-size='14' text-anchor='middle' font-weight='bold' fill='#222' >Plate 1: E4, no LPS</text>
+<text x='110.0' y='120.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >1</text>
+<text x='160.0' y='120.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >2</text>
+<text x='210.0' y='120.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >3</text>
+<text x='260.0' y='120.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >4</text>
+<text x='62.5' y='164.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >A</text>
+<circle cx='110.0' cy='160.0' r='20' fill='#bdbdbd' stroke='#444' stroke-width='1'/>
+<text x='110.0' y='163.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' >M(-)</text>
+<circle cx='160.0' cy='160.0' r='20' fill='#d55e00' stroke='#444' stroke-width='1'/>
+<text x='160.0' y='163.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='white' >IFNγ</text>
+<circle cx='210.0' cy='160.0' r='20' fill='#0072b2' stroke='#444' stroke-width='1'/>
+<text x='210.0' y='163.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='white' >IL-4</text>
+<circle cx='260.0' cy='160.0' r='20' fill='#009e73' stroke='#444' stroke-width='1'/>
+<text x='260.0' y='163.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='white' >IL-10</text>
+<text x='62.5' y='214.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >B</text>
+<circle cx='110.0' cy='210.0' r='20' fill='#bdbdbd' stroke='#444' stroke-width='1'/>
+<text x='110.0' y='213.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' >M(-)</text>
+<circle cx='160.0' cy='210.0' r='20' fill='#d55e00' stroke='#444' stroke-width='1'/>
+<text x='160.0' y='213.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='white' >IFNγ</text>
+<circle cx='210.0' cy='210.0' r='20' fill='#0072b2' stroke='#444' stroke-width='1'/>
+<text x='210.0' y='213.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='white' >IL-4</text>
+<circle cx='260.0' cy='210.0' r='20' fill='#009e73' stroke='#444' stroke-width='1'/>
+<text x='260.0' y='213.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='white' >IL-10</text>
+<text x='62.5' y='264.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >C</text>
+<circle cx='110.0' cy='260.0' r='20' fill='#bdbdbd' stroke='#444' stroke-width='1'/>
+<text x='110.0' y='263.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' >M(-)</text>
+<circle cx='160.0' cy='260.0' r='20' fill='#d55e00' stroke='#444' stroke-width='1'/>
+<text x='160.0' y='263.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='white' >IFNγ</text>
+<circle cx='210.0' cy='260.0' r='20' fill='#0072b2' stroke='#444' stroke-width='1'/>
+<text x='210.0' y='263.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='white' >IL-4</text>
+<circle cx='260.0' cy='260.0' r='20' fill='#009e73' stroke='#444' stroke-width='1'/>
+<text x='260.0' y='263.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='white' >IL-10</text>
+<rect x='370' y='90' width='290.0' height='240.0' rx='10' fill='#fafafa' stroke='#555' stroke-width='1.5'/>
+<text x='515.0' y='80.0' font-family='Helvetica, Arial, sans-serif' font-size='14' text-anchor='middle' font-weight='bold' fill='#222' >Plate 2: E4, + LPS</text>
+<text x='440.0' y='120.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >1</text>
+<text x='490.0' y='120.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >2</text>
+<text x='540.0' y='120.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >3</text>
+<text x='590.0' y='120.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >4</text>
+<text x='392.5' y='164.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >A</text>
+<circle cx='440.0' cy='160.0' r='20' fill='#bdbdbd' stroke='#444' stroke-width='1'/>
+<text x='440.0' y='163.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' >M(-)</text>
+<circle cx='490.0' cy='160.0' r='20' fill='#d55e00' stroke='#444' stroke-width='1'/>
+<text x='490.0' y='163.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='white' >IFNγ</text>
+<circle cx='540.0' cy='160.0' r='20' fill='#0072b2' stroke='#444' stroke-width='1'/>
+<text x='540.0' y='163.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='white' >IL-4</text>
+<circle cx='590.0' cy='160.0' r='20' fill='#009e73' stroke='#444' stroke-width='1'/>
+<text x='590.0' y='163.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='white' >IL-10</text>
+<text x='392.5' y='214.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >B</text>
+<circle cx='440.0' cy='210.0' r='20' fill='#bdbdbd' stroke='#444' stroke-width='1'/>
+<text x='440.0' y='213.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' >M(-)</text>
+<circle cx='490.0' cy='210.0' r='20' fill='#d55e00' stroke='#444' stroke-width='1'/>
+<text x='490.0' y='213.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='white' >IFNγ</text>
+<circle cx='540.0' cy='210.0' r='20' fill='#0072b2' stroke='#444' stroke-width='1'/>
+<text x='540.0' y='213.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='white' >IL-4</text>
+<circle cx='590.0' cy='210.0' r='20' fill='#009e73' stroke='#444' stroke-width='1'/>
+<text x='590.0' y='213.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='white' >IL-10</text>
+<text x='392.5' y='264.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >C</text>
+<circle cx='440.0' cy='260.0' r='20' fill='#bdbdbd' stroke='#444' stroke-width='1'/>
+<text x='440.0' y='263.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' >M(-)</text>
+<circle cx='490.0' cy='260.0' r='20' fill='#d55e00' stroke='#444' stroke-width='1'/>
+<text x='490.0' y='263.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='white' >IFNγ</text>
+<circle cx='540.0' cy='260.0' r='20' fill='#0072b2' stroke='#444' stroke-width='1'/>
+<text x='540.0' y='263.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='white' >IL-4</text>
+<circle cx='590.0' cy='260.0' r='20' fill='#009e73' stroke='#444' stroke-width='1'/>
+<text x='590.0' y='263.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='white' >IL-10</text>
+<rect x='40' y='410' width='290.0' height='240.0' rx='10' fill='#fafafa' stroke='#555' stroke-width='1.5'/>
+<text x='185.0' y='400.0' font-family='Helvetica, Arial, sans-serif' font-size='14' text-anchor='middle' font-weight='bold' fill='#222' >Plate 3: E5, no LPS</text>
+<text x='110.0' y='440.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >1</text>
+<text x='160.0' y='440.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >2</text>
+<text x='210.0' y='440.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >3</text>
+<text x='260.0' y='440.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >4</text>
+<text x='62.5' y='484.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >A</text>
+<circle cx='110.0' cy='480.0' r='20' fill='#ffffff' stroke='#444' stroke-width='1'/>
+<text x='110.0' y='483.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' >none</text>
+<circle cx='160.0' cy='480.0' r='20' fill='#d4b9e3' stroke='#444' stroke-width='1'/>
+<text x='160.0' y='483.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' >D 0.1</text>
+<circle cx='210.0' cy='480.0' r='20' fill='#8e5aa8' stroke='#444' stroke-width='1'/>
+<text x='210.0' y='483.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='white' >D 0.5</text>
+<circle cx='260.0' cy='480.0' r='20' fill='#f9d9a6' stroke='#444' stroke-width='1'/>
+<text x='260.0' y='483.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' >E 0.1</text>
+<text x='62.5' y='534.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >B</text>
+<circle cx='110.0' cy='530.0' r='20' fill='#ffffff' stroke='#444' stroke-width='1'/>
+<text x='110.0' y='533.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' >none</text>
+<circle cx='160.0' cy='530.0' r='20' fill='#d4b9e3' stroke='#444' stroke-width='1'/>
+<text x='160.0' y='533.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' >D 0.1</text>
+<circle cx='210.0' cy='530.0' r='20' fill='#8e5aa8' stroke='#444' stroke-width='1'/>
+<text x='210.0' y='533.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='white' >D 0.5</text>
+<circle cx='260.0' cy='530.0' r='20' fill='#f9d9a6' stroke='#444' stroke-width='1'/>
+<text x='260.0' y='533.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' >E 0.1</text>
+<text x='62.5' y='584.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >C</text>
+<circle cx='110.0' cy='580.0' r='20' fill='#ffffff' stroke='#444' stroke-width='1'/>
+<text x='110.0' y='583.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' >none</text>
+<circle cx='160.0' cy='580.0' r='20' fill='#d4b9e3' stroke='#444' stroke-width='1'/>
+<text x='160.0' y='583.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' >D 0.1</text>
+<circle cx='210.0' cy='580.0' r='20' fill='#8e5aa8' stroke='#444' stroke-width='1'/>
+<text x='210.0' y='583.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='white' >D 0.5</text>
+<circle cx='260.0' cy='580.0' r='20' fill='#f9d9a6' stroke='#444' stroke-width='1'/>
+<text x='260.0' y='583.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' >E 0.1</text>
+<rect x='370' y='410' width='290.0' height='240.0' rx='10' fill='#fafafa' stroke='#555' stroke-width='1.5'/>
+<text x='515.0' y='400.0' font-family='Helvetica, Arial, sans-serif' font-size='14' text-anchor='middle' font-weight='bold' fill='#222' >Plate 4: E5, + LPS</text>
+<text x='440.0' y='440.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >1</text>
+<text x='490.0' y='440.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >2</text>
+<text x='540.0' y='440.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >3</text>
+<text x='590.0' y='440.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >4</text>
+<text x='392.5' y='484.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >A</text>
+<circle cx='440.0' cy='480.0' r='20' fill='#ffffff' stroke='#444' stroke-width='1'/>
+<text x='440.0' y='483.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' >none</text>
+<circle cx='490.0' cy='480.0' r='20' fill='#d4b9e3' stroke='#444' stroke-width='1'/>
+<text x='490.0' y='483.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' >D 0.1</text>
+<circle cx='540.0' cy='480.0' r='20' fill='#8e5aa8' stroke='#444' stroke-width='1'/>
+<text x='540.0' y='483.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='white' >D 0.5</text>
+<circle cx='590.0' cy='480.0' r='20' fill='#f9d9a6' stroke='#444' stroke-width='1'/>
+<text x='590.0' y='483.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' >E 0.1</text>
+<text x='392.5' y='534.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >B</text>
+<circle cx='440.0' cy='530.0' r='20' fill='#ffffff' stroke='#444' stroke-width='1'/>
+<text x='440.0' y='533.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' >none</text>
+<circle cx='490.0' cy='530.0' r='20' fill='#d4b9e3' stroke='#444' stroke-width='1'/>
+<text x='490.0' y='533.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' >D 0.1</text>
+<circle cx='540.0' cy='530.0' r='20' fill='#8e5aa8' stroke='#444' stroke-width='1'/>
+<text x='540.0' y='533.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='white' >D 0.5</text>
+<circle cx='590.0' cy='530.0' r='20' fill='#f9d9a6' stroke='#444' stroke-width='1'/>
+<text x='590.0' y='533.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' >E 0.1</text>
+<text x='392.5' y='584.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >C</text>
+<circle cx='440.0' cy='580.0' r='20' fill='#ffffff' stroke='#444' stroke-width='1'/>
+<text x='440.0' y='583.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' >none</text>
+<circle cx='490.0' cy='580.0' r='20' fill='#d4b9e3' stroke='#444' stroke-width='1'/>
+<text x='490.0' y='583.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' >D 0.1</text>
+<circle cx='540.0' cy='580.0' r='20' fill='#8e5aa8' stroke='#444' stroke-width='1'/>
+<text x='540.0' y='583.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='white' >D 0.5</text>
+<circle cx='590.0' cy='580.0' r='20' fill='#f9d9a6' stroke='#444' stroke-width='1'/>
+<text x='590.0' y='583.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' >E 0.1</text>
+<rect x='700' y='410' width='290.0' height='240.0' rx='10' fill='#fafafa' stroke='#555' stroke-width='1.5'/>
+<text x='845.0' y='400.0' font-family='Helvetica, Arial, sans-serif' font-size='14' text-anchor='middle' font-weight='bold' fill='#222' >Plate 5: E5, ethanol 0.5%</text>
+<text x='770.0' y='440.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >1</text>
+<text x='820.0' y='440.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >2</text>
+<text x='870.0' y='440.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >3</text>
+<text x='920.0' y='440.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >4</text>
+<text x='722.5' y='484.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >A</text>
+<circle cx='770.0' cy='480.0' r='20' fill='#e69f00' stroke='#444' stroke-width='1'/>
+<text x='770.0' y='483.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' >E 0.5</text>
+<circle cx='820.0' cy='480.0' r='20' fill='#e69f00' stroke='#444' stroke-width='1'/>
+<text x='820.0' y='483.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' >E 0.5</text>
+<circle cx='870.0' cy='480.0' r='20' fill='#ffffff' stroke='#444' stroke-width='1' stroke-dasharray='3,2'/>
+<circle cx='920.0' cy='480.0' r='20' fill='#ffffff' stroke='#444' stroke-width='1'/>
+<text x='722.5' y='534.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >B</text>
+<circle cx='770.0' cy='530.0' r='20' fill='#e69f00' stroke='#444' stroke-width='1'/>
+<text x='770.0' y='533.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' >E 0.5</text>
+<circle cx='820.0' cy='530.0' r='20' fill='#e69f00' stroke='#444' stroke-width='1'/>
+<text x='820.0' y='533.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' >E 0.5</text>
+<circle cx='870.0' cy='530.0' r='20' fill='#ffffff' stroke='#444' stroke-width='1' stroke-dasharray='3,2'/>
+<circle cx='920.0' cy='530.0' r='20' fill='#ffffff' stroke='#444' stroke-width='1'/>
+<text x='722.5' y='584.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >C</text>
+<circle cx='770.0' cy='580.0' r='20' fill='#e69f00' stroke='#444' stroke-width='1'/>
+<text x='770.0' y='583.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' >E 0.5</text>
+<circle cx='820.0' cy='580.0' r='20' fill='#e69f00' stroke='#444' stroke-width='1'/>
+<text x='820.0' y='583.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' >E 0.5</text>
+<circle cx='870.0' cy='580.0' r='20' fill='#ffffff' stroke='#444' stroke-width='1' stroke-dasharray='3,2'/>
+<circle cx='920.0' cy='580.0' r='20' fill='#ffffff' stroke='#444' stroke-width='1'/>
+<text x='770.0' y='666.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#555' >no LPS</text>
+<text x='820.0' y='666.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#555' >+ LPS</text>
+<text x='870.0' y='666.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#555' >no cells</text>
+<text x='920.0' y='666.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#555' >empty</text>
+<text x='720.0' y='105.0' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='start' font-weight='bold' fill='#222' >Wells</text>
+<circle cx='728' cy='119' r='8' fill='#bdbdbd' stroke='#444'/>
+<text x='744.0' y='123.0' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='start' font-weight='normal' fill='#222' >M(-): PBS</text>
+<circle cx='728' cy='139' r='8' fill='#d55e00' stroke='#444'/>
+<text x='744.0' y='143.0' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='start' font-weight='normal' fill='#222' >IFNγ 20 ng/mL</text>
+<circle cx='728' cy='159' r='8' fill='#0072b2' stroke='#444'/>
+<text x='744.0' y='163.0' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='start' font-weight='normal' fill='#222' >IL-4 20 ng/mL</text>
+<circle cx='728' cy='179' r='8' fill='#009e73' stroke='#444'/>
+<text x='744.0' y='183.0' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='start' font-weight='normal' fill='#222' >IL-10 20 ng/mL</text>
+<circle cx='728' cy='199' r='8' fill='#ffffff' stroke='#444'/>
+<text x='744.0' y='203.0' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='start' font-weight='normal' fill='#222' >none: no solvent</text>
+<circle cx='728' cy='219' r='8' fill='#d4b9e3' stroke='#444'/>
+<text x='744.0' y='223.0' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='start' font-weight='normal' fill='#222' >DMSO 0.1%</text>
+<circle cx='728' cy='239' r='8' fill='#8e5aa8' stroke='#444'/>
+<text x='744.0' y='243.0' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='start' font-weight='normal' fill='#222' >DMSO 0.5%</text>
+<circle cx='728' cy='259' r='8' fill='#f9d9a6' stroke='#444'/>
+<text x='744.0' y='263.0' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='start' font-weight='normal' fill='#222' >ethanol 0.1%</text>
+<circle cx='728' cy='279' r='8' fill='#e69f00' stroke='#444'/>
+<text x='744.0' y='283.0' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='start' font-weight='normal' fill='#222' >ethanol 0.5%</text>
+<circle cx='728' cy='299' r='8' fill='#ffffff' stroke='#444' stroke-dasharray='3,2'/>
+<text x='744.0' y='303.0' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='start' font-weight='normal' fill='#222' >medium, no cells</text>
+<text x='720.0' y='331.0' font-family='Helvetica, Arial, sans-serif' font-size='11' text-anchor='start' font-weight='normal' fill='#555' >Every well: supernatant to ELISA, cells to qPCR.</text>
+</svg>
