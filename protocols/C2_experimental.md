@@ -67,9 +67,12 @@ Day 0
 3. Seed 6-well plates, 2 mL per well: 8 wells at 6 × 10^5 (the C1 flow density)
    and 8 wells at 2 × 10^5 (stays in log phase longer). Seed one 96-well plate,
    6 inner wells at 2 × 10^4 in 200 µL (the C1 ELISA density). Record the seeding
-   time as t = 0.
+   time as t = 0. Use four 6-well plates, one per time point, so that the plates
+   not yet due stay closed in the incubator.
 4. Incubate at **`37 °C, 5% CO2`**. Photograph the 96-well wells at 10× at
    **`2 h`** and **`4 h`**: are the cells attached and spreading?
+
+![E1 plate maps: four 6-well plates, one per time point, and the 96-well attachment plate](figures/C2exp_E1_plates.svg)
 
 Day 1 to day 4
 
@@ -144,6 +147,8 @@ Day 1, 09:00
    | F | LPS 100 | LPS 100 + PMB |
    | G | medium, no cells | |
 
+   ![E3 plate map: LPS ladder in rows B to F, polymyxin B in columns 5 to 7, medium-only wells in G2 to G4](figures/C2exp_E3_plate.svg)
+
 7. Incubate at **`37 °C, 5% CO2, 16 h`**. Record the clock time. Coat the ELISA plate
    at 16:30 (C5).
 
@@ -175,6 +180,10 @@ Day 0, afternoon
    the working dilution, or 30 µL PBS for M(-). Mix by inverting.
 3. Plate 200 µL per well, 6 wells per condition (3 for the challenge, 3 without),
    inner wells, 3 medium-only wells. Record the time: start of polarization.
+   Plate map with E5 on the same plate: one condition per column, rows B to D
+   without challenge, rows E to G for the LPS challenge.
+
+![E4 and E5 plate map: polarizers in columns 2 to 5, solvents in columns 6 to 10, medium-only in B11 to D11](figures/C2exp_E4_E5_plate.svg)
 
 > [!NOTE]
 > C2 adds polarizers as 100× stocks in medium (10 µL per mL). This page uses the
@@ -186,6 +195,8 @@ Day 0, afternoon
 Optional RNA arm, same day (lab SOP format): seed a 12-well plate at 2.6 × 10^5
 cells in 1 mL per well, 3 wells each of M(-), IFNγ, IL-4, IL-10; per condition
 3,136 µL at 2.6 × 10^5 cells/mL + 64 µL working dilution (or PBS).
+
+![E4 RNA arm: 12-well plate, one condition per column, triplicates](figures/C2exp_E4_rna_12well.svg)
 
 Day 1, 09:00
 
@@ -227,7 +238,8 @@ Fits on the E4 plate (30 more inner wells). Answers whether 0.1% DMSO or ethanol
 the vehicle of dexamethasone, ATRA and PGE2 in C2, changes the cells.
 
 1. At seeding (E4, step 2), make suspensions with no solvent, DMSO 0.1% and 0.5%,
-   ethanol 0.1% and 0.5% (1.5 mL each; 1.5 µL or 7.5 µL solvent).
+   ethanol 0.1% and 0.5% (1.5 mL each; 1.5 µL or 7.5 µL solvent). They go into
+   columns 6 to 10 of the E4 plate map.
 2. Challenge with and without LPS as in E4, with the same solvent in the challenge
    tube, triplicates. Read IL-6.
 3. Passes at a given percentage if LPS-induced IL-6 is within 20% of the no-solvent

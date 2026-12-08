@@ -1,0 +1,38 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='486' height='448' viewBox='0 0 486 448'>
+<rect width='486' height='448' fill='white'/>
+<text x='243.0' y='28.0' font-family='Helvetica, Arial, sans-serif' font-size='15' text-anchor='middle' font-weight='bold' fill='#222' >E4 optional RNA arm, 12-well</text>
+<rect x='40' y='60' width='406.0' height='336.0' rx='10' fill='#fafafa' stroke='#555' stroke-width='1.5'/>
+<text x='138.0' y='102.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >1</text>
+<text x='208.0' y='102.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >2</text>
+<text x='278.0' y='102.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >3</text>
+<text x='348.0' y='102.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >4</text>
+<text x='71.5' y='162.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >A</text>
+<circle cx='138.0' cy='158.0' r='28' fill='#bdbdbd' stroke='#444' stroke-width='1'/>
+<text x='138.0' y='161.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' >M(-)</text>
+<circle cx='208.0' cy='158.0' r='28' fill='#d55e00' stroke='#444' stroke-width='1'/>
+<text x='208.0' y='161.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='white' >IFNγ</text>
+<circle cx='278.0' cy='158.0' r='28' fill='#0072b2' stroke='#444' stroke-width='1'/>
+<text x='278.0' y='161.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='white' >IL-4</text>
+<circle cx='348.0' cy='158.0' r='28' fill='#009e73' stroke='#444' stroke-width='1'/>
+<text x='348.0' y='161.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='white' >IL-10</text>
+<text x='71.5' y='232.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >B</text>
+<circle cx='138.0' cy='228.0' r='28' fill='#bdbdbd' stroke='#444' stroke-width='1'/>
+<text x='138.0' y='231.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' >M(-)</text>
+<circle cx='208.0' cy='228.0' r='28' fill='#d55e00' stroke='#444' stroke-width='1'/>
+<text x='208.0' y='231.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='white' >IFNγ</text>
+<circle cx='278.0' cy='228.0' r='28' fill='#0072b2' stroke='#444' stroke-width='1'/>
+<text x='278.0' y='231.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='white' >IL-4</text>
+<circle cx='348.0' cy='228.0' r='28' fill='#009e73' stroke='#444' stroke-width='1'/>
+<text x='348.0' y='231.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='white' >IL-10</text>
+<text x='71.5' y='302.0' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >C</text>
+<circle cx='138.0' cy='298.0' r='28' fill='#bdbdbd' stroke='#444' stroke-width='1'/>
+<text x='138.0' y='301.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' >M(-)</text>
+<circle cx='208.0' cy='298.0' r='28' fill='#d55e00' stroke='#444' stroke-width='1'/>
+<text x='208.0' y='301.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='white' >IFNγ</text>
+<circle cx='278.0' cy='298.0' r='28' fill='#0072b2' stroke='#444' stroke-width='1'/>
+<text x='278.0' y='301.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='white' >IL-4</text>
+<circle cx='348.0' cy='298.0' r='28' fill='#009e73' stroke='#444' stroke-width='1'/>
+<text x='348.0' y='301.5' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='white' >IL-10</text>
+<text x='243.0' y='418.0' font-family='Helvetica, Arial, sans-serif' font-size='11' text-anchor='middle' font-weight='normal' fill='#222' >2.6 × 10⁵ cells in 1 mL per well, polarizer 20 ng/mL</text>
+<text x='243.0' y='434.0' font-family='Helvetica, Arial, sans-serif' font-size='11' text-anchor='middle' font-weight='normal' fill='#222' >Lyse on day 1 (step 8), no LPS</text>
+</svg>
