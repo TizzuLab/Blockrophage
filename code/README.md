@@ -61,6 +61,7 @@ introduced a couple bugs for teaching purposes.
 | Folder | Purpose | Input | Output |
 |---|---|---|---|
 | [`elisa/`](elisa/README.md) | Four-parameter logistic standard curve, concentration table, plots by condition (C5). Runs on the lab's IL-6 example data | tidy CSV (one row per well) | `elisa_results.csv`, `elisa_summary.csv`, figure |
+| [`growth/`](growth/doubling_time.R) | Doubling time and lag of J774A.1 from the 6-well counts of C1 experimental, E1 (E2) | `growth/data/C1exp_E1_counts.csv` (one row per well) | per-well and summary tables, doubling time, figure in `growth/output/` |
 | [`flow/`](flow/panel_spectra.R) | Emission spectra of the flow panels by laser with the detector filters, and a theoretical spillover matrix (C3, X02) | public spectra from FPbase, downloaded by the script | four figures in `protocols/figures/`, matrices as CSV in `flow/output/` |
 | [`scrnaseq/`](scrnaseq/README.md) | Experiment 2, three parts (below), five scripts; run from GEO in about 3 min | GEO matrices and a published signature table, downloaded by the scripts | figures, Seurat objects, scores |
 

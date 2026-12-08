@@ -1,0 +1,13 @@
+plate,well,time_h,density,cells_seeded,volume_ml,live_per_ml_1,live_per_ml_2,dead_per_ml_1,dead_per_ml_2,confluence_pct
+6-well 24 h,A1,24,low,700000,2,,,,,
+6-well 24 h,B1,24,low,700000,2,,,,,
+6-well 24 h,A2,24,mid,1000000,2,,,,,
+6-well 24 h,B2,24,mid,1000000,2,,,,,
+6-well 24 h,A3,24,high,1400000,2,,,,,
+6-well 24 h,B3,24,high,1400000,2,,,,,
+6-well 48 h,A1,48,low,310000,2,,,,,
+6-well 48 h,B1,48,low,310000,2,,,,,
+6-well 48 h,A2,48,mid,440000,2,,,,,
+6-well 48 h,B2,48,mid,440000,2,,,,,
+6-well 48 h,A3,48,high,620000,2,,,,,
+6-well 48 h,B3,48,high,620000,2,,,,,
