@@ -23,7 +23,7 @@ it answers; the result goes back into that line.
 | Exp | Question | Answers |
 |---|---|---|
 | E3 | LPS dose-response on J774A.1, ± polymyxin B | C5 worked example, C4 LPS dose and polymyxin B control |
-| E4 | Polarizer panel ± LPS challenge, optional RNA arm | C2 menu test, C5 dilution for M(IFNγ) + LPS |
+| E4 | Polarizer panel ± LPS challenge | C2 menu test, C5 dilution for M(IFNγ) + LPS |
 | E5 | Vehicle tolerance, DMSO and ethanol | C2 step 2 |
 | E6 | PAMP menu and TAK-242 on J774A.1 | C4 PAMP menu |
 
@@ -35,10 +35,9 @@ it answers; the result goes back into that line.
 - IFNγ, IL-4, IL-10, recombinant mouse, stocks at 100 µg/mL `[TODO: confirm the
   IFNγ and IL-10 stock concentrations on the vial; IL-4 is 100 µg/mL in the SOP]`
 - PBS for the cytokine working dilutions; DMSO and ethanol for E5
-- Plates: 6-well, 12-well (E4 RNA arm), 96-well flat-bottom; 96-well V-bottom for
-  clearing supernatants (Faust 6091901)
+- Plates: 96-well flat-bottom; 96-well V-bottom for clearing supernatants
+  (Faust 6091901)
 - Invitrogen Mouse IL-6 Uncoated ELISA Kit (88-7064-88)
-- RNA lysis buffer (Promega kit) for the E4 RNA arm
 - E6 only: Pam3CSK4, poly(I:C) HMW, R848, CpG ODN 1826, zymosan depleted, TAK-242,
   endotoxin-tested `[TODO: order; suppliers and catalogue numbers as in C4]`
 
@@ -141,12 +140,6 @@ Day 0, afternoon
 
 4. Incubate at **`37 °C, 5% CO2, about 19 h`**.
 
-Optional RNA arm, same day (lab SOP format): seed a 12-well plate at 2.6 × 10^5
-cells in 1 mL per well, 3 wells each of M(-), IFNγ, IL-4, IL-10; per condition
-3,136 µL at 2.6 × 10^5 cells/mL + 64 µL working dilution (or PBS).
-
-![E4 RNA arm: 12-well plate, one condition per column, triplicates](figures/C2exp_E4_rna_12well.svg)
-
 Day 1, 09:00
 
 5. Photograph one field per condition at 10× before anything is touched: the only
@@ -162,12 +155,10 @@ Day 1, 09:00
    Final: polarizer 20 ng/mL, LPS 100 ng/mL (or the dose E3 chose).
 7. Remove the medium, do not wash, and add 200 µL per well. Incubate
    **`37 °C, 5% CO2, 16 h`**. Coat the ELISA plate at 16:30.
-8. RNA arm: wash once with PBS on ice and lyse in Promega lysis buffer, or freeze
-   the lysate at −80 °C; record the freezer position per well.
 
 Day 2, 09:00
 
-9. Photograph, harvest and run the ELISA as in E3, steps 8 to 10. Run M(IFNγ) + LPS
+8. Photograph, harvest and run the ELISA as in E3, steps 8 to 10. Run M(IFNγ) + LPS
    neat and 1:5 (C5).
 
 Reading the result: fold change of each M(pol) + LPS over M(-) + LPS. IFNγ above 1
@@ -194,6 +185,44 @@ the vehicle of dexamethasone, ATRA and PGE2 in C2, changes the cells.
 3. Passes at a given percentage if LPS-induced IL-6 is within 20% of the no-solvent
    wells and morphology is unchanged; check viability by trypan blue on one scraped
    well per condition, or by MTT on the emptied wells (X05, step 10).
+
+## E4 and E5 condition sheet
+
+Every condition on the E4/E5 plate (plate map above): why it is there, what it
+should show, and how it is measured. All of them are read by IL-6 ELISA (C5);
+Griess (X04) is not needed. IL-4 polarization itself does not show in IL-6: on this
+plate only its effect on the LPS response is read. Its own readout is qPCR of Arg1,
+Chil3, Retnla and Mrc1 (X01), not part of this page.
+
+| Condition | Wells | Why this condition | Expected readout | Test |
+|---|---|---|---|---|
+| **E4, 96-well** | | | | |
+| M(-), no LPS | B2–D2 | baseline of unpolarized cells | IL-6 at baseline | IL-6 ELISA |
+| M(-) + LPS | E2–G2 | positive control; the reference every fold change is calculated against | IL-6 high (fold change 1 by definition) | IL-6 ELISA |
+| IFNγ, no LPS | B3–D3 | IFNγ alone primes, it gives little output: shows that the IL-6 needs the second signal | IL-6 at baseline | IL-6 ELISA |
+| IFNγ + LPS | E3–G3 | priming: signal 1 (IFNγ) plus signal 2 (LPS) | IL-6 above M(-) + LPS (fold change > 1); run neat and 1:5 | IL-6 ELISA |
+| IL-4, no LPS | B4–D4 | IL-4 alone polarizes, but not towards IL-6: background check | IL-6 at baseline | IL-6 ELISA |
+| IL-4 + LPS | E4–G4 | does M(IL-4) dampen the LPS response? | IL-6 about equal to M(-) + LPS or slightly below (fold change about 1) | IL-6 ELISA |
+| IL-10, no LPS | B5–D5 | suppression has nothing to act on without a stimulus: background check | IL-6 at baseline | IL-6 ELISA |
+| IL-10 + LPS | E5–G5 | suppression of the LPS response | IL-6 below M(-) + LPS (fold change < 1) | IL-6 ELISA |
+| **E5, 96-well** | | | | |
+| No solvent, no LPS | B6–D6 | E5 reference without solvent | IL-6 at baseline | IL-6 ELISA |
+| No solvent + LPS | E6–G6 | E5 reference for the LPS response | IL-6 high, like M(-) + LPS | IL-6 ELISA |
+| DMSO 0.1%, no LPS | B7–D7 | the C2 vehicle dose (ATRA): does the solvent alone make IL-6? | IL-6 at baseline | IL-6 ELISA |
+| DMSO 0.1% + LPS | E7–G7 | does the solvent change the LPS response? | IL-6 within 20% of no solvent + LPS | IL-6 ELISA; viability (trypan blue or MTT) |
+| DMSO 0.5%, no LPS | B8–D8 | five times the C2 dose: safety margin | IL-6 at baseline | IL-6 ELISA |
+| DMSO 0.5% + LPS | E8–G8 | as above, at the margin | IL-6 within 20% of no solvent + LPS; may drop | IL-6 ELISA; viability |
+| Ethanol 0.1%, no LPS | B9–D9 | the C2 vehicle dose (PGE2): does the solvent alone make IL-6? | IL-6 at baseline | IL-6 ELISA |
+| Ethanol 0.1% + LPS | E9–G9 | does the solvent change the LPS response? | IL-6 within 20% of no solvent + LPS | IL-6 ELISA; viability |
+| Ethanol 0.5%, no LPS | B10–D10 | safety margin | IL-6 at baseline | IL-6 ELISA |
+| Ethanol 0.5% + LPS | E10–G10 | as above, at the margin | IL-6 within 20% of no solvent + LPS; may drop | IL-6 ELISA; viability |
+| **Plate controls** | | | | |
+| Medium, no cells | B11–D11 | contamination of medium or reagents; ELISA background | IL-6 below the lowest standard | IL-6 ELISA |
+
+Baseline: at or near the lowest standard of the ELISA, like the M(-) wells without
+LPS. The expected directions come from the C2 menu (mostly shown in RAW 264.7) and
+are what E4 tests on J774A.1. The 20% limit of E5 is a working threshold
+`[TODO: agree with the course lead]`.
 
 ## E6 PAMP menu and TAK-242
 
@@ -235,7 +264,7 @@ Per experiment, into the notebook and back into the protocol line it answers:
   plot of IL-6 against log LPS; tidy CSV and the output of
   `code/elisa/elisa_standard_curve.R`.
 - E4, E5, E6: IL-6 per condition and fold changes, photographs before challenge and
-  before harvest, lysate freezer positions; which polarizers, vehicles and PAMPs
+  before harvest; which polarizers, vehicles and PAMPs
   stay on the menu.
 
 Commit one experiment at a time, with the date and the key value in the message.
