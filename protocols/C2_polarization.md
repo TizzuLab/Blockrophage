@@ -62,6 +62,9 @@ is the expected week 2 result for a dampener, not a reason to pivot.
   catalogue number of the lab's stock]`
 - Complete medium, warm (recipe in C1); DPBS, warm
 - 1.5 mL tubes for the 100× stocks, 5 mL or 15 mL tubes for the master mixes
+- For the frozen samples: 1.5 mL tubes for the supernatants, RNase-free tubes,
+  cold DPBS and RNA lysis buffer `[TODO: the lab's RNA SOP]` for the qPCR wells,
+  a −80 °C box
 - Vortex
 
 ## Before you start
@@ -70,6 +73,9 @@ is the expected week 2 result for a dampener, not a reason to pivot.
   plate, 6- or 12-well): vehicle, M(pol), LPS control, one well each, and a second set
   for the FMOs and the unstained and live/dead controls of C3. Week 3 (96-well, C4): the six conditions of the
   challenge in triplicate plus the inhibitor wells.
+- qPCR in week 2: add one 24-well per condition (vehicle, M(pol), LPS control) to
+  the plate map, at 1.2 × 10^5 cells in 500 µL (C1). The 6-well goes to flow
+  cytometry; a 96-well gives too little RNA for X01.
 - Stimuli are added as 100× stocks to the seeding suspension, 1 part in 100, so
   every well gets the same volume of additive and no medium change is needed.
 - Vortex the LPS vial before use and between every dilution step: LPS aggregates.
@@ -103,8 +109,33 @@ is the expected week 2 result for a dampener, not a reason to pivot.
 > Rock the plate in a cross pattern; do not swirl.
 
 5. Incubate overnight at **`37 °C, 5% CO2, about 19 h`**.
-6. Wednesday 09:00, week 2: harvest for flow cytometry (C3). Week 3: the challenge
-   goes onto the polarized cells (C4); the polarizer stays in the well.
+6. Wednesday 09:00, week 2: freeze the supernatant for the ELISA (step 7) and lyse
+   the qPCR wells (step 8) first, then harvest for flow cytometry (C3). Week 3: the
+   challenge goes onto the polarized cells (C4); the polarizer stays in the well.
+   The supernatants and lysates after the challenge are frozen in C4 (steps 5 to 7).
+7. Supernatant for the ELISA, week 2, from the 6-well of each condition before C3
+   scrapes it: take 1 mL of the medium into a labelled 1.5 mL tube and centrifuge
+   **`900 × g, 5 min`**. Transfer the cleared supernatant without touching the
+   pellet into three tubes of about 300 µL: one per ELISA run, plus a reserve.
+   Label: condition, "C2 wk2", date. Freeze at **`−80 °C`** until the ELISA (C5);
+   −20 °C is fine for a few days. One freeze-thaw at most.
+8. Cells for qPCR, week 2, from the extra 24-well of each condition (see Before you
+   start): aspirate the medium, wash once with 500 µL cold DPBS, add RNA lysis
+   buffer `[TODO: kit and volume per well, the lab's RNA SOP]`, pipette up and down
+   over the whole well, and transfer the lysate to a labelled RNase-free tube.
+   Freeze at **`−80 °C`**; the RNA is isolated later (X01, from step 2). Record the
+   box position of every tube.
+
+> [!WARNING]
+> Lyse before you freeze. Cells frozen without lysis buffer, as a pellet or in the
+> well, lose their RNA as they thaw. Work one condition at a time: a washed well
+> left without liquid dries out within minutes.
+
+> [!TIP]
+> For the ELISA, thaw the supernatants on ice, mix, and centrifuge
+> **`900 × g, 5 min`** again before loading: freezing precipitates debris that
+> sticks to the ELISA plate. Expect little IL-6 without a challenge: only the LPS
+> control should be clearly positive (see C2 experimental, E4).
 
 ## Controls
 
@@ -134,5 +165,6 @@ is the expected week 2 result for a dampener, not a reason to pivot.
 
 ## Output
 
-Plate map with the plating time, lot numbers and dilution tubes of the stimuli, and
-the photograph of each condition on Wednesday morning.
+Plate map with the plating time, lot numbers and dilution tubes of the stimuli, the
+photograph of each condition on Wednesday morning, and the freezer positions of the
+supernatants and lysates.
