@@ -251,13 +251,48 @@ a second day for that.
 Runs next to E4, from the same cells, on plates 3 to 5. Answers whether 0.1% DMSO
 or ethanol, the vehicle of dexamethasone, ATRA and PGE2 in C2, changes the cells.
 
-1. At seeding (E4, step 3), make suspensions of 7 mL at 2.6 × 10^5 cells/mL with no
-   solvent, DMSO 0.1% and 0.5%, ethanol 0.1% and 0.5% (7 µL or 35 µL solvent).
-   Plate 1 mL per well as in the plate map: plates 3 and 4, and plate 5 for
-   ethanol 0.5%.
-2. Challenge as in E4, step 7, with the same solvent in the challenge tube instead
-   of the polarizer: 3,500 µL medium + 3.5 µL (0.1%) or 17.5 µL (0.5%) solvent +
-   35 µL L1 or medium. 1 mL per well.
+1. At seeding (E4, step 3), one seeding suspension of 7 mL per solvent condition,
+   from the cells at 2.6 × 10^5/mL. Every tube gets 35 µL of additive (solvent
+   topped up with medium), so all conditions hold the same number of cells. Mix by
+   inverting. Plate 1 mL per well, 6 wells per suspension: 3 wells without LPS,
+   3 wells for the LPS challenge.
+
+   | Suspension | Cells at 2.6 × 10^5/mL | DMSO | Ethanol | Medium | Solvent final | Wells, no LPS | Wells, + LPS |
+   |---|---|---|---|---|---|---|---|
+   | S1 no solvent | 6,965 µL | – | – | 35 µL | 0 | plate 3, col 1 | plate 4, col 1 |
+   | S2 DMSO 0.1% | 6,965 µL | 7 µL | – | 28 µL | 0.1% | plate 3, col 2 | plate 4, col 2 |
+   | S3 DMSO 0.5% | 6,965 µL | 35 µL | – | – | 0.5% | plate 3, col 3 | plate 4, col 3 |
+   | S4 ethanol 0.1% | 6,965 µL | – | 7 µL | 28 µL | 0.1% | plate 3, col 4 | plate 4, col 4 |
+   | S5 ethanol 0.5% | 6,965 µL | – | 35 µL | – | 0.5% | plate 5, col 1 | plate 5, col 2 |
+
+   DMSO and ethanol undiluted (cell-culture grade); pipette them slowly, both are
+   viscous or volatile, and rinse the tip in the suspension.
+
+2. Day 1, 09:00: challenge as in E4, steps 6 to 8, with the same solvent in the
+   challenge tube instead of the polarizer, so the solvent stays on the cells at
+   the same percentage. One tube of 3,500 µL per column (3 wells of 1 mL plus
+   500 µL extra); make the solvent tubes first, add L1 last, and vortex L1 before
+   use.
+
+   | Tube | Medium | DMSO | Ethanol | L1 (10,000 ng/mL) | Medium instead of L1 | Final | Onto |
+   |---|---|---|---|---|---|---|---|
+   | T1 no solvent | 3,465 µL | – | – | – | 35 µL | 0, no LPS | plate 3, col 1 |
+   | T2 no solvent + LPS | 3,465 µL | – | – | 35 µL | – | 0, LPS 100 ng/mL | plate 4, col 1 |
+   | T3 DMSO 0.1% | 3,461.5 µL | 3.5 µL | – | – | 35 µL | 0.1%, no LPS | plate 3, col 2 |
+   | T4 DMSO 0.1% + LPS | 3,461.5 µL | 3.5 µL | – | 35 µL | – | 0.1%, LPS 100 ng/mL | plate 4, col 2 |
+   | T5 DMSO 0.5% | 3,447.5 µL | 17.5 µL | – | – | 35 µL | 0.5%, no LPS | plate 3, col 3 |
+   | T6 DMSO 0.5% + LPS | 3,447.5 µL | 17.5 µL | – | 35 µL | – | 0.5%, LPS 100 ng/mL | plate 4, col 3 |
+   | T7 ethanol 0.1% | 3,461.5 µL | – | 3.5 µL | – | 35 µL | 0.1%, no LPS | plate 3, col 4 |
+   | T8 ethanol 0.1% + LPS | 3,461.5 µL | – | 3.5 µL | 35 µL | – | 0.1%, LPS 100 ng/mL | plate 4, col 4 |
+   | T9 ethanol 0.5% | 3,447.5 µL | – | 17.5 µL | – | 35 µL | 0.5%, no LPS | plate 5, col 1 |
+   | T10 ethanol 0.5% + LPS | 3,447.5 µL | – | 17.5 µL | 35 µL | – | 0.5%, LPS 100 ng/mL | plate 5, col 2 |
+
+   Medium is complete medium, warm. Pipette the medium in two steps (e.g.
+   3,000 µL + 461.5 µL); if your P1000 does not take half microlitres, round to
+   the next microlitre, the difference is below 0.02%. Remove the old medium, do
+   not wash, add 1 mL per well. The no-cell wells of plate 5 (col 3) get 1 mL of
+   medium. Total L1: 5 × 35 µL = 175 µL for E5, 4 × 35 µL = 140 µL for E4; one L1
+   tube (500 µL) covers both.
 3. Harvest, ELISA and qPCR as in E4, steps 9 to 13.
 4. Passes at a given percentage if LPS-induced IL-6 is within 20% of the no-solvent
    wells, the genes stay within the no-solvent wells, and morphology is unchanged.
