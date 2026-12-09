@@ -162,8 +162,18 @@ Day 0, afternoon
    70–80%).
 2. Working dilutions in PBS, vortexed: 5 µL cytokine stock + 495 µL PBS = 1 µg/mL,
    for IFNγ, IL-4 and IL-10. Used 1:50, they give 20 ng/mL in the well.
-3. Seeding suspensions, one per condition: 6,860 µL cells at 2.6 × 10^5/mL + 140 µL
-   of the working dilution, or 140 µL PBS for M(-). Mix by inverting.
+3. Seeding suspensions, 7 mL per condition, enough for 6 wells of 1 mL. Mix by
+   inverting; do not vortex cells.
+
+   | Suspension | Cells at 2.6 × 10^5/mL | Working dilution 1 µg/mL (step 2) | PBS | Polarizer final | Wells, no LPS | Wells, + LPS |
+   |---|---|---|---|---|---|---|
+   | E4-S1 M(-) | 6,860 µL | – | 140 µL | – | plate 1, col 1 | plate 2, col 1 |
+   | E4-S2 IFNγ | 6,860 µL | 140 µL IFNγ | – | 20 ng/mL | plate 1, col 2 | plate 2, col 2 |
+   | E4-S3 IL-4 | 6,860 µL | 140 µL IL-4 | – | 20 ng/mL | plate 1, col 3 | plate 2, col 3 |
+   | E4-S4 IL-10 | 6,860 µL | 140 µL IL-10 | – | 20 ng/mL | plate 1, col 4 | plate 2, col 4 |
+
+   Each working dilution (500 µL) covers 140 µL here and 140 µL for the challenge
+   tubes of step 7.
 4. Plate 1 mL per well, 6 wells per condition: column 1 to 4 of plate 1 (no
    challenge) and of plate 2 (challenge), in the order M(-), IFNγ, IL-4, IL-10.
    Rock in a cross pattern (C1). Record the time: start of polarization.
@@ -184,13 +194,21 @@ Day 1, 09:00
 7. LPS L1 as in E3, step 3. Challenge tubes, 3,535 µL each (3 wells of 1 mL plus
    extra), one per condition and challenge:
 
-   | Tube | Medium | Polarizer 1 µg/mL (or PBS) | L1 (or medium) |
-   |---|---|---|---|
-   | M(pol), no challenge | 3,430 µL | 70 µL | 35 µL medium |
-   | M(pol) + LPS | 3,430 µL | 70 µL | 35 µL L1 |
+   | Tube | Medium | Working dilution 1 µg/mL | PBS | L1 (10,000 ng/mL) | Medium instead of L1 | Final | Onto |
+   |---|---|---|---|---|---|---|---|
+   | E4-T1 M(-) | 3,430 µL | – | 70 µL | – | 35 µL | no polarizer, no LPS | plate 1, col 1 |
+   | E4-T2 M(-) + LPS | 3,430 µL | – | 70 µL | 35 µL | – | no polarizer, LPS 100 ng/mL | plate 2, col 1 |
+   | E4-T3 IFNγ | 3,430 µL | 70 µL IFNγ | – | – | 35 µL | IFNγ 20 ng/mL, no LPS | plate 1, col 2 |
+   | E4-T4 IFNγ + LPS | 3,430 µL | 70 µL IFNγ | – | 35 µL | – | IFNγ 20 ng/mL, LPS 100 ng/mL | plate 2, col 2 |
+   | E4-T5 IL-4 | 3,430 µL | 70 µL IL-4 | – | – | 35 µL | IL-4 20 ng/mL, no LPS | plate 1, col 3 |
+   | E4-T6 IL-4 + LPS | 3,430 µL | 70 µL IL-4 | – | 35 µL | – | IL-4 20 ng/mL, LPS 100 ng/mL | plate 2, col 3 |
+   | E4-T7 IL-10 | 3,430 µL | 70 µL IL-10 | – | – | 35 µL | IL-10 20 ng/mL, no LPS | plate 1, col 4 |
+   | E4-T8 IL-10 + LPS | 3,430 µL | 70 µL IL-10 | – | 35 µL | – | IL-10 20 ng/mL, LPS 100 ng/mL | plate 2, col 4 |
 
-   Final: polarizer 20 ng/mL, LPS 100 ng/mL (or the dose E3 chose). One L1 tube
-   (500 µL) covers the nine LPS tubes of E4 and E5.
+   Medium is complete medium, warm. Add the polarizer or PBS first, L1 last, and
+   vortex L1 before use. Final concentrations are rounded: 70 µL in 3,535 µL gives
+   19.8 ng/mL polarizer, 35 µL L1 gives 99 ng/mL LPS (or the dose E3 chose). L1:
+   4 × 35 µL = 140 µL for E4, 175 µL for E5; one L1 tube (500 µL) covers both.
 8. Remove the medium, do not wash, and add 1 mL per well. Incubate
    **`37 °C, 5% CO2, 16 h`**. Coat the ELISA plate at 16:30 (C5).
 
@@ -259,11 +277,11 @@ or ethanol, the vehicle of dexamethasone, ATRA and PGE2 in C2, changes the cells
 
    | Suspension | Cells at 2.6 × 10^5/mL | DMSO | Ethanol | Medium | Solvent final | Wells, no LPS | Wells, + LPS |
    |---|---|---|---|---|---|---|---|
-   | S1 no solvent | 6,965 µL | – | – | 35 µL | 0 | plate 3, col 1 | plate 4, col 1 |
-   | S2 DMSO 0.1% | 6,965 µL | 7 µL | – | 28 µL | 0.1% | plate 3, col 2 | plate 4, col 2 |
-   | S3 DMSO 0.5% | 6,965 µL | 35 µL | – | – | 0.5% | plate 3, col 3 | plate 4, col 3 |
-   | S4 ethanol 0.1% | 6,965 µL | – | 7 µL | 28 µL | 0.1% | plate 3, col 4 | plate 4, col 4 |
-   | S5 ethanol 0.5% | 6,965 µL | – | 35 µL | – | 0.5% | plate 5, col 1 | plate 5, col 2 |
+   | E5-S1 no solvent | 6,965 µL | – | – | 35 µL | 0 | plate 3, col 1 | plate 4, col 1 |
+   | E5-S2 DMSO 0.1% | 6,965 µL | 7 µL | – | 28 µL | 0.1% | plate 3, col 2 | plate 4, col 2 |
+   | E5-S3 DMSO 0.5% | 6,965 µL | 35 µL | – | – | 0.5% | plate 3, col 3 | plate 4, col 3 |
+   | E5-S4 ethanol 0.1% | 6,965 µL | – | 7 µL | 28 µL | 0.1% | plate 3, col 4 | plate 4, col 4 |
+   | E5-S5 ethanol 0.5% | 6,965 µL | – | 35 µL | – | 0.5% | plate 5, col 1 | plate 5, col 2 |
 
    DMSO and ethanol undiluted (cell-culture grade); pipette them slowly, both are
    viscous or volatile, and rinse the tip in the suspension.
@@ -276,16 +294,16 @@ or ethanol, the vehicle of dexamethasone, ATRA and PGE2 in C2, changes the cells
 
    | Tube | Medium | DMSO | Ethanol | L1 (10,000 ng/mL) | Medium instead of L1 | Final | Onto |
    |---|---|---|---|---|---|---|---|
-   | T1 no solvent | 3,465 µL | – | – | – | 35 µL | 0, no LPS | plate 3, col 1 |
-   | T2 no solvent + LPS | 3,465 µL | – | – | 35 µL | – | 0, LPS 100 ng/mL | plate 4, col 1 |
-   | T3 DMSO 0.1% | 3,461.5 µL | 3.5 µL | – | – | 35 µL | 0.1%, no LPS | plate 3, col 2 |
-   | T4 DMSO 0.1% + LPS | 3,461.5 µL | 3.5 µL | – | 35 µL | – | 0.1%, LPS 100 ng/mL | plate 4, col 2 |
-   | T5 DMSO 0.5% | 3,447.5 µL | 17.5 µL | – | – | 35 µL | 0.5%, no LPS | plate 3, col 3 |
-   | T6 DMSO 0.5% + LPS | 3,447.5 µL | 17.5 µL | – | 35 µL | – | 0.5%, LPS 100 ng/mL | plate 4, col 3 |
-   | T7 ethanol 0.1% | 3,461.5 µL | – | 3.5 µL | – | 35 µL | 0.1%, no LPS | plate 3, col 4 |
-   | T8 ethanol 0.1% + LPS | 3,461.5 µL | – | 3.5 µL | 35 µL | – | 0.1%, LPS 100 ng/mL | plate 4, col 4 |
-   | T9 ethanol 0.5% | 3,447.5 µL | – | 17.5 µL | – | 35 µL | 0.5%, no LPS | plate 5, col 1 |
-   | T10 ethanol 0.5% + LPS | 3,447.5 µL | – | 17.5 µL | 35 µL | – | 0.5%, LPS 100 ng/mL | plate 5, col 2 |
+   | E5-T1 no solvent | 3,465 µL | – | – | – | 35 µL | 0, no LPS | plate 3, col 1 |
+   | E5-T2 no solvent + LPS | 3,465 µL | – | – | 35 µL | – | 0, LPS 100 ng/mL | plate 4, col 1 |
+   | E5-T3 DMSO 0.1% | 3,461.5 µL | 3.5 µL | – | – | 35 µL | 0.1%, no LPS | plate 3, col 2 |
+   | E5-T4 DMSO 0.1% + LPS | 3,461.5 µL | 3.5 µL | – | 35 µL | – | 0.1%, LPS 100 ng/mL | plate 4, col 2 |
+   | E5-T5 DMSO 0.5% | 3,447.5 µL | 17.5 µL | – | – | 35 µL | 0.5%, no LPS | plate 3, col 3 |
+   | E5-T6 DMSO 0.5% + LPS | 3,447.5 µL | 17.5 µL | – | 35 µL | – | 0.5%, LPS 100 ng/mL | plate 4, col 3 |
+   | E5-T7 ethanol 0.1% | 3,461.5 µL | – | 3.5 µL | – | 35 µL | 0.1%, no LPS | plate 3, col 4 |
+   | E5-T8 ethanol 0.1% + LPS | 3,461.5 µL | – | 3.5 µL | 35 µL | – | 0.1%, LPS 100 ng/mL | plate 4, col 4 |
+   | E5-T9 ethanol 0.5% | 3,447.5 µL | – | 17.5 µL | – | 35 µL | 0.5%, no LPS | plate 5, col 1 |
+   | E5-T10 ethanol 0.5% + LPS | 3,447.5 µL | – | 17.5 µL | 35 µL | – | 0.5%, LPS 100 ng/mL | plate 5, col 2 |
 
    Medium is complete medium, warm. Pipette the medium in two steps (e.g.
    3,000 µL + 461.5 µL); if your P1000 does not take half microlitres, round to
