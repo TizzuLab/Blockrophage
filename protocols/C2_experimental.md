@@ -36,7 +36,8 @@ it answers; the result goes back into that line.
   IFNγ and IL-10 stock concentrations on the vial; IL-4 is 100 µg/mL in the SOP]`
 - PBS for the cytokine working dilutions; DMSO and ethanol for E5
 - Plates: 96-well flat-bottom and V-bottom (Faust 6091901) for E3 and E6; five
-  12-well plates for E4 and E5; 1.5 mL tubes for the supernatants
+  12-well plates for E4 and E5; 1.5 mL tubes for the supernatants;
+  a fresh 96-well plate and adhesive foil for the frozen E3 supernatants
 - Invitrogen Mouse IL-6 Uncoated ELISA Kit (88-7064-88)
 - E4 and E5: RNA lysis buffer and RNA kit `[TODO: the lab's RNA SOP]`; cDNA and
   qPCR reagents and primers as in X01 (Arg1, Chil3, Retnla, Mrc1, Nos2, Gapdh,
@@ -128,8 +129,17 @@ Day 2, 09:00
 8. Photograph each condition at 10×.
 9. Start the ELISA (C5). While the plate blocks, transfer 180 µL supernatant per
    well to a V-bottom plate, same layout. Centrifuge **`900 × g, 5 min`**.
-10. 100 µL cleared supernatant onto the ELISA plate, neat. The rest to −20 °C,
-    one freeze-thaw at most.
+10. 100 µL cleared supernatant onto the ELISA plate, neat. Freeze the rest
+    (about 70 µL per well) as a reserve: transfer it to a fresh 96-well plate in
+    the same layout without touching the pellet, seal with adhesive foil, label
+    plate and foil with "C2exp E3", the date and your initials, and store at
+    **`−20 °C`** (up to `[TODO: weeks at −20 °C, the C5 kit insert]`; at
+    **`−80 °C`** for longer). One freeze-thaw at most.
+
+> [!TIP]
+> If the ELISA cannot run on Day 2, freeze all the cleared supernatant at step 9
+> and run C5 later. Thaw on ice, mix, and centrifuge **`900 × g, 5 min`** again
+> before loading: freezing precipitates debris that sticks to the ELISA plate.
 
 Reading the result: RAW 264.7 gave below 7.8, about 30, 140 and 320 pg/mL at 0.1,
 1, 10 and 100 ng/mL. The course LPS dose is the lowest dose whose neat supernatant
@@ -188,8 +198,18 @@ Day 2, 09:00
 
 9. Photograph one field per well at 10×.
 10. Supernatant: transfer 900 µL per well into a labelled 1.5 mL tube. Centrifuge
-    **`900 × g, 5 min`**. Cleared supernatant: 150 µL for the ELISA, the rest
-    in two aliquots to −20 °C (reserve), one freeze-thaw at most.
+    **`900 × g, 5 min`**. Cleared supernatant: 150 µL for the ELISA. Freeze the
+    rest (about 750 µL) as a reserve in two labelled 1.5 mL tubes of about
+    375 µL, without touching the pellet. Label: plate, well, condition, date
+    (e.g. "P1 A1 M(-) 2027-03-03"). Store at **`−20 °C`** (up to `[TODO: weeks
+    at −20 °C, the C5 kit insert]`; at **`−80 °C`** for longer) and record the
+    box position per well. One aliquot per assay, one freeze-thaw at most.
+
+> [!TIP]
+> If the ELISA cannot run on Day 2, freeze the 150 µL ELISA portion too, as a
+> third tube, and run C5 later. Thaw on ice, mix, and centrifuge
+> **`900 × g, 5 min`** again before loading: freezing precipitates debris that
+> sticks to the ELISA plate.
 11. Cells, right after their supernatant is off, plate by plate: wash once with
     1 mL cold PBS, lyse in the well in RNA lysis buffer `[TODO: kit and volume per
     well, the lab's RNA SOP]`, transfer to a labelled tube, −80 °C. Record the
@@ -330,8 +350,9 @@ Per experiment, into the notebook and back into the protocol line it answers:
   plot of IL-6 against log LPS; tidy CSV and the output of
   `code/elisa/elisa_standard_curve.R`.
 - E4, E5: IL-6 per condition and fold changes; Cp table and ΔΔCt per gene and
-  condition; NanoDrop values; lysate freezer positions; photographs before
-  challenge and before harvest; which polarizers and vehicles stay on the menu.
+  condition; NanoDrop values; freezer positions of the lysates and the frozen
+  supernatants; photographs before challenge and before harvest; which polarizers
+  and vehicles stay on the menu.
 - E6: IL-6 per condition and fold changes, photographs before challenge and
   before harvest; which PAMPs stay on the menu.
 
