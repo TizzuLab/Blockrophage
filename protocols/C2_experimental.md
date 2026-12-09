@@ -76,12 +76,32 @@ Day 1, 09:00
    | L3 | L2 | 50 µL + 450 µL medium | 100 ng/mL | 1 ng/mL |
    | L4 | L3 | 50 µL + 450 µL medium | 10 ng/mL | 0.1 ng/mL |
 
-4. Base mixes, 4 mL each: A = 4 mL complete medium; B = 3,960 µL complete medium
-   + 40 µL polymyxin B 100×.
-5. Stimulation tubes: 700 µL base mix + 7 µL of the 100× LPS (or medium for the
-   vehicle). Tubes 1 to 5 from A, tubes 6 to 10 from B, each with vehicle, L4, L3,
-   L2, L1. Make tubes 6 to 10 first and let them stand **`room temperature, 30 min`**
-   before they go on the cells; make tubes 1 to 5 during the wait.
+4. Base mixes, 4 mL each:
+
+   | Base mix | Complete medium | Polymyxin B 100× (1 mg/mL) | Polymyxin B final |
+   |---|---|---|---|
+   | A | 4,000 µL | – | – |
+   | B | 3,960 µL | 40 µL | 10 µg/mL |
+
+5. Stimulation tubes, 707 µL each (enough for 3 wells of 200 µL). Make tubes 6 to
+   10 first and let them stand **`room temperature, 30 min`** before they go on the
+   cells; make tubes 1 to 5 during the wait.
+
+   | Tube | Base mix | + 7 µL of | LPS final | Polymyxin B final | Wells |
+   |---|---|---|---|---|---|
+   | 6 | 700 µL B | medium | 0 | 10 µg/mL | B5–B7 |
+   | 7 | 700 µL B | L4 | 0.1 ng/mL | 10 µg/mL | C5–C7 |
+   | 8 | 700 µL B | L3 | 1 ng/mL | 10 µg/mL | D5–D7 |
+   | 9 | 700 µL B | L2 | 10 ng/mL | 10 µg/mL | E5–E7 |
+   | 10 | 700 µL B | L1 | 100 ng/mL | 10 µg/mL | F5–F7 |
+   | 1 | 700 µL A | medium | 0 | – | B2–B4 |
+   | 2 | 700 µL A | L4 | 0.1 ng/mL | – | C2–C4 |
+   | 3 | 700 µL A | L3 | 1 ng/mL | – | D2–D4 |
+   | 4 | 700 µL A | L2 | 10 ng/mL | – | E2–E4 |
+   | 5 | 700 µL A | L1 | 100 ng/mL | – | F2–F4 |
+
+   Each well then holds about 2 µg polymyxin B (200 µL at 10 µg/mL). The 7 µL of
+   LPS dilutes it to 9.9 µg/mL, which is negligible.
 
 > [!WARNING]
 > Polymyxin B binds lipid A in solution: it has to meet the LPS before the cells
