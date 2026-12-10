@@ -18,6 +18,19 @@ which list further reading on tissue repair.
 - Guilliams M, Thierry GR, Bonnardel J, Bajenoff M. Establishment and maintenance of
   the macrophage niche. Immunity 2020;52:434–451.
   [doi:10.1016/j.immuni.2020.02.015](https://doi.org/10.1016/j.immuni.2020.02.015)
+- Liu Z et al. Fate mapping via Ms4a3-expression history traces monocyte-derived
+  cells. Cell 2019;178:1509–1525.
+  [doi:10.1016/j.cell.2019.08.009](https://doi.org/10.1016/j.cell.2019.08.009) (slides)
+- Lazarov T, Juarez-Carreño S, Cox N, Geissmann F. Physiology and diseases of
+  tissue-resident macrophages. Nature 2023;618:698–707.
+  [doi:10.1038/s41586-023-06002-x](https://doi.org/10.1038/s41586-023-06002-x) (slides)
+- Pridans C et al. Pleiotropic impacts of macrophage and microglial deficiency on
+  development in rats with targeted mutation of the Csf1r locus. J Immunol
+  2018;201:2683–2699.
+  [doi:10.4049/jimmunol.1701783](https://doi.org/10.4049/jimmunol.1701783) (slides)
+- Jaitin DA et al. Lipid-associated macrophages control metabolic homeostasis in a
+  Trem2-dependent manner. Cell 2019;178:686–698.
+  [doi:10.1016/j.cell.2019.05.054](https://doi.org/10.1016/j.cell.2019.05.054) (slides)
 
 ## Activation states
 
