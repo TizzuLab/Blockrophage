@@ -3616,19 +3616,19 @@ F27.2, where each group has its own laminar flow hood reserved all day, every da
 
 ### Week 1: orientation (Thu 18 - Fri 19 March 2027)
 
-![Week 1: orientation (Thu 18 - Fri 19 March 2027)](stuff/figures/schedule/week-1.svg?v=92000310)
+![Week 1: orientation (Thu 18 - Fri 19 March 2027)](stuff/figures/schedule/week-1.svg?v=b5c27376)
 
 ### Week 2: polarize and characterize (Tue 23 - Thu 25 March 2027)
 
-![Week 2: polarize and characterize (Tue 23 - Thu 25 March 2027)](stuff/figures/schedule/week-2.svg?v=a650486c)
+![Week 2: polarize and characterize (Tue 23 - Thu 25 March 2027)](stuff/figures/schedule/week-2.svg?v=7e0b4deb)
 
 ### Week 3: polarize and challenge (Tue 6 - Fri 9 April 2027)
 
-![Week 3: polarize and challenge (Tue 6 - Fri 9 April 2027)](stuff/figures/schedule/week-3.svg?v=b4061f92)
+![Week 3: polarize and challenge (Tue 6 - Fri 9 April 2027)](stuff/figures/schedule/week-3.svg?v=022ba14d)
 
 ### Week 4: close the story (Tue 13 - Fri 16 April 2027)
 
-![Week 4: close the story (Tue 13 - Fri 16 April 2027)](stuff/figures/schedule/week-4.svg?v=4f5caa00)
+![Week 4: close the story (Tue 13 - Fri 16 April 2027)](stuff/figures/schedule/week-4.svg?v=05149042)
 
 <!-- schedule:end -->
 

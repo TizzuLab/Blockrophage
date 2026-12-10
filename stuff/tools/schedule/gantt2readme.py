@@ -54,10 +54,35 @@ THICK = {"1F4E5F", "8B1E3F"}   # plenary and facility: the fixed layer gets a th
 
 
 def rgb6(cell):
-    fg = cell.fill.fgColor if cell.fill and cell.fill.fill_type == "solid" else None
-    if fg is None or fg.rgb is None or not isinstance(fg.rgb, str):
+    """Fill as "RRGGBB"; a striped fill (any pattern but solid) as "FGFGFG/BGBGBG"."""
+    ft = cell.fill.fill_type if cell.fill else None
+    if not ft:
         return None
-    return fg.rgb[-6:].upper()
+    fg = cell.fill.fgColor
+    if fg is None or not isinstance(fg.rgb, str):
+        return None
+    if ft == "solid":
+        return fg.rgb[-6:].upper()
+    bg = cell.fill.bgColor
+    bgh = bg.rgb[-6:].upper() if bg is not None and isinstance(bg.rgb, str) else "FFFFFF"
+    return f"{fg.rgb[-6:].upper()}/{bgh}"
+
+
+def svg_fill(h):
+    """SVG fill for a colour key from rgb6: a plain colour or a diagonal stripe pattern."""
+    if "/" in h:
+        return f"url(#stripe-{h.replace('/', '-')})"
+    return f"#{h}"
+
+
+def svg_defs(keys):
+    pats = []
+    for h in sorted({k for k in keys if k and "/" in k}):
+        a, b = h.split("/")
+        pats.append(f'<pattern id="stripe-{a}-{b}" width="16" height="16" patternUnits="userSpaceOnUse" '
+                    f'patternTransform="rotate(45)"><rect width="8" height="16" fill="#{a}"/>'
+                    f'<rect x="8" width="8" height="16" fill="#{b}"/></pattern>')
+    return f"<defs>{''.join(pats)}</defs>" if pats else ""
 
 
 def font_rgb6(cell):
@@ -174,6 +199,7 @@ def week_to_svg(ws, legend_items):
     parts = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" width="{width}" height="{height}" '
              f'font-family="Arial, Helvetica, sans-serif">',
              f'<rect x="0" y="0" width="{width}" height="{height}" fill="#ffffff"/>']
+    parts.append(svg_defs([rgb6(cell) for *_x, cell in blocks] + [fh for _l, fh, _f in legend_items]))
     # header row: "Time" and the day names
     parts.append(f'<rect x="0" y="0" width="{LABEL_W}" height="{HEADER_H}" fill="#F2F2F2" stroke="#BFBFBF" stroke-width="0.8"/>')
     parts.append(svg_text(PAD, (HEADER_H - LINE_H) / 2, [str(ws.cell(row=3, column=1).value or "")], "1A1A1A", bold=True))
@@ -193,7 +219,7 @@ def week_to_svg(ws, legend_items):
         h = sum(heights[r] for r in range(r1, r2 + 1))
         fill = rgb6(cell) or "FFFFFF"
         thick = fill in THICK
-        parts.append(f'<rect x="{x:.1f}" y="{yy}" width="{day_w:.1f}" height="{h}" fill="#{fill}" '
+        parts.append(f'<rect x="{x:.1f}" y="{yy}" width="{day_w:.1f}" height="{h}" fill="{svg_fill(fill)}" '
                      f'stroke="#{"1A1A1A" if thick else "BFBFBF"}" stroke-width="{2 if thick else 0.8}"/>')
         if cell.value is not None:
             lines = wrapped[(r1, c)]
@@ -206,7 +232,7 @@ def week_to_svg(ws, legend_items):
     for i, (label, fh, _fc) in enumerate(legend_items):
         col, row = i % 2, i // 2
         lx, lyy = 4 + col * (width // 2), ly + 22 + row * 18
-        parts.append(f'<rect x="{lx}" y="{lyy}" width="26" height="13" fill="#{fh}" stroke="#BFBFBF" stroke-width="0.8"/>')
+        parts.append(f'<rect x="{lx}" y="{lyy}" width="26" height="13" fill="{svg_fill(fh)}" stroke="#BFBFBF" stroke-width="0.8"/>')
         parts.append(f'<text x="{lx + 32}" y="{lyy + 11}" font-size="11" fill="#1A1A1A">{_html.escape(label)}</text>')
     parts.append("</svg>")
     return "\n".join(parts)
