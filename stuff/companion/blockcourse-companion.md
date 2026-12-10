@@ -354,19 +354,19 @@ F27.2, where each group has its own laminar flow hood reserved all day, every da
 
 #### Week 1: orientation (Thu 18 - Fri 19 March 2027)
 
-![Week 1: orientation (Thu 18 - Fri 19 March 2027)](stuff/figures/schedule/week-1.svg?v=f413a645)
+![Week 1: orientation (Thu 18 - Fri 19 March 2027)](stuff/figures/schedule/week-1.svg?v=1371e8cf)
 
 #### Week 2: polarize and characterize (Tue 23 - Thu 25 March 2027)
 
-![Week 2: polarize and characterize (Tue 23 - Thu 25 March 2027)](stuff/figures/schedule/week-2.svg?v=048d8869)
+![Week 2: polarize and characterize (Tue 23 - Thu 25 March 2027)](stuff/figures/schedule/week-2.svg?v=45ef4454)
 
 #### Week 3: polarize and challenge (Tue 6 - Fri 9 April 2027)
 
-![Week 3: polarize and challenge (Tue 6 - Fri 9 April 2027)](stuff/figures/schedule/week-3.svg?v=c2e0e2bc)
+![Week 3: polarize and challenge (Tue 6 - Fri 9 April 2027)](stuff/figures/schedule/week-3.svg?v=98635a71)
 
 #### Week 4: close the story (Tue 13 - Fri 16 April 2027)
 
-![Week 4: close the story (Tue 13 - Fri 16 April 2027)](stuff/figures/schedule/week-4.svg?v=3b0647a7)
+![Week 4: close the story (Tue 13 - Fri 16 April 2027)](stuff/figures/schedule/week-4.svg?v=c7ab9afb)
 
 <!-- schedule:end -->
 
@@ -605,17 +605,19 @@ dark (plenary) blocks are mandatory, everything else is the default plan for all
 - 11:00-12:00: [Plenary, lecture, debrief] Working in the lab and biosafety (Tea Kocijan), 10:30-12:00: Q&A, then the admission sheet (safety and data) is signed
 - 12:00-13:00: Lunch
 - 13:00-14:00: [Plenary, lecture, debrief] Introduction of the supervisors (what they do and why) and group formation
-- 14:00-17:00: [Dry lab and desk work] Experiment planning with your supervisors: hand-draw the pathway you will test (ligand, receptor, output, how an inhibitor proves it, where the polarizer acts), pick your polarizer, stimulus and cytokine (C2, C4, C5) and your extension. Read C1 and C3 for Friday and Tuesday.
+- 14:00-16:00: [Dry lab and desk work, poster] Experiment planning with your supervisors: hand-draw the pathway you will test (ligand, receptor, output, how an inhibitor proves it, where the polarizer acts), pick your polarizer, stimulus and cytokine (C2, C4, C5) and your extension. Read C1 and C3 for Friday and Tuesday.
+- 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: finish and tidy up. 16:30-17:00: daily debrief with Joel Zindel: results of the day, problems, plan for tomorrow
 - Staff: Rooms, safety officer. Signed admission sheets collected at 12:00. Supervisors sit with their group from 14:00.
 - Resources: Conference room HPL F22 for lectures and dry lab.
 
 ##### Fri 19 Mar
 
 - 08:00-09:00: Self-study: reading for the day, notebook, group branch
-- 09:00-12:00: [Wet lab Exp 1] Hands-on cell culture with the staff culture: hood and sterile technique, microscope, C1 scrape, count, split and seed, cell counter. Then C1: thaw and seed your group's stock flask (course passage 0). Lab tour.
+- 09:00-12:00: [Wet lab] Hands-on cell culture with the staff culture: hood and sterile technique, microscope, C1 scrape, count, split and seed, cell counter. Then C1: thaw and seed your group's stock flask (course passage 0). Lab tour.
 - 12:00-13:00: Lunch
-- 13:00-17:00: [Dry lab and desk work] Working with git and RStudio, step by step with the supervisors: GitHub account, install R, RStudio and Git if you did not at home, token, clone the course repository from RStudio, switch to your group's branch, open the ELISA script and run it. Then the first commit: a new text file in notebooks/ with your first notes, saved under a name you like, committed as "hello world" and pushed to your branch. Then the rest of the environment with your AI tool. Group plan (the drawing and your menu choices) committed to the group branch at 17:00.
-- Staff: One low-passage vial per group. Supervisors carry the stock flasks over the weekend and the break: split every 2 to 3 days, course passage counted from this thaw. Afternoon: one supervisor per two laptops; the 08:00 slot is the installation help desk for latecomers. Collect the plans at 17:00.
+- 13:00-16:00: [Dry lab and desk work, poster] Working with git and RStudio, step by step with the supervisors: GitHub account, install R, RStudio and Git if you did not at home, token, clone the course repository from RStudio, switch to your group's branch, open the ELISA script and run it. Then the first commit: a new text file in notebooks/ with your first notes, saved under a name you like, committed as "hello world" and pushed to your branch. Then the rest of the environment with your AI tool. Group plan (the drawing and your menu choices) committed to the group branch by 16:30.
+- 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: finish and tidy up. 16:30-17:00: daily debrief with Joel Zindel: results of the day, problems, plan for tomorrow
+- Staff: One low-passage vial per group. Supervisors carry the stock flasks over the weekend and the break: split every 2 to 3 days, course passage counted from this thaw. Afternoon: one supervisor per two laptops; the 08:00 slot is the installation help desk for latecomers. Collect the plans at 16:30.
 - Resources: 4 hoods HPL F27.2, one per group, available at all times. Cell counter. Conference room HPL F22 for lectures and dry lab. Own laptops, Wi-Fi.
 
 #### Week 2: polarize and characterize (Tue 23 - Thu 25 March 2027)
@@ -624,8 +626,9 @@ dark (plenary) blocks are mandatory, everything else is the default plan for all
 
 - 08:00-12:00: Your other lectures (not course time)
 - 12:00-13:00: Lunch
-- 13:00-15:00: [Wet lab Exp 1] C1 and C2: plate cells from your stock with the polarizer already in the seeding suspension. Vehicle control, M(pol) and LPS control on the flow plate (6- or 12-well). Plate-and-polarize in one step, about 19 h. Wet-lab goal: plate at a defined density with a stimulus.
-- 15:00-17:00: [Dry lab and desk work] Dry lab: scRNA-seq part 1, download and load the data, QC figure. If the bench runs over, the dry lab moves home.
+- 13:00-15:00: [Wet lab] C1 and C2: plate cells from your stock with the polarizer already in the seeding suspension. Vehicle control, M(pol) and LPS control on the flow plate (6- or 12-well). Plate-and-polarize in one step, about 19 h. Wet-lab goal: plate at a defined density with a stimulus.
+- 15:00-16:00: [Dry lab and desk work, poster] Dry lab: scRNA-seq part 1, download and load the data, QC figure. If the bench runs over, the dry lab moves home.
+- 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: finish and tidy up. 16:30-17:00: daily debrief with Joel Zindel: results of the day, problems, plan for tomorrow
 - Staff: Stock flasks counted per group at 12:30. Polarizers, vehicle and LPS at working concentration; plate maps checked before anyone pipettes.
 - Resources: 4 hoods HPL F27.2, one per group, available at all times. Cell counter.
 
@@ -633,10 +636,11 @@ dark (plenary) blocks are mandatory, everything else is the default plan for all
 
 - 08:00-09:00: Self-study: reading for the day, notebook, group branch
 - 09:00-10:00: [Facility slot] Facility lecture: flow cytometry and FlowJo (Florian Mair) [TODO: confirm slot]
-- 10:00-12:00: [Wet lab Exp 1] C3 Harvest the adherent cells, count, viability dye, Fc block, surface stain
+- 10:00-12:00: [Wet lab] C3 Harvest the adherent cells, count, viability dye, Fc block, surface stain
 - 12:00-13:00: Lunch
-- 13:00-15:00: [Wet lab Exp 1] C3 continued: fix and perm, intracellular CD206 and Arg1, store at 4 °C until acquisition. Wet-lab goal: harvest, staining, fixation. Staining plan and FMOs in the notebook.
-- 15:00-17:00: [Dry lab and desk work] Dry lab: scRNA-seq part 1 continued; poster: draft the introduction. If the bench runs over, the dry lab moves home.
+- 13:00-15:00: [Wet lab] C3 continued: fix and perm, intracellular CD206 and Arg1, store at 4 °C until acquisition. Wet-lab goal: harvest, staining, fixation. Staining plan and FMOs in the notebook.
+- 15:00-16:00: [Dry lab and desk work, poster] Dry lab: scRNA-seq part 1 continued; poster: draft the introduction. If the bench runs over, the dry lab moves home.
+- 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: finish and tidy up. 16:30-17:00: daily debrief with Joel Zindel: results of the day, problems, plan for tomorrow
 - Staff: Antibody panel, viability dye, fix/perm buffers, compensation beads. Nothing in the incubator but the stock flasks.
 - Resources: 4 hoods HPL F27.2, one per group, available at all times. Cooled centrifuge. Fridge. Conference room HPL F22 for lectures and dry lab.
 
@@ -646,7 +650,7 @@ dark (plenary) blocks are mandatory, everything else is the default plan for all
 - 09:00-12:00: [Facility slot] C3 Acquisition at the facility, two batches of 1.5 h, two groups each [TODO: reservation]
 - 12:00-13:00: Lunch
 - 13:00-16:00: [Facility slot] FlowJo session: gating, FMOs, export statistics; the first figure [TODO: check with Florian Mair the available teaching seats]. Wet-lab goal: acquisition and gating.
-- 16:00-17:00: [Plenary, lecture, debrief] Journal club 1 and debrief in one session: did the polarizer do what the menu says on this readout? Stick or pivot; decision in the group branch
+- 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: journal club 1. 16:30-17:00: debrief with Joel Zindel: did the polarizer do what the menu says on this readout? Stick or pivot; decision in the group branch
 - Staff: Escort the groups to the facility. Stock flasks: split, two or three backup vials to -80 per group, carried over the break by the staff. Easter: no course.
 - Resources: Cytometer: 2 slots of 1.5 h [TODO: facility]. Conference room HPL F22 for lectures and dry lab. FlowJo seats [TODO].
 
@@ -656,40 +660,42 @@ dark (plenary) blocks are mandatory, everything else is the default plan for all
 
 - 08:00-12:00: Your other lectures (not course time)
 - 12:00-13:00: Lunch
-- 13:00-16:00: [Wet lab Exp 3] C1 and C2: plate from your stock (carried over the break) with the chosen polarizer, own approach or the standard that worked. 96-well for supernatants, extra wells for lysates. Passage the stock.
-- 16:00-17:00: [Plenary, lecture, debrief] Cutting Edge Immunology Seminar 16:30-17:30 (tbd)
+- 13:00-16:00: [Wet lab] C1 and C2: plate from your stock (carried over the break) with the chosen polarizer, own approach or the standard that worked. 96-well for supernatants, extra wells for lysates. Passage the stock.
+- 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: finish and tidy up. 16:30-17:00: daily debrief with Joel Zindel: results of the day, problems, plan for tomorrow
 - Staff: Stock flasks counted at 12:30. Polarizers, stimuli, inhibitors, LPS at working concentration. Plate maps checked.
 - Resources: 4 hoods HPL F27.2, one per group, available at all times. Plate centrifuge.
 
 ##### Wed 7 Apr
 
 - 08:00-09:00: Self-study: reading for the day, notebook, group branch
-- 09:00-12:00: [Wet lab Exp 3] C4 Challenge: your stimulus, optional inhibitor (TAK-242 1 h before, polymyxin B premixed), LPS on M(-) as everyone's control. Default: overnight, IL-6. Alternative: 6 h, TNF, harvest 15:00. Wet-lab goal: stimulate with inhibitor logic.
+- 09:00-12:00: [Wet lab] C4 Challenge: your stimulus, optional inhibitor (TAK-242 1 h before, polymyxin B premixed), LPS on M(-) as everyone's control. Default: overnight, IL-6. Alternative: 6 h, TNF, harvest 15:00. Wet-lab goal: stimulate with inhibitor logic.
 - 12:00-13:00: Lunch
 - 13:00-14:00: [Plenary, lecture, debrief] Lecture: single-cell transcriptomics for immunologists, what a signature score means (tbd)
-- 14:00-16:00: [Dry lab and desk work] Dry lab during the challenge: scRNA-seq part 2, markers of the macrophage clusters and the M1/M2 scores. TNF groups: harvest at 15:00, supernatants and lysates to the freezer.
-- 16:00-17:00: [Wet lab Exp 3] 16:30: coat the ELISA plates with capture antibody, overnight at 4 °C (C5), 30 min at the bench
+- 14:00-15:00: [Dry lab and desk work, poster] Dry lab during the challenge: scRNA-seq part 2, markers of the macrophage clusters and the M1/M2 scores.
+- 15:00-16:00: [Wet lab] 15:00: TNF groups harvest, supernatants and lysates to the freezer. 15:30: all groups coat the ELISA plates with capture antibody, overnight at 4 °C (C5), 30 min at the bench; then dry lab until the debrief.
+- 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: finish and tidy up. 16:30-17:00: daily debrief with Joel Zindel: results of the day, problems, plan for tomorrow
 - Staff: Ligands, inhibitors and vehicle ready; -20 space and labelled tubes. Lysis buffers for RNA and protein.
 - Resources: 4 hoods HPL F27.2, one per group, available at all times. Conference room HPL F22 for lectures and dry lab.
 
 ##### Thu 8 Apr
 
 - 08:00-09:00: Self-study: reading for the day, notebook, group branch
-- 09:00-10:00: [Wet lab Exp 3] C4 Harvest (overnight groups): supernatants in aliquots, cells as RNA or protein lysate to the freezer
-- 10:00-12:00: [Wet lab Exp 3] C5 ELISA: blocking, standards, samples; dry lab in the incubations
+- 09:00-10:00: [Wet lab] C4 Harvest (overnight groups): supernatants in aliquots, cells as RNA or protein lysate to the freezer
+- 10:00-12:00: [Wet lab] C5 ELISA: blocking, standards, samples; dry lab in the incubations
 - 12:00-13:00: Lunch
-- 13:00-15:00: [Dry lab and desk work] Dry lab during the ELISA incubations: the assay waits for 3.5 h in total, which is used to prepare the next steps and for dry lab (scRNA-seq part 2). The split of wet and dry lab may shift a little.
-- 15:00-17:00: [Wet lab Exp 3] C5 ELISA: detection and read-out; first look at the numbers. Passage the stock. Wet-lab goal: an ELISA from coating to concentration.
+- 13:00-15:00: [Dry lab and desk work, poster] Dry lab during the ELISA incubations: the assay waits for 3.5 h in total, which is used to prepare the next steps and for dry lab (scRNA-seq part 2). The split of wet and dry lab may shift a little.
+- 15:00-16:00: [Wet lab] C5 ELISA: detection and read-out by 16:30 [TODO: check the timing with Franziska Ampenberger]; first look at the numbers. Passage the stock. Wet-lab goal: an ELISA from coating to concentration.
+- 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: finish and tidy up. 16:30-17:00: daily debrief with Joel Zindel: results of the day, problems, plan for tomorrow
 - Staff: ELISA reagents, plate reader booked. Flow on challenged cells only if a group found a slot in the regular booking.
 - Resources: Plate reader (450 nm). 4 hoods HPL F27.2, one per group, available at all times. Conference room HPL F22 for lectures and dry lab.
 
 ##### Fri 9 Apr
 
 - 08:00-09:00: Self-study: reading for the day, notebook, group branch
-- 09:00-12:00: [Dry lab and desk work] ELISA analysis: standard curve, concentrations. Flow statistics from week 2 in R. scRNA-seq part 2 continued.
+- 09:00-12:00: [Dry lab and desk work, poster] ELISA analysis: standard curve, concentrations. Flow statistics from week 2 in R. scRNA-seq part 2 continued.
 - 12:00-13:00: Lunch
-- 13:00-16:00: [Poster and writing] Poster: what the story has and what it is missing; week 4 plan agreed with your supervisor (repeat, add, or wrap up)
-- 16:00-17:00: [Plenary, lecture, debrief] Debrief Exp 3: results and week 4 decisions
+- 13:00-16:00: [Dry lab and desk work, poster] Poster: what the story has and what it is missing; week 4 plan agreed with your supervisor (repeat, add, or wrap up)
+- 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: finish and tidy up. 16:30-17:00: debrief with Joel Zindel: Exp 3 results and week 4 decisions
 - Staff: Stock flasks: keep or freeze according to each group's week 4 plan.
 - Resources: Conference room HPL F22 for lectures and dry lab. 4 hoods HPL F27.2, one per group, available at all times.
 
@@ -699,39 +705,40 @@ dark (plenary) blocks are mandatory, everything else is the default plan for all
 
 - 08:00-12:00: Your other lectures (not course time)
 - 12:00-13:00: Lunch
-- 13:00-16:00: [Extension / nerd factor] Optional, as agreed on 9 April: repeat the polarization or the challenge, or a further experiment. Or dry lab: finish the in silico part and the poster. Never at the cost of wrapping up.
-- 16:00-17:00: [Plenary, lecture, debrief] Cutting Edge Immunology Seminar 16:30-17:30 (tbd)
+- 13:00-16:00: [Wet lab] Nerd factor (optional, as agreed on 9 April): repeat the polarization or the challenge, or a further experiment. Or dry lab: finish the in silico part and the poster. Never at the cost of wrapping up.
+- 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: finish and tidy up. 16:30-17:00: daily debrief with Joel Zindel: results of the day, problems, plan for tomorrow
 - Staff: Reagents for the agreed repeats or extensions. Stock flasks for the groups that plate.
 - Resources: 4 hoods HPL F27.2, one per group, available at all times. Extension-specific instruments as agreed. Conference room HPL F22 for lectures and dry lab.
 
 ##### Wed 14 Apr
 
 - 08:00-09:00: Self-study: reading for the day, notebook, group branch
-- 09:00-12:00: [Extension / nerd factor] Optional harvest and ELISA for groups at the bench; otherwise poster: figures and legends
+- 09:00-12:00: [Wet lab] Nerd factor (optional): harvest and ELISA for groups at the bench; otherwise poster: figures and legends
 - 12:00-13:00: Lunch
-- 13:00-16:00: [Poster and writing] Wrap up: code, figures and poster; scRNA-seq part 3, your own signature for the poster
-- 16:00-17:00: [Plenary, lecture, debrief] Publish or perish: a critical discussion on scientific integrity and output metrics
+- 13:00-16:00: [Dry lab and desk work, poster] Wrap up: code, figures and poster; scRNA-seq part 3, your own signature for the poster
+- 16:00-17:00: [Plenary, lecture, debrief] Publish or perish with Joel Zindel: a critical discussion on scientific integrity and output metrics, 16:00-17:00; it doubles as the day's debrief
 - Staff: Poster template distributed. Plate reader for the groups that ran an ELISA.
 - Resources: 4 hoods HPL F27.2, one per group, available at all times. Conference room HPL F22 for lectures and dry lab.
 
 ##### Thu 15 Apr
 
 - 08:00-09:00: Self-study: reading for the day, notebook, group branch
-- 09:00-12:00: [Poster and writing] Wrap up: code, figures and poster, with your supervisor. Print when ready (signprint.ch); the PDF goes to the group branch first
+- 09:00-12:00: [Dry lab and desk work, poster] Wrap up: code, figures and poster, with your supervisor. Print when ready (signprint.ch); the PDF goes to the group branch first
 - 12:00-13:00: Lunch
-- 13:00-17:00: [Poster and writing] Wrap up, continued: code, figures, poster, group branch. Stock flask frozen or discarded.
+- 13:00-16:00: [Dry lab and desk work, poster] Wrap up, continued: code, figures, poster, group branch. Stock flask frozen or discarded.
+- 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: finish and tidy up. 16:30-17:00: daily debrief with Joel Zindel: results of the day, problems, plan for tomorrow
 - Staff: Poster boards ready. Exam papers printed. Course evaluation goes out as a written survey.
 - Resources: Conference room HPL F22 for lectures and dry lab. Poster boards.
 
 ##### Fri 16 Apr
 
 - 08:00-09:00: Self-study: reading for the day, notebook, group branch
-- 09:00-10:00: [Dry lab and desk work] Lab cleaning
-- 10:00-12:00: [Dry lab and desk work] Finish the group branch; poster pickup, self-service
+- 09:00-10:00: [Wet lab] Lab cleaning
+- 10:00-12:00: [Dry lab and desk work, poster] Finish the group branch; poster pickup, self-service
 - 12:00-13:00: Lunch
 - 13:00-14:00: [Plenary, lecture, debrief] Written exam, individual [TODO: duration and room]
 - 14:00-16:00: [Plenary, lecture, debrief] Poster session: presentations and discussion; prize
-- 16:00-17:00: [Plenary, lecture, debrief] Open 360° feedback round: closes the poster session and opens the apéro
+- 16:00-17:00: [Plenary, lecture, debrief] Open 360° feedback round with Joel Zindel, the last debrief: closes the poster session and opens the apéro
 - Staff: Exam papers, jury, prize, clean-up checklist. Apéro ordered [TODO: catering]; evaluation survey sent after the course.
 - Resources: Conference room HPL F22 for lectures and dry lab. Apéro room [TODO: catering].
 
@@ -795,7 +802,7 @@ polarization, phenotype, challenge, readout. X-files are optional extensions
   (C2); C3 harvests, stains and fixes on Wednesday, acquires on Thursday morning.
 - Exp 3 (week 3): C1 plates on Tuesday 13:00 with the polarizer (C2); C4
   challenges on Wednesday 09:00, overnight (default) or 6 h; C5 plates are coated
-  on Wednesday 16:30 and run on Thursday. X04 (extension) runs on the same
+  on Wednesday 15:30 and run on Thursday. X04 (extension) runs on the same
   supernatants.
 - X02 needs a cytometer slot on the day the peritoneal cells are available; X03
   tissue must reach the facility in week 1. Both depend on surplus primary material
@@ -2163,7 +2170,7 @@ Another cytokine on request, if its kit arrives in time.
 - Necrotic lysate: scrape 10^6 of your own cells into 1 mL medium, freeze at −80 °C
   and thaw at 37 °C three times, centrifuge **`900 × g, 5 min`**, keep the supernatant
   on ice and use it the same day at 1:10.
-- The ELISA plates are coated on Wednesday at 16:30 (C5), 30 min at the bench, so
+- The ELISA plates are coated on Wednesday at 15:30 (C5), 30 min at the bench, so
   that they are ready on Thursday morning.
 
 ### Procedure
@@ -2247,7 +2254,7 @@ positions of supernatants and lysates, and the photograph before harvest.
 | Hands-on time | 3–4 h, with incubation waits, plus coating the day before |
 | Wall-clock time | 2 days (coating overnight) |
 | Resources | plate reader (450 nm; the lab uses a Promega GloMax Discover), multichannel pipette, plate washer or wash bottle, bench space |
-| Depends on | C4 supernatants (overnight default, 6 h alternative); plates coated on Wednesday 16:30 |
+| Depends on | C4 supernatants (overnight default, 6 h alternative); plates coated on Wednesday 15:30 |
 | Lab SOP | Zindel lab "RAW 264.7 polarisation" (v1.0, 2025-12-08), harvesting section (written for RAW 264.7, applied to J774A.1), and the kit insert of the Invitrogen Mouse IL-6 Uncoated ELISA Kit (88-7064-88). The kit insert wins over this page. |
 
 ### Purpose
@@ -2265,7 +2272,7 @@ response. Your group chooses one, and the choice is part of the plan:
 A group that wants robust data picks IL-6. The mouse IL-6 kit is in stock, the TNF kit
 is pre-bought; another cytokine can be ordered if its kit arrives in time.
 
-In the course rhythm the plates are coated on Wednesday at 16:30 of week 3 (30 min at
+In the course rhythm the plates are coated on Wednesday at 15:30 of week 3 (30 min at
 the bench, overnight at 4 °C), blocking and samples run on Thursday morning, the
 3.5 h of incubations are used for the next steps and the dry lab, and detection and
 read-out follow from 15:00.
