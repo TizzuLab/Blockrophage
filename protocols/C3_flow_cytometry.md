@@ -8,7 +8,7 @@
 | Used in | Exp 1 (core: polarized J774A.1 cells on the minimal panel, week 2); X02 (extension: peritoneal cells on the full panel, listed in X02) |
 | Hands-on time | 3 h staining including fixation and permeabilization, 1 h acquisition |
 | Wall-clock time | half a day; fixed samples can be acquired the next day |
-| Resources | hood, cooled centrifuge with plate rotor, heating block, BD FACSymphony A5 SE slot reserved by the facility (Thu 25 March), FlowJo seat |
+| Resources | hood, cooled centrifuge with plate rotor, heating block, BD FACSymphony A5 SE slot reserved by the facility (Thu 25 March), FlowJo trial licence on your laptop |
 | Depends on | C2 unchallenged 6-well per state, 24 h after polarization |
 | Lab SOP | Zindel lab "Flow cytometry" (v2.0, 2026-02-16) and "Flow cytometry antibody titration" (v1.0, 2025-08-22); panels in the lab's panel workbook (macrophage polarization panels, version 18.11.2026). The SOP wins over this page. |
 
@@ -118,8 +118,9 @@ Reagents:
 ## Before you start
 
 - Cytometer slot confirmed: Thursday 25 March, two batches of 1.5 h, two groups
-  each. FlowJo session the same afternoon, teaching
-  seats `[TODO: check with Florian Mair]`.
+  each. FlowJo session the same afternoon, on your own
+  laptop with a FlowJo trial licence: request it as Florian Mair shows on Wednesday
+  at 16:00, and install it that evening.
 - Staining plan in the notebook: samples, unstained, live/dead control, single
   stains on beads, FMOs for CD86 and Arg1 (and for MHCII and CD206 if the wells
   allow).
@@ -225,6 +226,6 @@ then fixation and permeabilization, then the intracellular antibodies (CD206, Ar
 
 ## Output
 
-FCS files, compensation matrix, staining plan. Gating in FlowJo (licences from the
-facility `[TODO: confirm seats and whether they run on student laptops]`); export
+FCS files, compensation matrix, staining plan. Gating in FlowJo, on your own laptop with a
+FlowJo trial licence (Florian Mair shows how to request it on Wednesday 16:00); export
 gated population statistics as CSV into the notebook. Do not try to gate in R.

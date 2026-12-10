@@ -3622,7 +3622,7 @@ F27.2, where each group has its own laminar flow hood reserved all day, every da
 
 ### Week 2: polarize and characterize (Tue 23 - Thu 25 March 2027)
 
-![Week 2: polarize and characterize (Tue 23 - Thu 25 March 2027)](stuff/figures/schedule/week-2.svg?v=4d11c3f2)
+![Week 2: polarize and characterize (Tue 23 - Thu 25 March 2027)](stuff/figures/schedule/week-2.svg?v=488d929d)
 
 ### Week 3: polarize and challenge (Tue 6 - Fri 9 April 2027)
 
@@ -3827,15 +3827,13 @@ You agree to this with the [admission sheet](safety/README.md) (section 3).
 - Human data: no fixed human dataset; groups may choose one for the "your field" extension.
 - GitHub organisation setup: student accounts, group branches, branch rulesets with
   the supervisor as required reviewer; a short git training for the supervisors.
-- Flow facility: cytometer slots, facility lecture slot, FlowJo seats and where they run.
+- Flow facility: Florian Mair's lecture slides (Wed 24 March) to be added to the repository.
 - qPCR: extension (current plan) or core.
 - Datasets: core and extension run from GEO (done); answer-key repository.
 - Surplus primary material for the extensions.
 - Pinned environment, fallback environment, AI tool licensing for students.
 - Recognition of extensions (points or otherwise), atlas platform, prize and funding,
-  grading rules for block courses; exam duration and room.
-- Cytometer slots and FlowJo teaching seats for Thu 25 March, facility lecture slot
-  Wed 24 March 09:00 (Florian Mair).
+  grading rules for block courses; exam room.
 - Plate-and-polarize in one step and the polarizer doses: run once on the course
   stock before March.
 - February email to the enrolled students: install R, RStudio and Git, create a
