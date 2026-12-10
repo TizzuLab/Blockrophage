@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 789" width="1200" height="789" font-family="Arial, Helvetica, sans-serif">
-<rect x="0" y="0" width="1200" height="789" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 819" width="1200" height="819" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1200" height="819" fill="#ffffff"/>
 <defs><pattern id="stripe-8B1E3F-FFE699" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect x="0" width="8" height="24" fill="#8B1E3F"/><rect x="8" width="8" height="24" fill="#BDD7EE"/><rect x="16" width="8" height="24" fill="#FFE699"/></pattern><pattern id="stripe-BDD7EE-FFE699" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect x="0" width="8" height="16" fill="#BDD7EE"/><rect x="8" width="8" height="16" fill="#FFE699"/></pattern></defs>
 <rect x="0" y="0" width="84" height="26" fill="#F2F2F2" stroke="#BFBFBF" stroke-width="0.8"/>
 <text x="6" y="18" font-size="12" fill="#1A1A1A" font-weight="bold">Time</text>
@@ -29,10 +29,10 @@
 <text x="6" y="377" font-size="12" fill="#1A1A1A" font-weight="bold">15:00</text>
 <rect x="0" y="405" width="84" height="87" fill="#F2F2F2" stroke="#BFBFBF" stroke-width="0.8"/>
 <text x="6" y="423" font-size="12" fill="#1A1A1A" font-weight="bold">16:00</text>
-<rect x="0" y="492" width="84" height="102" fill="#F2F2F2" stroke="#BFBFBF" stroke-width="0.8"/>
+<rect x="0" y="492" width="84" height="132" fill="#F2F2F2" stroke="#BFBFBF" stroke-width="0.8"/>
 <text x="6" y="510" font-size="12" fill="#1A1A1A" font-weight="bold">Staff</text>
-<rect x="0" y="594" width="84" height="87" fill="#F2F2F2" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="6" y="612" font-size="12" fill="#1A1A1A" font-weight="bold">Resources</text>
+<rect x="0" y="624" width="84" height="87" fill="#F2F2F2" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="6" y="642" font-size="12" fill="#1A1A1A" font-weight="bold">Resources</text>
 <rect x="84.0" y="26" width="279.0" height="184" fill="#EDEDED" stroke="#BFBFBF" stroke-width="0.8"/>
 <text x="90" y="122" font-size="12" fill="#5A5A5A">Your other lectures (not course time)</text>
 <rect x="363.0" y="26" width="279.0" height="46" fill="#EDEDED" stroke="#BFBFBF" stroke-width="0.8"/>
@@ -119,60 +119,62 @@
 <text x="927" y="438" font-size="12" fill="#FFFFFF" font-weight="bold">Zindel, the last debrief: closes</text>
 <text x="927" y="453" font-size="12" fill="#FFFFFF" font-weight="bold">the poster session and opens the</text>
 <text x="927" y="468" font-size="12" fill="#FFFFFF" font-weight="bold">apéro</text>
-<rect x="84.0" y="492" width="279.0" height="102" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
+<rect x="84.0" y="492" width="279.0" height="132" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
 <text x="90" y="510" font-size="12" fill="#1A1A1A">Reagents for the agreed repeats or</text>
 <text x="90" y="525" font-size="12" fill="#1A1A1A">extensions. Stock flasks for the groups</text>
 <text x="90" y="540" font-size="12" fill="#1A1A1A">that plate.</text>
-<rect x="363.0" y="492" width="279.0" height="102" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
+<rect x="363.0" y="492" width="279.0" height="132" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
 <text x="369" y="510" font-size="12" fill="#1A1A1A">One additional person needed for flow</text>
 <text x="369" y="525" font-size="12" fill="#1A1A1A">staining, if groups stain for the</text>
 <text x="369" y="540" font-size="12" fill="#1A1A1A">Thursday slot [TODO: who]. Poster</text>
 <text x="369" y="555" font-size="12" fill="#1A1A1A">template distributed. Plate reader for</text>
 <text x="369" y="570" font-size="12" fill="#1A1A1A">the groups that ran an ELISA.</text>
-<rect x="642.0" y="492" width="279.0" height="102" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="648" y="510" font-size="12" fill="#1A1A1A">One additional person needed for flow</text>
-<text x="648" y="525" font-size="12" fill="#1A1A1A">(staining and acquisition) [TODO: who].</text>
-<text x="648" y="540" font-size="12" fill="#1A1A1A">Poster boards ready. Exam papers</text>
-<text x="648" y="555" font-size="12" fill="#1A1A1A">printed. Course evaluation goes out as</text>
-<text x="648" y="570" font-size="12" fill="#1A1A1A">a written survey. Escort the flow</text>
-<text x="648" y="585" font-size="12" fill="#1A1A1A">groups to the facility.</text>
-<rect x="921.0" y="492" width="279.0" height="102" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
+<rect x="642.0" y="492" width="279.0" height="132" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="648" y="510" font-size="12" fill="#1A1A1A">One additional person needed for the</text>
+<text x="648" y="525" font-size="12" fill="#1A1A1A">acquisition, someone who knows spectral</text>
+<text x="648" y="540" font-size="12" fill="#1A1A1A">flow cytometry: Brooke or Agnes (in</text>
+<text x="648" y="555" font-size="12" fill="#1A1A1A">future possibly Franziska Ampenberger)</text>
+<text x="648" y="570" font-size="12" fill="#1A1A1A">[TODO: who]. Poster boards ready. Exam</text>
+<text x="648" y="585" font-size="12" fill="#1A1A1A">papers printed. Course evaluation goes</text>
+<text x="648" y="600" font-size="12" fill="#1A1A1A">out as a written survey. Escort the</text>
+<text x="648" y="615" font-size="12" fill="#1A1A1A">flow groups to the facility.</text>
+<rect x="921.0" y="492" width="279.0" height="132" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
 <text x="927" y="510" font-size="12" fill="#1A1A1A">Exam papers, jury, prize, clean-up</text>
 <text x="927" y="525" font-size="12" fill="#1A1A1A">checklist. Apéro ordered [TODO:</text>
 <text x="927" y="540" font-size="12" fill="#1A1A1A">catering]; evaluation survey sent after</text>
 <text x="927" y="555" font-size="12" fill="#1A1A1A">the course.</text>
-<rect x="84.0" y="594" width="279.0" height="87" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="90" y="612" font-size="12" fill="#1A1A1A">4 hoods HPL F27.2, one per group,</text>
-<text x="90" y="627" font-size="12" fill="#1A1A1A">available at all times.</text>
-<text x="90" y="642" font-size="12" fill="#1A1A1A">Extension-specific instruments as</text>
-<text x="90" y="657" font-size="12" fill="#1A1A1A">agreed. Conference room HPL F22 for</text>
-<text x="90" y="672" font-size="12" fill="#1A1A1A">lectures and dry lab.</text>
-<rect x="363.0" y="594" width="279.0" height="87" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="369" y="612" font-size="12" fill="#1A1A1A">4 hoods HPL F27.2, one per group,</text>
-<text x="369" y="627" font-size="12" fill="#1A1A1A">available at all times. Conference room</text>
-<text x="369" y="642" font-size="12" fill="#1A1A1A">HPL F22 for lectures and dry lab.</text>
-<rect x="642.0" y="594" width="279.0" height="87" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="648" y="612" font-size="12" fill="#1A1A1A">Cytometer at the flow facility,</text>
-<text x="648" y="627" font-size="12" fill="#1A1A1A">morning, reserved. Conference room HPL</text>
-<text x="648" y="642" font-size="12" fill="#1A1A1A">F22 for lectures and dry lab. Poster</text>
-<text x="648" y="657" font-size="12" fill="#1A1A1A">boards.</text>
-<rect x="921.0" y="594" width="279.0" height="87" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="927" y="612" font-size="12" fill="#1A1A1A">Conference room HPL F22 for lectures</text>
-<text x="927" y="627" font-size="12" fill="#1A1A1A">and dry lab. Apéro room [TODO:</text>
-<text x="927" y="642" font-size="12" fill="#1A1A1A">catering].</text>
-<text x="4" y="705" font-size="12" font-weight="bold" fill="#1A1A1A">Legend</text>
-<rect x="4" y="713" width="26" height="13" fill="#1F4E5F" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="36" y="724" font-size="11" fill="#1A1A1A">Plenary, lecture, debrief (fixed; daily debrief 16:30)</text>
-<rect x="604" y="713" width="26" height="13" fill="#8B1E3F" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="636" y="724" font-size="11" fill="#1A1A1A">Flow cytometry (Florian Mair; facility lecture, staining day, cytometer, FlowJo)</text>
-<rect x="4" y="731" width="26" height="13" fill="#BDD7EE" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="36" y="742" font-size="11" fill="#1A1A1A">Wet lab (Franziska Ampenberger; incl. wet-lab nerd factor)</text>
-<rect x="604" y="731" width="26" height="13" fill="#FFE699" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="636" y="742" font-size="11" fill="#1A1A1A">Dry lab and desk work, poster</text>
-<rect x="4" y="749" width="26" height="13" fill="#EDEDED" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="36" y="760" font-size="11" fill="#1A1A1A">Buffer / free</text>
-<rect x="604" y="749" width="26" height="13" fill="url(#stripe-BDD7EE-FFE699)" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="636" y="760" font-size="11" fill="#1A1A1A">Your choice (blue/yellow stripes): wet lab repeat or extension, or computational extension</text>
-<rect x="4" y="767" width="26" height="13" fill="url(#stripe-8B1E3F-FFE699)" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="36" y="778" font-size="11" fill="#1A1A1A">Flow or your choice (red/blue/yellow stripes): cytometer slot for the groups that need it, otherwise wet lab or computational</text>
+<rect x="84.0" y="624" width="279.0" height="87" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="90" y="642" font-size="12" fill="#1A1A1A">4 hoods HPL F27.2, one per group,</text>
+<text x="90" y="657" font-size="12" fill="#1A1A1A">available at all times.</text>
+<text x="90" y="672" font-size="12" fill="#1A1A1A">Extension-specific instruments as</text>
+<text x="90" y="687" font-size="12" fill="#1A1A1A">agreed. Conference room HPL F22 for</text>
+<text x="90" y="702" font-size="12" fill="#1A1A1A">lectures and dry lab.</text>
+<rect x="363.0" y="624" width="279.0" height="87" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="369" y="642" font-size="12" fill="#1A1A1A">4 hoods HPL F27.2, one per group,</text>
+<text x="369" y="657" font-size="12" fill="#1A1A1A">available at all times. Conference room</text>
+<text x="369" y="672" font-size="12" fill="#1A1A1A">HPL F22 for lectures and dry lab.</text>
+<rect x="642.0" y="624" width="279.0" height="87" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="648" y="642" font-size="12" fill="#1A1A1A">Cytometer at the flow facility,</text>
+<text x="648" y="657" font-size="12" fill="#1A1A1A">morning, reserved. Conference room HPL</text>
+<text x="648" y="672" font-size="12" fill="#1A1A1A">F22 for lectures and dry lab. Poster</text>
+<text x="648" y="687" font-size="12" fill="#1A1A1A">boards.</text>
+<rect x="921.0" y="624" width="279.0" height="87" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="927" y="642" font-size="12" fill="#1A1A1A">Conference room HPL F22 for lectures</text>
+<text x="927" y="657" font-size="12" fill="#1A1A1A">and dry lab. Apéro room [TODO:</text>
+<text x="927" y="672" font-size="12" fill="#1A1A1A">catering].</text>
+<text x="4" y="735" font-size="12" font-weight="bold" fill="#1A1A1A">Legend</text>
+<rect x="4" y="743" width="26" height="13" fill="#1F4E5F" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="36" y="754" font-size="11" fill="#1A1A1A">Plenary, lecture, debrief (fixed; daily debrief 16:30)</text>
+<rect x="604" y="743" width="26" height="13" fill="#8B1E3F" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="636" y="754" font-size="11" fill="#1A1A1A">Flow cytometry (Florian Mair; facility lecture, staining day, cytometer, FlowJo)</text>
+<rect x="4" y="761" width="26" height="13" fill="#BDD7EE" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="36" y="772" font-size="11" fill="#1A1A1A">Wet lab (Franziska Ampenberger; incl. wet-lab nerd factor)</text>
+<rect x="604" y="761" width="26" height="13" fill="#FFE699" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="636" y="772" font-size="11" fill="#1A1A1A">Dry lab and desk work, poster</text>
+<rect x="4" y="779" width="26" height="13" fill="#EDEDED" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="36" y="790" font-size="11" fill="#1A1A1A">Buffer / free</text>
+<rect x="604" y="779" width="26" height="13" fill="url(#stripe-BDD7EE-FFE699)" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="636" y="790" font-size="11" fill="#1A1A1A">Your choice (blue/yellow stripes): wet lab repeat or extension, or computational extension</text>
+<rect x="4" y="797" width="26" height="13" fill="url(#stripe-8B1E3F-FFE699)" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="36" y="808" font-size="11" fill="#1A1A1A">Flow or your choice (red/blue/yellow stripes): cytometer slot for the groups that need it, otherwise wet lab or computational</text>
 </svg>

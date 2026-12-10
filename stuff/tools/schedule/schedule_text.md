@@ -47,7 +47,7 @@ dark (plenary) blocks are mandatory, everything else is the default plan for all
 - 12:00-13:00: Lunch (flexible during incubation)
 - 13:00-16:00: [Flow cytometry] C3 continued: fix and perm, intracellular CD206 and Arg1, store at 4 °C until acquisition; the time until 16:00 is buffer. Wet-lab goal: harvest, staining, fixation. Staining plan and FMOs in the notebook.
 - 16:00-17:00: [Flow cytometry] Introduction to data analysis and plan for tomorrow (Florian Mair)
-- Staff: One additional person needed for flow (staining and acquisition) [TODO: who]. Antibody panel, viability dye, fix/perm buffers, compensation beads. Nothing in the incubator but the stock flasks.
+- Staff: One additional person needed for the flow staining [TODO: who]. Antibody panel, viability dye, fix/perm buffers, compensation beads. Nothing in the incubator but the stock flasks.
 - Resources: 4 hoods HPL F27.2, one per group, available at all times. Cooled centrifuge. Fridge. Conference room HPL F22 for lectures and dry lab.
 
 #### Thu 25 Mar
@@ -57,7 +57,7 @@ dark (plenary) blocks are mandatory, everything else is the default plan for all
 - 12:00-13:00: Lunch
 - 13:00-16:00: [Flow cytometry] FlowJo session: gating, FMOs, export statistics; the first figure [TODO: check with Florian Mair the available teaching seats]. Wet-lab goal: acquisition and gating.
 - 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: journal club 1. 16:30-17:00: debrief: did the polarizer do what the menu says on this readout? Stick or pivot; decision in the group branch
-- Staff: One additional person needed for flow (staining and acquisition) [TODO: who]. Escort the groups to the facility. Stock flasks: split, two or three backup vials to -80 per group, carried over the break by the staff. Easter: no course.
+- Staff: One additional person needed for the acquisition, someone who knows spectral flow cytometry: Brooke or Agnes (in future possibly Franziska Ampenberger) [TODO: who]. Escort the groups to the facility. Stock flasks: split, two or three backup vials to -80 per group, carried over the break by the staff. Easter: no course.
 - Resources: Cytometer: 2 slots of 1.5 h, reserved. Conference room HPL F22 for lectures and dry lab. FlowJo seats [TODO].
 
 ### Week 3: polarize and challenge (Tue 6 - Fri 9 April 2027)
@@ -133,7 +133,7 @@ dark (plenary) blocks are mandatory, everything else is the default plan for all
 - 12:00-13:00: Lunch
 - 13:00-16:00: [Dry lab and desk work, poster] Wrap up: code, figures and poster, with your supervisor. Poster PDF due Friday 12:00 on the group branch. Stock flask frozen or discarded.
 - 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: finish and tidy up. 16:30-17:00: daily debrief: results of the day, problems, plan for tomorrow
-- Staff: One additional person needed for flow (staining and acquisition) [TODO: who]. Poster boards ready. Exam papers printed. Course evaluation goes out as a written survey. Escort the flow groups to the facility.
+- Staff: One additional person needed for the acquisition, someone who knows spectral flow cytometry: Brooke or Agnes (in future possibly Franziska Ampenberger) [TODO: who]. Poster boards ready. Exam papers printed. Course evaluation goes out as a written survey. Escort the flow groups to the facility.
 - Resources: Cytometer at the flow facility, morning, reserved. Conference room HPL F22 for lectures and dry lab. Poster boards.
 
 #### Fri 16 Apr
