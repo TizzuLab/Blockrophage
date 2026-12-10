@@ -316,9 +316,10 @@ this course.
 >    stimulate and harvest adherent cells, and keep a stock going.
 > 3. **Set up** a reproducible analysis environment from a code repository with an AI tool
 >    as assistant, and verify or refute what the AI tool produces.
-> 4. **Establish** a scRNA-Seq analysis workflow for a published data set from an
->    example, and score the identified myeloid populations against an in-vitro-derived
->    M1/M2 gene signature.
+> 4. **Analyse** your own flow cytometry and ELISA data with sound statistics
+>    (replicates, the appropriate test, reproducible figures in R); optionally, as a
+>    computational extension in week 4, run a scRNA-seq workflow on a published data set
+>    and score its myeloid populations against an in-vitro-derived M1/M2 signature.
 > 5. **Polarize** macrophages in vitro and validate the resulting cellular phenotype.
 > 6. **Explain** canonical LPS–TLR4 danger signaling, or another danger signaling
 >    pathway, in depth and validate it experimentally.
@@ -386,29 +387,30 @@ this course.
 >
 > #### Week 1: orientation (Thu 18 - Fri 19 March 2027)
 >
-> ![Week 1: orientation (Thu 18 - Fri 19 March 2027)](stuff/figures/schedule/week-1.svg?v=b5c27376)
+> ![Week 1: orientation (Thu 18 - Fri 19 March 2027)](stuff/figures/schedule/week-1.svg?v=3b1928a2)
 >
 > #### Week 2: polarize and characterize (Tue 23 - Thu 25 March 2027)
 >
-> ![Week 2: polarize and characterize (Tue 23 - Thu 25 March 2027)](stuff/figures/schedule/week-2.svg?v=7e0b4deb)
+> ![Week 2: polarize and characterize (Tue 23 - Thu 25 March 2027)](stuff/figures/schedule/week-2.svg?v=073a9f11)
 >
 > #### Week 3: polarize and challenge (Tue 6 - Fri 9 April 2027)
 >
-> ![Week 3: polarize and challenge (Tue 6 - Fri 9 April 2027)](stuff/figures/schedule/week-3.svg?v=022ba14d)
+> ![Week 3: polarize and challenge (Tue 6 - Fri 9 April 2027)](stuff/figures/schedule/week-3.svg?v=f1f19bfb)
 >
 > #### Week 4: close the story (Tue 13 - Fri 16 April 2027)
 >
-> ![Week 4: close the story (Tue 13 - Fri 16 April 2027)](stuff/figures/schedule/week-4.svg?v=05149042)
+> ![Week 4: close the story (Tue 13 - Fri 16 April 2027)](stuff/figures/schedule/week-4.svg?v=67aa1e24)
 >
 > <!-- schedule:end -->
 >
 > ### 5. Experiments
 >
-> The course has three experiments, two at the bench and one at the computer, and every
-> group does all three. Experiment 1 polarizes the cells and reads the phenotype,
-> Experiment 2 asks whether the dish states exist in tissue macrophages of published
-> single-cell datasets, and Experiment 3 challenges the polarized cells with danger
-> signals. The dry-lab experiment runs alongside the bench work from week 2 to week 4.
+> The course has three experiments: two at the bench, which every group does, and one
+> at the computer, which a group can choose in week 4. Experiment 1 polarizes the cells
+> and reads the phenotype, Experiment 3 challenges the polarized cells with danger
+> signals, and Experiment 2, the optional computational extension, asks whether the dish
+> states exist in tissue macrophages of published single-cell datasets. In weeks 2 and 3
+> the dry lab is the analysis of your own flow and ELISA data, with good statistics.
 > A menu of extensions closes this section.
 >
 > **Experiment 1: Polarization** (wet lab, week 2) Primary macrophages do not divide
@@ -451,8 +453,8 @@ this course.
 > the lab, on this very stock; every other arm extends the data for the next iteration
 > of the course, and the poster says so.
 >
-> **Experiment 2: Comparison in vitro versus in vivo polarization** (dry lab, weeks 2
-> to 4) A dish has two states because two were created; a tissue did not read the
+> **Experiment 2: Comparison in vitro versus in vivo polarization** (optional
+> computational extension, week 4) A dish has two states because two were created; a tissue did not read the
 > textbook. M1 and M2 were defined in a dish, with a handful of markers. In Seurat,
 > you work through a published single-cell dataset of injured mouse peritoneum
 > (GSE186658): find the macrophages, look at what distinguishes their clusters, and
@@ -496,19 +498,21 @@ this course.
 > body. Where those limits are is something we will think about together, with your
 > data on the table.
 >
-> **Week 4: close the story.** Bench work in the last week is optional and never at
-> the cost of wrapping up: repeat the polarization or the challenge, add a further
-> experiment if both worked, or use the days to finish Experiment 2 and the poster, as
-> agreed with your supervisor on Friday 9 April. Wednesday ends with "publish or
+> **Week 4: close the story.** From Tuesday 13:00 to Wednesday the group chooses, as
+> agreed with its supervisor on Friday 9 April: wet lab (repeat the polarization or the
+> challenge, or a further experiment if both worked) or a computational extension
+> (Experiment 2, the scRNA-seq comparison), never at the cost of wrapping up. Thursday
+> morning has an extra cytometer slot for the groups that need it. Wednesday ends with "publish or
 > perish", a critical discussion on scientific integrity and output metrics; Friday
 > holds the written exam, the poster session with a 360° feedback round, and the
 > apéro.
 >
 > **Dry lab, around the bench.** Every full day opens with a self-study hour, and the
 > dry-lab slots sit around the bench work, with the [analysis code](code/README.md):
-> week 1 the environment, week 2 scRNA-seq part 1 (Experiment 2) from the GEO
-> matrices and your own flow data in FlowJo, week 3 part 2 during the challenge and the
-> ELISA incubations and your ELISA data on Friday, week 4 part 3 and the figures. Gaps
+> week 1 the environment, week 2 your own flow data in FlowJo, week 3 flow and ELISA
+> analysis with good statistics during the challenge and the ELISA incubations and on
+> Friday, week 4 either a wet-lab repeat or extension or a computational extension
+> (scRNA-seq, Experiment 2), then the figures. Gaps
 > are filled with the poster: the introduction is written first, then the
 > significance.
 >
@@ -544,7 +548,7 @@ this course.
 >
 > ### 6. Assessment
 >
-> The grade has two parts of equal weight. A written exam on the last Friday at 13:00,
+> The grade has two parts of equal weight. A written exam of 30 minutes on the last Friday at 13:00,
 > individual, gives 50% of the points. The other 50% is a group grade from the group
 > branch: the poster as a document, scored without the students present, and the way
 > there as recorded in the git history, which counts as much as the poster itself.
@@ -638,7 +642,7 @@ this course.
 > - 12:00-13:00: Lunch
 > - 13:00-14:00: [Plenary, lecture, debrief] Introduction of the supervisors (what they do and why) and group formation
 > - 14:00-16:00: [Dry lab and desk work, poster] Experiment planning with your supervisors: hand-draw the pathway you will test (ligand, receptor, output, how an inhibitor proves it, where the polarizer acts), pick your polarizer, stimulus and cytokine (C2, C4, C5) and your extension. Read C1 and C3 for Friday and Tuesday.
-> - 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: finish and tidy up. 16:30-17:00: daily debrief with Joel Zindel: results of the day, problems, plan for tomorrow
+> - 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: finish and tidy up. 16:30-17:00: daily debrief: results of the day, problems, plan for tomorrow
 > - Staff: Rooms, safety officer. Signed admission sheets collected at 12:00. Supervisors sit with their group from 14:00.
 > - Resources: Conference room HPL F22 for lectures and dry lab.
 >
@@ -648,7 +652,7 @@ this course.
 > - 09:00-12:00: [Wet lab] Hands-on cell culture with the staff culture: hood and sterile technique, microscope, C1 scrape, count, split and seed, cell counter. Then C1: thaw and seed your group's stock flask (course passage 0). Lab tour.
 > - 12:00-13:00: Lunch
 > - 13:00-16:00: [Dry lab and desk work, poster] Working with git and RStudio, step by step with the supervisors: GitHub account, install R, RStudio and Git if you did not at home, token, clone the course repository from RStudio, switch to your group's branch, open the ELISA script and run it. Then the first commit: a new text file in notebooks/ with your first notes, saved under a name you like, committed as "hello world" and pushed to your branch. Then the rest of the environment with your AI tool. Group plan (the drawing and your menu choices) committed to the group branch by 16:30.
-> - 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: finish and tidy up. 16:30-17:00: daily debrief with Joel Zindel: results of the day, problems, plan for tomorrow
+> - 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: finish and tidy up. 16:30-17:00: daily debrief: results of the day, problems, plan for tomorrow
 > - Staff: One low-passage vial per group. Supervisors carry the stock flasks over the weekend and the break: split every 2 to 3 days, course passage counted from this thaw. Afternoon: one supervisor per two laptops; the 08:00 slot is the installation help desk for latecomers. Collect the plans at 16:30.
 > - Resources: 4 hoods HPL F27.2, one per group, available at all times. Cell counter. Conference room HPL F22 for lectures and dry lab. Own laptops, Wi-Fi.
 >
@@ -659,7 +663,7 @@ this course.
 > - 08:00-12:00: Your other lectures (not course time)
 > - 12:00-13:00: Lunch
 > - 13:00-16:00: [Wet lab] C1 and C2: plate cells from your stock with the polarizer already in the seeding suspension. Vehicle control, M(pol) and LPS control on the flow plate (6- or 12-well). Plate-and-polarize in one step, about 19 h. Wet-lab goal: plate at a defined density with a stimulus.
-> - 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: finish and tidy up. 16:30-17:00: daily debrief with Joel Zindel: results of the day, problems, plan for tomorrow
+> - 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: finish and tidy up. 16:30-17:00: daily debrief: results of the day, problems, plan for tomorrow
 > - Staff: Stock flasks counted per group at 12:30. Polarizers, vehicle and LPS at working concentration; plate maps checked before anyone pipettes.
 > - Resources: 4 hoods HPL F27.2, one per group, available at all times. Cell counter.
 >
@@ -680,7 +684,7 @@ this course.
 > - 09:00-12:00: [Flow cytometry] C3 Acquisition at the facility, two batches of 1.5 h, two groups each
 > - 12:00-13:00: Lunch
 > - 13:00-16:00: [Flow cytometry] FlowJo session: gating, FMOs, export statistics; the first figure [TODO: check with Florian Mair the available teaching seats]. Wet-lab goal: acquisition and gating.
-> - 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: journal club 1. 16:30-17:00: debrief with Joel Zindel: did the polarizer do what the menu says on this readout? Stick or pivot; decision in the group branch
+> - 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: journal club 1. 16:30-17:00: debrief: did the polarizer do what the menu says on this readout? Stick or pivot; decision in the group branch
 > - Staff: Escort the groups to the facility. Stock flasks: split, two or three backup vials to -80 per group, carried over the break by the staff. Easter: no course.
 > - Resources: Cytometer: 2 slots of 1.5 h, reserved. Conference room HPL F22 for lectures and dry lab. FlowJo seats [TODO].
 >
@@ -691,7 +695,7 @@ this course.
 > - 08:00-12:00: Your other lectures (not course time)
 > - 12:00-13:00: Lunch
 > - 13:00-16:00: [Wet lab] C1 and C2: plate from your stock (carried over the break) with the chosen polarizer, own approach or the standard that worked. 96-well for supernatants, extra wells for lysates. Passage the stock.
-> - 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: finish and tidy up. 16:30-17:00: daily debrief with Joel Zindel: results of the day, problems, plan for tomorrow
+> - 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: finish and tidy up. 16:30-17:00: daily debrief: results of the day, problems, plan for tomorrow
 > - Staff: Stock flasks counted at 12:30. Polarizers, stimuli, inhibitors, LPS at working concentration. Plate maps checked.
 > - Resources: 4 hoods HPL F27.2, one per group, available at all times. Plate centrifuge.
 >
@@ -703,7 +707,7 @@ this course.
 > - 13:00-14:00: [Plenary, lecture, debrief] Lecture: single-cell transcriptomics for immunologists, what a signature score means (tbd)
 > - 14:00-15:00: [Dry lab and desk work, poster] Dry lab during the challenge: flow analysis of week 2 with good statistics: replicates, the right test, plots in R.
 > - 15:00-16:00: [Wet lab] 15:00: TNF groups harvest, supernatants and lysates to the freezer. 15:30: all groups coat the ELISA plates with capture antibody, overnight at 4 °C (C5), 30 min at the bench; then flow analysis until the debrief.
-> - 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: finish and tidy up. 16:30-17:00: daily debrief with Joel Zindel: results of the day, problems, plan for tomorrow
+> - 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: finish and tidy up. 16:30-17:00: daily debrief: results of the day, problems, plan for tomorrow
 > - Staff: Ligands, inhibitors and vehicle ready; -20 space and labelled tubes. Lysis buffers for RNA and protein.
 > - Resources: 4 hoods HPL F27.2, one per group, available at all times. Conference room HPL F22 for lectures and dry lab.
 >
@@ -715,7 +719,7 @@ this course.
 > - 12:00-13:00: Lunch
 > - 13:00-15:00: [Dry lab and desk work, poster] Dry lab during the ELISA incubations: the assay waits for 3.5 h in total; finish the flow statistics and set up the ELISA analysis (standard curve, statistics plan). The split of wet and dry lab may shift a little.
 > - 15:00-16:00: [Wet lab] C5 ELISA: detection and read-out by 16:30 [TODO: check the timing with Franziska Ampenberger]; first look at the numbers. Passage the stock. Wet-lab goal: an ELISA from coating to concentration.
-> - 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: finish and tidy up. 16:30-17:00: daily debrief with Joel Zindel: results of the day, problems, plan for tomorrow
+> - 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: finish and tidy up. 16:30-17:00: daily debrief: results of the day, problems, plan for tomorrow
 > - Staff: ELISA reagents, plate reader booked. Flow on challenged cells only if a group found a slot in the regular booking.
 > - Resources: Plate reader (450 nm). 4 hoods HPL F27.2, one per group, available at all times. Conference room HPL F22 for lectures and dry lab.
 >
@@ -725,7 +729,7 @@ this course.
 > - 09:00-12:00: [Dry lab and desk work, poster] ELISA analysis with good statistics: standard curve, concentrations, replicates and the right test, in R. Flow and ELISA figures for the poster.
 > - 12:00-13:00: Lunch
 > - 13:00-16:00: [Dry lab and desk work, poster] Poster: what the story has and what it is missing; week 4 choice agreed with your supervisor: wet lab (repeat or extension) or computational extension (e.g. scRNA-seq)
-> - 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: finish and tidy up. 16:30-17:00: debrief with Joel Zindel: Exp 3 results and week 4 decisions
+> - 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: finish and tidy up. 16:30-17:00: debrief: Exp 3 results and week 4 decisions
 > - Staff: Stock flasks: keep or freeze according to each group's week 4 plan.
 > - Resources: Conference room HPL F22 for lectures and dry lab. 4 hoods HPL F27.2, one per group, available at all times.
 >
@@ -736,7 +740,7 @@ this course.
 > - 08:00-12:00: Your other lectures (not course time)
 > - 12:00-13:00: Lunch
 > - 13:00-16:00: [Your choice] Your choice, as agreed on 9 April. Wet lab: repeat the polarization or the challenge, or a wet extension. Or computational extension, e.g. scRNA-seq: in vitro versus in vivo polarization. Never at the cost of wrapping up.
-> - 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: finish and tidy up. 16:30-17:00: daily debrief with Joel Zindel: results of the day, problems, plan for tomorrow
+> - 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: finish and tidy up. 16:30-17:00: daily debrief: results of the day, problems, plan for tomorrow
 > - Staff: Reagents for the agreed repeats or extensions. Stock flasks for the groups that plate.
 > - Resources: 4 hoods HPL F27.2, one per group, available at all times. Extension-specific instruments as agreed. Conference room HPL F22 for lectures and dry lab.
 >
@@ -753,10 +757,10 @@ this course.
 > ##### Thu 15 Apr
 >
 > - 08:00-09:00: Self-study: reading for the day, notebook, group branch
-> - 09:00-12:00: [Flow cytometry] Extra cytometer slot at the flow facility, reserved: acquisition for the groups that repeated or extended the flow experiment. Everyone else: wrap up code, figures and poster.
+> - 09:00-12:00: [Flow or your choice] Extra cytometer slot at the flow facility, reserved: acquisition for the groups that repeated or extended the flow experiment. Everyone else: wet lab or computational extension, or wrap up.
 > - 12:00-13:00: Lunch
-> - 13:00-16:00: [Dry lab and desk work, poster] Wrap up: code, figures and poster, with your supervisor. Print when ready (signprint.ch); the PDF goes to the group branch first. Stock flask frozen or discarded.
-> - 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: finish and tidy up. 16:30-17:00: daily debrief with Joel Zindel: results of the day, problems, plan for tomorrow
+> - 13:00-16:00: [Dry lab and desk work, poster] Wrap up: code, figures and poster, with your supervisor. Poster PDF due Friday 12:00 on the group branch. Stock flask frozen or discarded.
+> - 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: finish and tidy up. 16:30-17:00: daily debrief: results of the day, problems, plan for tomorrow
 > - Staff: Poster boards ready. Exam papers printed. Course evaluation goes out as a written survey. Escort the flow groups to the facility.
 > - Resources: Cytometer at the flow facility, morning, reserved. Conference room HPL F22 for lectures and dry lab. Poster boards.
 >
@@ -764,9 +768,9 @@ this course.
 >
 > - 08:00-09:00: Self-study: reading for the day, notebook, group branch
 > - 09:00-10:00: [Wet lab] Lab cleaning
-> - 10:00-12:00: [Dry lab and desk work, poster] Finish the group branch; poster pickup, self-service
+> - 10:00-12:00: [Dry lab and desk work, poster] Finish the group branch. 12:00: poster PDF committed and pushed; the staff print it during the lunch break and the exam
 > - 12:00-13:00: Lunch
-> - 13:00-14:00: [Plenary, lecture, debrief] Written exam, individual [TODO: duration and room]
+> - 13:00-14:00: [Plenary, lecture, debrief] Written exam, individual, 30 min, 13:00-13:30 [TODO: room]. Then posters up
 > - 14:00-16:00: [Plenary, lecture, debrief] Poster session: presentations and discussion; prize
 > - 16:00-17:00: [Plenary, lecture, debrief] Open 360° feedback round with Joel Zindel, the last debrief: closes the poster session and opens the apéro
 > - Staff: Exam papers, jury, prize, clean-up checklist. Apéro ordered [TODO: catering]; evaluation survey sent after the course.
@@ -3392,11 +3396,9 @@ this course.
 >   (figures with legends stating n), interpretation of the dish-versus-tissue
 >   comparison, limits, extensions if any, methods with protocol IDs and the commit
 >   hash of the group branch.
-> - Printing is your group's own business. When the poster is ready, commit the PDF to
->   the group branch and order the print at [Signprint](https://signprint.ch/#about)
->   `[TODO: confirm format, turnaround and who pays]`, in time for the poster session
->   on Friday 16 April 2027 at 14:00. There is no printing deadline on the plan; plan
->   backwards from the turnaround time.
+> - Deadline: Friday 16 April 2027 at 12:00, the poster PDF committed and pushed to the
+>   group branch. That is all you hand in: the staff print the posters during the lunch
+>   break and the written exam, in time for the poster session at 14:00.
 > - The writing lecture in week 4 covers how to build the argument from the data, figure
 >   design, what a good legend does, and how to state limits honestly.
 >
@@ -3471,7 +3473,7 @@ this course.
 > | [`elisa/`](elisa/README.md) | Four-parameter logistic standard curve, concentration table, plots by condition (C5). Runs on the lab's IL-6 example data | tidy CSV (one row per well) | `elisa_results.csv`, `elisa_summary.csv`, figure |
 > | [`growth/`](growth/doubling_time.R) | Doubling time and lag of J774A.1 from the 6-well counts of C1 experimental, E1 (E2) | `growth/data/C1exp_E1_counts.csv` (one row per well) | per-well and summary tables, doubling time, figure in `growth/output/` |
 > | [`flow/`](flow/panel_spectra.R) | Emission spectra of the flow panels by laser with the detector filters, and a theoretical spillover matrix (C3, X02) | public spectra from FPbase, downloaded by the script | four figures in `protocols/figures/`, matrices as CSV in `flow/output/` |
-> | [`scrnaseq/`](scrnaseq/README.md) | Experiment 2, three parts (below), five scripts; run from GEO in about 3 min | GEO matrices and a published signature table, downloaded by the scripts | figures, Seurat objects, scores |
+> | [`scrnaseq/`](scrnaseq/README.md) | Experiment 2 (optional computational extension, week 4), three parts (below), five scripts; run from GEO in about 3 min | GEO matrices and a published signature table, downloaded by the scripts | figures, Seurat objects, scores |
 >
 > ### Single-cell RNA-seq (Experiment 2), `scrnaseq/`
 >
@@ -3482,19 +3484,19 @@ this course.
 > about three minutes ([`scrnaseq/`](scrnaseq/README.md)); the macrophage
 > subclusters are **not** annotated.
 >
-> Three parts, matched to the dry-lab halves of weeks 2 and 3:
+> Three parts, for the groups that choose the computational extension in week 4:
 >
-> 1. **Load and look** (week 2). Download and load the data, make the QC figure
+> 1. **Load and look**. Download and load the data, make the QC figure
 >    (cells per sample before and after filtering), cluster, and find the macrophages
 >    by `Adgre1`, `Cd68`, `Csf1r`, `Fcgr1` and `Mertk` (`01_load_and_qc.R`,
 >    `02_cluster.R`).
-> 2. **M1 or M2?** (week 3). Find the markers of the macrophage clusters and decide,
+> 2. **M1 or M2?** Find the markers of the macrophage clusters and decide,
 >    before any score, which cluster is M1 and which M2 (`03_markers.R`). Then score
 >    every cell with the classic M1/M2 markers and with the in vitro consensus
 >    signatures of Colombo et al. 2024 for IFNγ and IL-4 (`04_m1_m2_score.R`). The
 >    point: the dichotomy is not wrong, it is a description made for one setting and
 >    one depth of readout; in tissue it fades.
-> 3. **Your own signature** (week 3 to the poster). Pick a macrophage state from the
+> 3. **Your own signature** (for the poster). Pick a macrophage state from the
 >    single-cell literature (lipid-associated, scar-associated, resident subsets,
 >    cavity macrophages, ...) or build one from your markers, score it, and put it on
 >    the poster (`05_own_signature.R`).
