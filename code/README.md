@@ -63,7 +63,7 @@ introduced a couple bugs for teaching purposes.
 | [`elisa/`](elisa/README.md) | Four-parameter logistic standard curve, concentration table, plots by condition (C5). Runs on the lab's IL-6 example data | tidy CSV (one row per well) | `elisa_results.csv`, `elisa_summary.csv`, figure |
 | [`growth/`](growth/doubling_time.R) | Doubling time and lag of J774A.1 from the 6-well counts of C1 experimental, E1 (E2) | `growth/data/C1exp_E1_counts.csv` (one row per well) | per-well and summary tables, doubling time, figure in `growth/output/` |
 | [`flow/`](flow/panel_spectra.R) | Emission spectra of the flow panels by laser with the detector filters, and a theoretical spillover matrix (C3, X02) | public spectra from FPbase, downloaded by the script | four figures in `protocols/figures/`, matrices as CSV in `flow/output/` |
-| [`scrnaseq/`](scrnaseq/README.md) | Experiment 2, three parts (below), five scripts; run from GEO in about 3 min | GEO matrices and a published signature table, downloaded by the scripts | figures, Seurat objects, scores |
+| [`scrnaseq/`](scrnaseq/README.md) | Experiment 2 (optional computational extension, week 4), three parts (below), five scripts; run from GEO in about 3 min | GEO matrices and a published signature table, downloaded by the scripts | figures, Seurat objects, scores |
 
 ## Single-cell RNA-seq (Experiment 2), `scrnaseq/`
 
@@ -74,19 +74,19 @@ download the filtered count matrices from GEO and run everything on a laptop, in
 about three minutes ([`scrnaseq/`](scrnaseq/README.md)); the macrophage
 subclusters are **not** annotated.
 
-Three parts, matched to the dry-lab halves of weeks 2 and 3:
+Three parts, for the groups that choose the computational extension in week 4:
 
-1. **Load and look** (week 2). Download and load the data, make the QC figure
+1. **Load and look**. Download and load the data, make the QC figure
    (cells per sample before and after filtering), cluster, and find the macrophages
    by `Adgre1`, `Cd68`, `Csf1r`, `Fcgr1` and `Mertk` (`01_load_and_qc.R`,
    `02_cluster.R`).
-2. **M1 or M2?** (week 3). Find the markers of the macrophage clusters and decide,
+2. **M1 or M2?** Find the markers of the macrophage clusters and decide,
    before any score, which cluster is M1 and which M2 (`03_markers.R`). Then score
    every cell with the classic M1/M2 markers and with the in vitro consensus
    signatures of Colombo et al. 2024 for IFNγ and IL-4 (`04_m1_m2_score.R`). The
    point: the dichotomy is not wrong, it is a description made for one setting and
    one depth of readout; in tissue it fades.
-3. **Your own signature** (week 3 to the poster). Pick a macrophage state from the
+3. **Your own signature** (for the poster). Pick a macrophage state from the
    single-cell literature (lipid-associated, scar-associated, resident subsets,
    cavity macrophages, ...) or build one from your markers, score it, and put it on
    the poster (`05_own_signature.R`).

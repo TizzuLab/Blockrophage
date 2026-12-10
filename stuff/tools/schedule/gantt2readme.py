@@ -68,6 +68,15 @@ def rgb6(cell):
     return f"{fg.rgb[-6:].upper()}/{bgh}"
 
 
+# Excel holds only two colours per pattern; these stripes get a third one in the middle.
+MIDDLE_STRIPE = {"8B1E3F/FFE699": "BDD7EE"}   # flow (red), wet (blue), computational (yellow)
+
+
+def stripe_colours(h):
+    a, b = h.split("/")
+    return [a, MIDDLE_STRIPE[h], b] if h in MIDDLE_STRIPE else [a, b]
+
+
 def svg_fill(h):
     """SVG fill for a colour key from rgb6: a plain colour or a diagonal stripe pattern."""
     if "/" in h:
@@ -78,10 +87,11 @@ def svg_fill(h):
 def svg_defs(keys):
     pats = []
     for h in sorted({k for k in keys if k and "/" in k}):
-        a, b = h.split("/")
-        pats.append(f'<pattern id="stripe-{a}-{b}" width="16" height="16" patternUnits="userSpaceOnUse" '
-                    f'patternTransform="rotate(45)"><rect width="8" height="16" fill="#{a}"/>'
-                    f'<rect x="8" width="8" height="16" fill="#{b}"/></pattern>')
+        cols = stripe_colours(h)
+        w = 8 * len(cols)
+        rects = "".join(f'<rect x="{8 * i}" width="8" height="{w}" fill="#{c}"/>' for i, c in enumerate(cols))
+        pats.append(f'<pattern id="stripe-{h.replace("/", "-")}" width="{w}" height="{w}" patternUnits="userSpaceOnUse" '
+                    f'patternTransform="rotate(45)">{rects}</pattern>')
     return f"<defs>{''.join(pats)}</defs>" if pats else ""
 
 
@@ -225,6 +235,9 @@ def week_to_svg(ws, legend_items):
             lines = wrapped[(r1, c)]
             bold = bool(cell.font and cell.font.bold)
             ty = yy + PAD if kinds[r1] == "meta" or r2 == r1 else yy + (h - len(lines) * LINE_H) / 2
+            if "/" in fill:  # stripes: a light backing keeps the text readable
+                parts.append(f'<rect x="{x + 3:.1f}" y="{ty - 2:.1f}" width="{day_w - 6:.1f}" '
+                             f'height="{len(lines) * LINE_H + 5}" fill="#FFFFFF" fill-opacity="0.82" rx="3"/>')
             parts.append(svg_text(x + PAD, ty, lines, font_rgb6(cell), bold=bold))
     # legend
     ly = y + 10

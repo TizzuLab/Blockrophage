@@ -33,10 +33,8 @@ the course may redistribute the template in this public repository]`.
   (figures with legends stating n), interpretation of the dish-versus-tissue
   comparison, limits, extensions if any, methods with protocol IDs and the commit
   hash of the group branch.
-- Printing is your group's own business. When the poster is ready, commit the PDF to
-  the group branch and order the print at [Signprint](https://signprint.ch/#about)
-  `[TODO: confirm format, turnaround and who pays]`, in time for the poster session
-  on Friday 16 April 2027 at 14:00. There is no printing deadline on the plan; plan
-  backwards from the turnaround time.
+- Deadline: Friday 16 April 2027 at 12:00, the poster PDF committed and pushed to the
+  group branch. That is all you hand in: the staff print the posters during the lunch
+  break and the written exam, in time for the poster session at 14:00.
 - The writing lecture in week 4 covers how to build the argument from the data, figure
   design, what a good legend does, and how to state limits honestly.

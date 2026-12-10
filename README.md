@@ -3545,9 +3545,10 @@ After this course, students will be able to:
    stimulate and harvest adherent cells, and keep a stock going.
 3. **Set up** a reproducible analysis environment from a code repository with an AI tool
    as assistant, and verify or refute what the AI tool produces.
-4. **Establish** a scRNA-Seq analysis workflow for a published data set from an
-   example, and score the identified myeloid populations against an in-vitro-derived
-   M1/M2 gene signature.
+4. **Analyse** your own flow cytometry and ELISA data with sound statistics
+   (replicates, the appropriate test, reproducible figures in R); optionally, as a
+   computational extension in week 4, run a scRNA-seq workflow on a published data set
+   and score its myeloid populations against an in-vitro-derived M1/M2 signature.
 5. **Polarize** macrophages in vitro and validate the resulting cellular phenotype.
 6. **Explain** canonical LPS–TLR4 danger signaling, or another danger signaling
    pathway, in depth and validate it experimentally.
@@ -3615,29 +3616,30 @@ F27.2, where each group has its own laminar flow hood reserved all day, every da
 
 ### Week 1: orientation (Thu 18 - Fri 19 March 2027)
 
-![Week 1: orientation (Thu 18 - Fri 19 March 2027)](stuff/figures/schedule/week-1.svg?v=b5c27376)
+![Week 1: orientation (Thu 18 - Fri 19 March 2027)](stuff/figures/schedule/week-1.svg?v=3b1928a2)
 
 ### Week 2: polarize and characterize (Tue 23 - Thu 25 March 2027)
 
-![Week 2: polarize and characterize (Tue 23 - Thu 25 March 2027)](stuff/figures/schedule/week-2.svg?v=7e0b4deb)
+![Week 2: polarize and characterize (Tue 23 - Thu 25 March 2027)](stuff/figures/schedule/week-2.svg?v=073a9f11)
 
 ### Week 3: polarize and challenge (Tue 6 - Fri 9 April 2027)
 
-![Week 3: polarize and challenge (Tue 6 - Fri 9 April 2027)](stuff/figures/schedule/week-3.svg?v=022ba14d)
+![Week 3: polarize and challenge (Tue 6 - Fri 9 April 2027)](stuff/figures/schedule/week-3.svg?v=f1f19bfb)
 
 ### Week 4: close the story (Tue 13 - Fri 16 April 2027)
 
-![Week 4: close the story (Tue 13 - Fri 16 April 2027)](stuff/figures/schedule/week-4.svg?v=05149042)
+![Week 4: close the story (Tue 13 - Fri 16 April 2027)](stuff/figures/schedule/week-4.svg?v=67aa1e24)
 
 <!-- schedule:end -->
 
 ## 5. Experiments
 
-The course has three experiments, two at the bench and one at the computer, and every
-group does all three. Experiment 1 polarizes the cells and reads the phenotype,
-Experiment 2 asks whether the dish states exist in tissue macrophages of published
-single-cell datasets, and Experiment 3 challenges the polarized cells with danger
-signals. The dry-lab experiment runs alongside the bench work from week 2 to week 4.
+The course has three experiments: two at the bench, which every group does, and one
+at the computer, which a group can choose in week 4. Experiment 1 polarizes the cells
+and reads the phenotype, Experiment 3 challenges the polarized cells with danger
+signals, and Experiment 2, the optional computational extension, asks whether the dish
+states exist in tissue macrophages of published single-cell datasets. In weeks 2 and 3
+the dry lab is the analysis of your own flow and ELISA data, with good statistics.
 A menu of extensions closes this section.
 
 **Experiment 1: Polarization** (wet lab, week 2) Primary macrophages do not divide
@@ -3680,8 +3682,8 @@ and the first thing analysed is which readout failed. Only LPS has been validate
 the lab, on this very stock; every other arm extends the data for the next iteration
 of the course, and the poster says so.
 
-**Experiment 2: Comparison in vitro versus in vivo polarization** (dry lab, weeks 2
-to 4) A dish has two states because two were created; a tissue did not read the
+**Experiment 2: Comparison in vitro versus in vivo polarization** (optional
+computational extension, week 4) A dish has two states because two were created; a tissue did not read the
 textbook. M1 and M2 were defined in a dish, with a handful of markers. In Seurat,
 you work through a published single-cell dataset of injured mouse peritoneum
 (GSE186658): find the macrophages, look at what distinguishes their clusters, and
@@ -3725,19 +3727,21 @@ polarization. A heuristic can be useful at the bench and still have limits in th
 body. Where those limits are is something we will think about together, with your
 data on the table.
 
-**Week 4: close the story.** Bench work in the last week is optional and never at
-the cost of wrapping up: repeat the polarization or the challenge, add a further
-experiment if both worked, or use the days to finish Experiment 2 and the poster, as
-agreed with your supervisor on Friday 9 April. Wednesday ends with "publish or
+**Week 4: close the story.** From Tuesday 13:00 to Wednesday the group chooses, as
+agreed with its supervisor on Friday 9 April: wet lab (repeat the polarization or the
+challenge, or a further experiment if both worked) or a computational extension
+(Experiment 2, the scRNA-seq comparison), never at the cost of wrapping up. Thursday
+morning has an extra cytometer slot for the groups that need it. Wednesday ends with "publish or
 perish", a critical discussion on scientific integrity and output metrics; Friday
 holds the written exam, the poster session with a 360° feedback round, and the
 apéro.
 
 **Dry lab, around the bench.** Every full day opens with a self-study hour, and the
 dry-lab slots sit around the bench work, with the [analysis code](code/README.md):
-week 1 the environment, week 2 scRNA-seq part 1 (Experiment 2) from the GEO
-matrices and your own flow data in FlowJo, week 3 part 2 during the challenge and the
-ELISA incubations and your ELISA data on Friday, week 4 part 3 and the figures. Gaps
+week 1 the environment, week 2 your own flow data in FlowJo, week 3 flow and ELISA
+analysis with good statistics during the challenge and the ELISA incubations and on
+Friday, week 4 either a wet-lab repeat or extension or a computational extension
+(scRNA-seq, Experiment 2), then the figures. Gaps
 are filled with the poster: the introduction is written first, then the
 significance.
 
@@ -3773,7 +3777,7 @@ non-exhaustive.
 
 ## 6. Assessment
 
-The grade has two parts of equal weight. A written exam on the last Friday at 13:00,
+The grade has two parts of equal weight. A written exam of 30 minutes on the last Friday at 13:00,
 individual, gives 50% of the points. The other 50% is a group grade from the group
 branch: the poster as a document, scored without the students present, and the way
 there as recorded in the git history, which counts as much as the poster itself.

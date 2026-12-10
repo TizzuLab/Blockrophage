@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 804" width="1200" height="804" font-family="Arial, Helvetica, sans-serif">
-<rect x="0" y="0" width="1200" height="804" fill="#ffffff"/>
-<defs><pattern id="stripe-BDD7EE-FFE699" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="16" fill="#BDD7EE"/><rect x="8" width="8" height="16" fill="#FFE699"/></pattern></defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 822" width="1200" height="822" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1200" height="822" fill="#ffffff"/>
+<defs><pattern id="stripe-8B1E3F-FFE699" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect x="0" width="8" height="24" fill="#8B1E3F"/><rect x="8" width="8" height="24" fill="#BDD7EE"/><rect x="16" width="8" height="24" fill="#FFE699"/></pattern><pattern id="stripe-BDD7EE-FFE699" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect x="0" width="8" height="16" fill="#BDD7EE"/><rect x="8" width="8" height="16" fill="#FFE699"/></pattern></defs>
 <rect x="0" y="0" width="84" height="26" fill="#F2F2F2" stroke="#BFBFBF" stroke-width="0.8"/>
 <text x="6" y="18" font-size="12" fill="#1A1A1A" font-weight="bold">Time</text>
 <rect x="84.0" y="0" width="279.0" height="26" fill="#F2F2F2" stroke="#BFBFBF" stroke-width="0.8"/>
@@ -117,24 +117,23 @@
 <text x="648" y="489" font-size="12" fill="#1A1A1A">concentration.</text>
 <rect x="84.0" y="498" width="279.0" height="72" fill="#1F4E5F" stroke="#1A1A1A" stroke-width="2"/>
 <text x="90" y="516" font-size="12" fill="#FFFFFF" font-weight="bold">16:00-16:30: finish and tidy up.</text>
-<text x="90" y="531" font-size="12" fill="#FFFFFF" font-weight="bold">16:30-17:00: daily debrief with</text>
-<text x="90" y="546" font-size="12" fill="#FFFFFF" font-weight="bold">Joel Zindel: results of the day,</text>
-<text x="90" y="561" font-size="12" fill="#FFFFFF" font-weight="bold">problems, plan for tomorrow</text>
+<text x="90" y="531" font-size="12" fill="#FFFFFF" font-weight="bold">16:30-17:00: daily debrief: results</text>
+<text x="90" y="546" font-size="12" fill="#FFFFFF" font-weight="bold">of the day, problems, plan for</text>
+<text x="90" y="561" font-size="12" fill="#FFFFFF" font-weight="bold">tomorrow</text>
 <rect x="363.0" y="498" width="279.0" height="72" fill="#1F4E5F" stroke="#1A1A1A" stroke-width="2"/>
 <text x="369" y="516" font-size="12" fill="#FFFFFF" font-weight="bold">16:00-16:30: finish and tidy up.</text>
-<text x="369" y="531" font-size="12" fill="#FFFFFF" font-weight="bold">16:30-17:00: daily debrief with</text>
-<text x="369" y="546" font-size="12" fill="#FFFFFF" font-weight="bold">Joel Zindel: results of the day,</text>
-<text x="369" y="561" font-size="12" fill="#FFFFFF" font-weight="bold">problems, plan for tomorrow</text>
+<text x="369" y="531" font-size="12" fill="#FFFFFF" font-weight="bold">16:30-17:00: daily debrief: results</text>
+<text x="369" y="546" font-size="12" fill="#FFFFFF" font-weight="bold">of the day, problems, plan for</text>
+<text x="369" y="561" font-size="12" fill="#FFFFFF" font-weight="bold">tomorrow</text>
 <rect x="642.0" y="498" width="279.0" height="72" fill="#1F4E5F" stroke="#1A1A1A" stroke-width="2"/>
 <text x="648" y="516" font-size="12" fill="#FFFFFF" font-weight="bold">16:00-16:30: finish and tidy up.</text>
-<text x="648" y="531" font-size="12" fill="#FFFFFF" font-weight="bold">16:30-17:00: daily debrief with</text>
-<text x="648" y="546" font-size="12" fill="#FFFFFF" font-weight="bold">Joel Zindel: results of the day,</text>
-<text x="648" y="561" font-size="12" fill="#FFFFFF" font-weight="bold">problems, plan for tomorrow</text>
+<text x="648" y="531" font-size="12" fill="#FFFFFF" font-weight="bold">16:30-17:00: daily debrief: results</text>
+<text x="648" y="546" font-size="12" fill="#FFFFFF" font-weight="bold">of the day, problems, plan for</text>
+<text x="648" y="561" font-size="12" fill="#FFFFFF" font-weight="bold">tomorrow</text>
 <rect x="921.0" y="498" width="279.0" height="72" fill="#1F4E5F" stroke="#1A1A1A" stroke-width="2"/>
 <text x="927" y="516" font-size="12" fill="#FFFFFF" font-weight="bold">16:00-16:30: finish and tidy up.</text>
-<text x="927" y="531" font-size="12" fill="#FFFFFF" font-weight="bold">16:30-17:00: debrief with Joel</text>
-<text x="927" y="546" font-size="12" fill="#FFFFFF" font-weight="bold">Zindel: Exp 3 results and week 4</text>
-<text x="927" y="561" font-size="12" fill="#FFFFFF" font-weight="bold">decisions</text>
+<text x="927" y="531" font-size="12" fill="#FFFFFF" font-weight="bold">16:30-17:00: debrief: Exp 3 results</text>
+<text x="927" y="546" font-size="12" fill="#FFFFFF" font-weight="bold">and week 4 decisions</text>
 <rect x="84.0" y="570" width="279.0" height="72" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
 <text x="90" y="588" font-size="12" fill="#1A1A1A">Stock flasks counted at 12:30.</text>
 <text x="90" y="603" font-size="12" fill="#1A1A1A">Polarizers, stimuli, inhibitors, LPS at</text>
@@ -171,7 +170,7 @@
 <text x="927" y="690" font-size="12" fill="#1A1A1A">group, available at all times.</text>
 <text x="4" y="738" font-size="12" font-weight="bold" fill="#1A1A1A">Legend</text>
 <rect x="4" y="746" width="26" height="13" fill="#1F4E5F" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="36" y="757" font-size="11" fill="#1A1A1A">Plenary, lecture, debrief (fixed; debrief 16:30 with Joel Zindel)</text>
+<text x="36" y="757" font-size="11" fill="#1A1A1A">Plenary, lecture, debrief (fixed; daily debrief 16:30)</text>
 <rect x="604" y="746" width="26" height="13" fill="#8B1E3F" stroke="#BFBFBF" stroke-width="0.8"/>
 <text x="636" y="757" font-size="11" fill="#1A1A1A">Flow cytometry (Florian Mair; facility lecture, staining day, cytometer, FlowJo)</text>
 <rect x="4" y="764" width="26" height="13" fill="#BDD7EE" stroke="#BFBFBF" stroke-width="0.8"/>
@@ -182,4 +181,6 @@
 <text x="36" y="793" font-size="11" fill="#1A1A1A">Buffer / free</text>
 <rect x="604" y="782" width="26" height="13" fill="url(#stripe-BDD7EE-FFE699)" stroke="#BFBFBF" stroke-width="0.8"/>
 <text x="636" y="793" font-size="11" fill="#1A1A1A">Your choice (blue/yellow stripes): wet lab repeat or extension, or computational extension</text>
+<rect x="4" y="800" width="26" height="13" fill="url(#stripe-8B1E3F-FFE699)" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="36" y="811" font-size="11" fill="#1A1A1A">Flow or your choice (red/blue/yellow stripes): cytometer slot for the groups that need it, otherwise wet lab or computational</text>
 </svg>

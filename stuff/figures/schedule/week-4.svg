@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 730" width="1200" height="730" font-family="Arial, Helvetica, sans-serif">
-<rect x="0" y="0" width="1200" height="730" fill="#ffffff"/>
-<defs><pattern id="stripe-BDD7EE-FFE699" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="16" fill="#BDD7EE"/><rect x="8" width="8" height="16" fill="#FFE699"/></pattern></defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 759" width="1200" height="759" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1200" height="759" fill="#ffffff"/>
+<defs><pattern id="stripe-8B1E3F-FFE699" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect x="0" width="8" height="24" fill="#8B1E3F"/><rect x="8" width="8" height="24" fill="#BDD7EE"/><rect x="16" width="8" height="24" fill="#FFE699"/></pattern><pattern id="stripe-BDD7EE-FFE699" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect x="0" width="8" height="16" fill="#BDD7EE"/><rect x="8" width="8" height="16" fill="#FFE699"/></pattern></defs>
 <rect x="0" y="0" width="84" height="26" fill="#F2F2F2" stroke="#BFBFBF" stroke-width="0.8"/>
 <text x="6" y="18" font-size="12" fill="#1A1A1A" font-weight="bold">Time</text>
 <rect x="84.0" y="0" width="279.0" height="26" fill="#F2F2F2" stroke="#BFBFBF" stroke-width="0.8"/>
@@ -21,18 +21,18 @@
 <text x="6" y="182" font-size="12" fill="#1A1A1A" font-weight="bold">11:00</text>
 <rect x="0" y="210" width="84" height="46" fill="#F2F2F2" stroke="#BFBFBF" stroke-width="0.8"/>
 <text x="6" y="228" font-size="12" fill="#1A1A1A" font-weight="bold">12:00</text>
-<rect x="0" y="256" width="84" height="46" fill="#F2F2F2" stroke="#BFBFBF" stroke-width="0.8"/>
+<rect x="0" y="256" width="84" height="57" fill="#F2F2F2" stroke="#BFBFBF" stroke-width="0.8"/>
 <text x="6" y="274" font-size="12" fill="#1A1A1A" font-weight="bold">13:00</text>
-<rect x="0" y="302" width="84" height="46" fill="#F2F2F2" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="6" y="320" font-size="12" fill="#1A1A1A" font-weight="bold">14:00</text>
-<rect x="0" y="348" width="84" height="46" fill="#F2F2F2" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="6" y="366" font-size="12" fill="#1A1A1A" font-weight="bold">15:00</text>
-<rect x="0" y="394" width="84" height="87" fill="#F2F2F2" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="6" y="412" font-size="12" fill="#1A1A1A" font-weight="bold">16:00</text>
-<rect x="0" y="481" width="84" height="72" fill="#F2F2F2" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="6" y="499" font-size="12" fill="#1A1A1A" font-weight="bold">Staff</text>
-<rect x="0" y="553" width="84" height="87" fill="#F2F2F2" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="6" y="571" font-size="12" fill="#1A1A1A" font-weight="bold">Resources</text>
+<rect x="0" y="313" width="84" height="46" fill="#F2F2F2" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="6" y="331" font-size="12" fill="#1A1A1A" font-weight="bold">14:00</text>
+<rect x="0" y="359" width="84" height="46" fill="#F2F2F2" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="6" y="377" font-size="12" fill="#1A1A1A" font-weight="bold">15:00</text>
+<rect x="0" y="405" width="84" height="87" fill="#F2F2F2" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="6" y="423" font-size="12" fill="#1A1A1A" font-weight="bold">16:00</text>
+<rect x="0" y="492" width="84" height="72" fill="#F2F2F2" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="6" y="510" font-size="12" fill="#1A1A1A" font-weight="bold">Staff</text>
+<rect x="0" y="564" width="84" height="87" fill="#F2F2F2" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="6" y="582" font-size="12" fill="#1A1A1A" font-weight="bold">Resources</text>
 <rect x="84.0" y="26" width="279.0" height="184" fill="#EDEDED" stroke="#BFBFBF" stroke-width="0.8"/>
 <text x="90" y="122" font-size="12" fill="#5A5A5A">Your other lectures (not course time)</text>
 <rect x="363.0" y="26" width="279.0" height="46" fill="#EDEDED" stroke="#BFBFBF" stroke-width="0.8"/>
@@ -45,22 +45,25 @@
 <text x="927" y="44" font-size="12" fill="#5A5A5A">Self-study: reading for the day,</text>
 <text x="927" y="59" font-size="12" fill="#5A5A5A">notebook, group branch</text>
 <rect x="363.0" y="72" width="279.0" height="138" fill="url(#stripe-BDD7EE-FFE699)" stroke="#BFBFBF" stroke-width="0.8"/>
+<rect x="366.0" y="109.0" width="273.0" height="65" fill="#FFFFFF" fill-opacity="0.82" rx="3"/>
 <text x="369" y="123" font-size="12" fill="#1A1A1A">Your choice, continued. Wet lab:</text>
 <text x="369" y="138" font-size="12" fill="#1A1A1A">harvest, ELISA, or staining for the</text>
 <text x="369" y="153" font-size="12" fill="#1A1A1A">Thursday cytometer slot. Computational</text>
 <text x="369" y="168" font-size="12" fill="#1A1A1A">extension otherwise.</text>
-<rect x="642.0" y="72" width="279.0" height="138" fill="#8B1E3F" stroke="#1A1A1A" stroke-width="2"/>
-<text x="648" y="108" font-size="12" fill="#FFFFFF" font-weight="bold">Extra cytometer slot at the flow</text>
-<text x="648" y="123" font-size="12" fill="#FFFFFF" font-weight="bold">facility, reserved: acquisition for</text>
-<text x="648" y="138" font-size="12" fill="#FFFFFF" font-weight="bold">the groups that repeated or</text>
-<text x="648" y="153" font-size="12" fill="#FFFFFF" font-weight="bold">extended the flow experiment.</text>
-<text x="648" y="168" font-size="12" fill="#FFFFFF" font-weight="bold">Everyone else: wrap up code,</text>
-<text x="648" y="183" font-size="12" fill="#FFFFFF" font-weight="bold">figures and poster.</text>
+<rect x="642.0" y="72" width="279.0" height="138" fill="url(#stripe-8B1E3F-FFE699)" stroke="#BFBFBF" stroke-width="0.8"/>
+<rect x="645.0" y="101.5" width="273.0" height="80" fill="#FFFFFF" fill-opacity="0.82" rx="3"/>
+<text x="648" y="116" font-size="12" fill="#1A1A1A">Extra cytometer slot at the flow</text>
+<text x="648" y="130" font-size="12" fill="#1A1A1A">facility, reserved: acquisition for the</text>
+<text x="648" y="146" font-size="12" fill="#1A1A1A">groups that repeated or extended the</text>
+<text x="648" y="160" font-size="12" fill="#1A1A1A">flow experiment. Everyone else: wet lab</text>
+<text x="648" y="176" font-size="12" fill="#1A1A1A">or computational extension, or wrap up.</text>
 <rect x="921.0" y="72" width="279.0" height="46" fill="#BDD7EE" stroke="#BFBFBF" stroke-width="0.8"/>
 <text x="927" y="90" font-size="12" fill="#1A1A1A">Lab cleaning</text>
 <rect x="921.0" y="118" width="279.0" height="92" fill="#FFE699" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="927" y="161" font-size="12" fill="#1A1A1A">Finish the group branch; poster pickup,</text>
-<text x="927" y="176" font-size="12" fill="#1A1A1A">self-service</text>
+<text x="927" y="146" font-size="12" fill="#1A1A1A">Finish the group branch. 12:00: poster</text>
+<text x="927" y="161" font-size="12" fill="#1A1A1A">PDF committed and pushed; the staff</text>
+<text x="927" y="176" font-size="12" fill="#1A1A1A">print it during the lunch break and the</text>
+<text x="927" y="191" font-size="12" fill="#1A1A1A">exam</text>
 <rect x="84.0" y="210" width="279.0" height="46" fill="#EDEDED" stroke="#BFBFBF" stroke-width="0.8"/>
 <text x="90" y="228" font-size="12" fill="#5A5A5A">Lunch</text>
 <rect x="363.0" y="210" width="279.0" height="46" fill="#EDEDED" stroke="#BFBFBF" stroke-width="0.8"/>
@@ -69,99 +72,103 @@
 <text x="648" y="228" font-size="12" fill="#5A5A5A">Lunch</text>
 <rect x="921.0" y="210" width="279.0" height="46" fill="#EDEDED" stroke="#BFBFBF" stroke-width="0.8"/>
 <text x="927" y="228" font-size="12" fill="#5A5A5A">Lunch</text>
-<rect x="84.0" y="256" width="279.0" height="138" fill="url(#stripe-BDD7EE-FFE699)" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="90" y="284" font-size="12" fill="#1A1A1A">Your choice, as agreed on 9 April. Wet</text>
-<text x="90" y="300" font-size="12" fill="#1A1A1A">lab: repeat the polarization or the</text>
-<text x="90" y="314" font-size="12" fill="#1A1A1A">challenge, or a wet extension. Or</text>
-<text x="90" y="330" font-size="12" fill="#1A1A1A">computational extension, e.g.</text>
-<text x="90" y="344" font-size="12" fill="#1A1A1A">scRNA-seq: in vitro versus in vivo</text>
-<text x="90" y="360" font-size="12" fill="#1A1A1A">polarization. Never at the cost of</text>
-<text x="90" y="374" font-size="12" fill="#1A1A1A">wrapping up.</text>
-<rect x="363.0" y="256" width="279.0" height="138" fill="url(#stripe-BDD7EE-FFE699)" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="369" y="314" font-size="12" fill="#1A1A1A">Your choice, continued: wet lab or</text>
-<text x="369" y="330" font-size="12" fill="#1A1A1A">computational extension; results into</text>
-<text x="369" y="344" font-size="12" fill="#1A1A1A">the poster as they come in.</text>
-<rect x="642.0" y="256" width="279.0" height="138" fill="#FFE699" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="648" y="300" font-size="12" fill="#1A1A1A">Wrap up: code, figures and poster, with</text>
-<text x="648" y="314" font-size="12" fill="#1A1A1A">your supervisor. Print when ready</text>
-<text x="648" y="330" font-size="12" fill="#1A1A1A">(signprint.ch); the PDF goes to the</text>
-<text x="648" y="344" font-size="12" fill="#1A1A1A">group branch first. Stock flask frozen</text>
-<text x="648" y="360" font-size="12" fill="#1A1A1A">or discarded.</text>
-<rect x="921.0" y="256" width="279.0" height="46" fill="#1F4E5F" stroke="#1A1A1A" stroke-width="2"/>
-<text x="927" y="274" font-size="12" fill="#FFFFFF" font-weight="bold">Written exam, individual [TODO:</text>
-<text x="927" y="289" font-size="12" fill="#FFFFFF" font-weight="bold">duration and room]</text>
-<rect x="921.0" y="302" width="279.0" height="92" fill="#1F4E5F" stroke="#1A1A1A" stroke-width="2"/>
-<text x="927" y="345" font-size="12" fill="#FFFFFF" font-weight="bold">Poster session: presentations and</text>
-<text x="927" y="360" font-size="12" fill="#FFFFFF" font-weight="bold">discussion; prize</text>
-<rect x="84.0" y="394" width="279.0" height="87" fill="#1F4E5F" stroke="#1A1A1A" stroke-width="2"/>
-<text x="90" y="412" font-size="12" fill="#FFFFFF" font-weight="bold">16:00-16:30: finish and tidy up.</text>
-<text x="90" y="427" font-size="12" fill="#FFFFFF" font-weight="bold">16:30-17:00: daily debrief with</text>
-<text x="90" y="442" font-size="12" fill="#FFFFFF" font-weight="bold">Joel Zindel: results of the day,</text>
-<text x="90" y="457" font-size="12" fill="#FFFFFF" font-weight="bold">problems, plan for tomorrow</text>
-<rect x="363.0" y="394" width="279.0" height="87" fill="#1F4E5F" stroke="#1A1A1A" stroke-width="2"/>
-<text x="369" y="412" font-size="12" fill="#FFFFFF" font-weight="bold">Publish or perish with Joel Zindel:</text>
-<text x="369" y="427" font-size="12" fill="#FFFFFF" font-weight="bold">a critical discussion on scientific</text>
-<text x="369" y="442" font-size="12" fill="#FFFFFF" font-weight="bold">integrity and output metrics,</text>
-<text x="369" y="457" font-size="12" fill="#FFFFFF" font-weight="bold">16:00-17:00; it doubles as the</text>
-<text x="369" y="472" font-size="12" fill="#FFFFFF" font-weight="bold">day&#x27;s debrief</text>
-<rect x="642.0" y="394" width="279.0" height="87" fill="#1F4E5F" stroke="#1A1A1A" stroke-width="2"/>
-<text x="648" y="412" font-size="12" fill="#FFFFFF" font-weight="bold">16:00-16:30: finish and tidy up.</text>
-<text x="648" y="427" font-size="12" fill="#FFFFFF" font-weight="bold">16:30-17:00: daily debrief with</text>
-<text x="648" y="442" font-size="12" fill="#FFFFFF" font-weight="bold">Joel Zindel: results of the day,</text>
-<text x="648" y="457" font-size="12" fill="#FFFFFF" font-weight="bold">problems, plan for tomorrow</text>
-<rect x="921.0" y="394" width="279.0" height="87" fill="#1F4E5F" stroke="#1A1A1A" stroke-width="2"/>
-<text x="927" y="412" font-size="12" fill="#FFFFFF" font-weight="bold">Open 360° feedback round with Joel</text>
-<text x="927" y="427" font-size="12" fill="#FFFFFF" font-weight="bold">Zindel, the last debrief: closes</text>
-<text x="927" y="442" font-size="12" fill="#FFFFFF" font-weight="bold">the poster session and opens the</text>
-<text x="927" y="457" font-size="12" fill="#FFFFFF" font-weight="bold">apéro</text>
-<rect x="84.0" y="481" width="279.0" height="72" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="90" y="499" font-size="12" fill="#1A1A1A">Reagents for the agreed repeats or</text>
-<text x="90" y="514" font-size="12" fill="#1A1A1A">extensions. Stock flasks for the groups</text>
-<text x="90" y="529" font-size="12" fill="#1A1A1A">that plate.</text>
-<rect x="363.0" y="481" width="279.0" height="72" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="369" y="499" font-size="12" fill="#1A1A1A">Poster template distributed. Plate</text>
-<text x="369" y="514" font-size="12" fill="#1A1A1A">reader for the groups that ran an</text>
-<text x="369" y="529" font-size="12" fill="#1A1A1A">ELISA.</text>
-<rect x="642.0" y="481" width="279.0" height="72" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="648" y="499" font-size="12" fill="#1A1A1A">Poster boards ready. Exam papers</text>
-<text x="648" y="514" font-size="12" fill="#1A1A1A">printed. Course evaluation goes out as</text>
-<text x="648" y="529" font-size="12" fill="#1A1A1A">a written survey. Escort the flow</text>
-<text x="648" y="544" font-size="12" fill="#1A1A1A">groups to the facility.</text>
-<rect x="921.0" y="481" width="279.0" height="72" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="927" y="499" font-size="12" fill="#1A1A1A">Exam papers, jury, prize, clean-up</text>
-<text x="927" y="514" font-size="12" fill="#1A1A1A">checklist. Apéro ordered [TODO:</text>
-<text x="927" y="529" font-size="12" fill="#1A1A1A">catering]; evaluation survey sent after</text>
-<text x="927" y="544" font-size="12" fill="#1A1A1A">the course.</text>
-<rect x="84.0" y="553" width="279.0" height="87" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="90" y="571" font-size="12" fill="#1A1A1A">4 hoods HPL F27.2, one per group,</text>
-<text x="90" y="586" font-size="12" fill="#1A1A1A">available at all times.</text>
-<text x="90" y="601" font-size="12" fill="#1A1A1A">Extension-specific instruments as</text>
-<text x="90" y="616" font-size="12" fill="#1A1A1A">agreed. Conference room HPL F22 for</text>
-<text x="90" y="631" font-size="12" fill="#1A1A1A">lectures and dry lab.</text>
-<rect x="363.0" y="553" width="279.0" height="87" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="369" y="571" font-size="12" fill="#1A1A1A">4 hoods HPL F27.2, one per group,</text>
-<text x="369" y="586" font-size="12" fill="#1A1A1A">available at all times. Conference room</text>
-<text x="369" y="601" font-size="12" fill="#1A1A1A">HPL F22 for lectures and dry lab.</text>
-<rect x="642.0" y="553" width="279.0" height="87" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="648" y="571" font-size="12" fill="#1A1A1A">Cytometer at the flow facility,</text>
-<text x="648" y="586" font-size="12" fill="#1A1A1A">morning, reserved. Conference room HPL</text>
-<text x="648" y="601" font-size="12" fill="#1A1A1A">F22 for lectures and dry lab. Poster</text>
-<text x="648" y="616" font-size="12" fill="#1A1A1A">boards.</text>
-<rect x="921.0" y="553" width="279.0" height="87" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="927" y="571" font-size="12" fill="#1A1A1A">Conference room HPL F22 for lectures</text>
-<text x="927" y="586" font-size="12" fill="#1A1A1A">and dry lab. Apéro room [TODO:</text>
-<text x="927" y="601" font-size="12" fill="#1A1A1A">catering].</text>
-<text x="4" y="664" font-size="12" font-weight="bold" fill="#1A1A1A">Legend</text>
-<rect x="4" y="672" width="26" height="13" fill="#1F4E5F" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="36" y="683" font-size="11" fill="#1A1A1A">Plenary, lecture, debrief (fixed; debrief 16:30 with Joel Zindel)</text>
-<rect x="604" y="672" width="26" height="13" fill="#8B1E3F" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="636" y="683" font-size="11" fill="#1A1A1A">Flow cytometry (Florian Mair; facility lecture, staining day, cytometer, FlowJo)</text>
-<rect x="4" y="690" width="26" height="13" fill="#BDD7EE" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="36" y="701" font-size="11" fill="#1A1A1A">Wet lab (Franziska Ampenberger; incl. wet-lab nerd factor)</text>
-<rect x="604" y="690" width="26" height="13" fill="#FFE699" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="636" y="701" font-size="11" fill="#1A1A1A">Dry lab and desk work, poster</text>
-<rect x="4" y="708" width="26" height="13" fill="#EDEDED" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="36" y="719" font-size="11" fill="#1A1A1A">Buffer / free</text>
-<rect x="604" y="708" width="26" height="13" fill="url(#stripe-BDD7EE-FFE699)" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="636" y="719" font-size="11" fill="#1A1A1A">Your choice (blue/yellow stripes): wet lab repeat or extension, or computational extension</text>
+<rect x="84.0" y="256" width="279.0" height="149" fill="url(#stripe-BDD7EE-FFE699)" stroke="#BFBFBF" stroke-width="0.8"/>
+<rect x="87.0" y="276.0" width="273.0" height="110" fill="#FFFFFF" fill-opacity="0.82" rx="3"/>
+<text x="90" y="290" font-size="12" fill="#1A1A1A">Your choice, as agreed on 9 April. Wet</text>
+<text x="90" y="305" font-size="12" fill="#1A1A1A">lab: repeat the polarization or the</text>
+<text x="90" y="320" font-size="12" fill="#1A1A1A">challenge, or a wet extension. Or</text>
+<text x="90" y="335" font-size="12" fill="#1A1A1A">computational extension, e.g.</text>
+<text x="90" y="350" font-size="12" fill="#1A1A1A">scRNA-seq: in vitro versus in vivo</text>
+<text x="90" y="365" font-size="12" fill="#1A1A1A">polarization. Never at the cost of</text>
+<text x="90" y="380" font-size="12" fill="#1A1A1A">wrapping up.</text>
+<rect x="363.0" y="256" width="279.0" height="149" fill="url(#stripe-BDD7EE-FFE699)" stroke="#BFBFBF" stroke-width="0.8"/>
+<rect x="366.0" y="306.0" width="273.0" height="50" fill="#FFFFFF" fill-opacity="0.82" rx="3"/>
+<text x="369" y="320" font-size="12" fill="#1A1A1A">Your choice, continued: wet lab or</text>
+<text x="369" y="335" font-size="12" fill="#1A1A1A">computational extension; results into</text>
+<text x="369" y="350" font-size="12" fill="#1A1A1A">the poster as they come in.</text>
+<rect x="642.0" y="256" width="279.0" height="149" fill="#FFE699" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="648" y="312" font-size="12" fill="#1A1A1A">Wrap up: code, figures and poster, with</text>
+<text x="648" y="328" font-size="12" fill="#1A1A1A">your supervisor. Poster PDF due Friday</text>
+<text x="648" y="342" font-size="12" fill="#1A1A1A">12:00 on the group branch. Stock flask</text>
+<text x="648" y="358" font-size="12" fill="#1A1A1A">frozen or discarded.</text>
+<rect x="921.0" y="256" width="279.0" height="57" fill="#1F4E5F" stroke="#1A1A1A" stroke-width="2"/>
+<text x="927" y="274" font-size="12" fill="#FFFFFF" font-weight="bold">Written exam, individual, 30 min,</text>
+<text x="927" y="289" font-size="12" fill="#FFFFFF" font-weight="bold">13:00-13:30 [TODO: room]. Then</text>
+<text x="927" y="304" font-size="12" fill="#FFFFFF" font-weight="bold">posters up</text>
+<rect x="921.0" y="313" width="279.0" height="92" fill="#1F4E5F" stroke="#1A1A1A" stroke-width="2"/>
+<text x="927" y="356" font-size="12" fill="#FFFFFF" font-weight="bold">Poster session: presentations and</text>
+<text x="927" y="371" font-size="12" fill="#FFFFFF" font-weight="bold">discussion; prize</text>
+<rect x="84.0" y="405" width="279.0" height="87" fill="#1F4E5F" stroke="#1A1A1A" stroke-width="2"/>
+<text x="90" y="423" font-size="12" fill="#FFFFFF" font-weight="bold">16:00-16:30: finish and tidy up.</text>
+<text x="90" y="438" font-size="12" fill="#FFFFFF" font-weight="bold">16:30-17:00: daily debrief: results</text>
+<text x="90" y="453" font-size="12" fill="#FFFFFF" font-weight="bold">of the day, problems, plan for</text>
+<text x="90" y="468" font-size="12" fill="#FFFFFF" font-weight="bold">tomorrow</text>
+<rect x="363.0" y="405" width="279.0" height="87" fill="#1F4E5F" stroke="#1A1A1A" stroke-width="2"/>
+<text x="369" y="423" font-size="12" fill="#FFFFFF" font-weight="bold">Publish or perish with Joel Zindel:</text>
+<text x="369" y="438" font-size="12" fill="#FFFFFF" font-weight="bold">a critical discussion on scientific</text>
+<text x="369" y="453" font-size="12" fill="#FFFFFF" font-weight="bold">integrity and output metrics,</text>
+<text x="369" y="468" font-size="12" fill="#FFFFFF" font-weight="bold">16:00-17:00; it doubles as the</text>
+<text x="369" y="483" font-size="12" fill="#FFFFFF" font-weight="bold">day&#x27;s debrief</text>
+<rect x="642.0" y="405" width="279.0" height="87" fill="#1F4E5F" stroke="#1A1A1A" stroke-width="2"/>
+<text x="648" y="423" font-size="12" fill="#FFFFFF" font-weight="bold">16:00-16:30: finish and tidy up.</text>
+<text x="648" y="438" font-size="12" fill="#FFFFFF" font-weight="bold">16:30-17:00: daily debrief: results</text>
+<text x="648" y="453" font-size="12" fill="#FFFFFF" font-weight="bold">of the day, problems, plan for</text>
+<text x="648" y="468" font-size="12" fill="#FFFFFF" font-weight="bold">tomorrow</text>
+<rect x="921.0" y="405" width="279.0" height="87" fill="#1F4E5F" stroke="#1A1A1A" stroke-width="2"/>
+<text x="927" y="423" font-size="12" fill="#FFFFFF" font-weight="bold">Open 360° feedback round with Joel</text>
+<text x="927" y="438" font-size="12" fill="#FFFFFF" font-weight="bold">Zindel, the last debrief: closes</text>
+<text x="927" y="453" font-size="12" fill="#FFFFFF" font-weight="bold">the poster session and opens the</text>
+<text x="927" y="468" font-size="12" fill="#FFFFFF" font-weight="bold">apéro</text>
+<rect x="84.0" y="492" width="279.0" height="72" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="90" y="510" font-size="12" fill="#1A1A1A">Reagents for the agreed repeats or</text>
+<text x="90" y="525" font-size="12" fill="#1A1A1A">extensions. Stock flasks for the groups</text>
+<text x="90" y="540" font-size="12" fill="#1A1A1A">that plate.</text>
+<rect x="363.0" y="492" width="279.0" height="72" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="369" y="510" font-size="12" fill="#1A1A1A">Poster template distributed. Plate</text>
+<text x="369" y="525" font-size="12" fill="#1A1A1A">reader for the groups that ran an</text>
+<text x="369" y="540" font-size="12" fill="#1A1A1A">ELISA.</text>
+<rect x="642.0" y="492" width="279.0" height="72" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="648" y="510" font-size="12" fill="#1A1A1A">Poster boards ready. Exam papers</text>
+<text x="648" y="525" font-size="12" fill="#1A1A1A">printed. Course evaluation goes out as</text>
+<text x="648" y="540" font-size="12" fill="#1A1A1A">a written survey. Escort the flow</text>
+<text x="648" y="555" font-size="12" fill="#1A1A1A">groups to the facility.</text>
+<rect x="921.0" y="492" width="279.0" height="72" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="927" y="510" font-size="12" fill="#1A1A1A">Exam papers, jury, prize, clean-up</text>
+<text x="927" y="525" font-size="12" fill="#1A1A1A">checklist. Apéro ordered [TODO:</text>
+<text x="927" y="540" font-size="12" fill="#1A1A1A">catering]; evaluation survey sent after</text>
+<text x="927" y="555" font-size="12" fill="#1A1A1A">the course.</text>
+<rect x="84.0" y="564" width="279.0" height="87" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="90" y="582" font-size="12" fill="#1A1A1A">4 hoods HPL F27.2, one per group,</text>
+<text x="90" y="597" font-size="12" fill="#1A1A1A">available at all times.</text>
+<text x="90" y="612" font-size="12" fill="#1A1A1A">Extension-specific instruments as</text>
+<text x="90" y="627" font-size="12" fill="#1A1A1A">agreed. Conference room HPL F22 for</text>
+<text x="90" y="642" font-size="12" fill="#1A1A1A">lectures and dry lab.</text>
+<rect x="363.0" y="564" width="279.0" height="87" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="369" y="582" font-size="12" fill="#1A1A1A">4 hoods HPL F27.2, one per group,</text>
+<text x="369" y="597" font-size="12" fill="#1A1A1A">available at all times. Conference room</text>
+<text x="369" y="612" font-size="12" fill="#1A1A1A">HPL F22 for lectures and dry lab.</text>
+<rect x="642.0" y="564" width="279.0" height="87" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="648" y="582" font-size="12" fill="#1A1A1A">Cytometer at the flow facility,</text>
+<text x="648" y="597" font-size="12" fill="#1A1A1A">morning, reserved. Conference room HPL</text>
+<text x="648" y="612" font-size="12" fill="#1A1A1A">F22 for lectures and dry lab. Poster</text>
+<text x="648" y="627" font-size="12" fill="#1A1A1A">boards.</text>
+<rect x="921.0" y="564" width="279.0" height="87" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="927" y="582" font-size="12" fill="#1A1A1A">Conference room HPL F22 for lectures</text>
+<text x="927" y="597" font-size="12" fill="#1A1A1A">and dry lab. Apéro room [TODO:</text>
+<text x="927" y="612" font-size="12" fill="#1A1A1A">catering].</text>
+<text x="4" y="675" font-size="12" font-weight="bold" fill="#1A1A1A">Legend</text>
+<rect x="4" y="683" width="26" height="13" fill="#1F4E5F" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="36" y="694" font-size="11" fill="#1A1A1A">Plenary, lecture, debrief (fixed; daily debrief 16:30)</text>
+<rect x="604" y="683" width="26" height="13" fill="#8B1E3F" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="636" y="694" font-size="11" fill="#1A1A1A">Flow cytometry (Florian Mair; facility lecture, staining day, cytometer, FlowJo)</text>
+<rect x="4" y="701" width="26" height="13" fill="#BDD7EE" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="36" y="712" font-size="11" fill="#1A1A1A">Wet lab (Franziska Ampenberger; incl. wet-lab nerd factor)</text>
+<rect x="604" y="701" width="26" height="13" fill="#FFE699" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="636" y="712" font-size="11" fill="#1A1A1A">Dry lab and desk work, poster</text>
+<rect x="4" y="719" width="26" height="13" fill="#EDEDED" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="36" y="730" font-size="11" fill="#1A1A1A">Buffer / free</text>
+<rect x="604" y="719" width="26" height="13" fill="url(#stripe-BDD7EE-FFE699)" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="636" y="730" font-size="11" fill="#1A1A1A">Your choice (blue/yellow stripes): wet lab repeat or extension, or computational extension</text>
+<rect x="4" y="737" width="26" height="13" fill="url(#stripe-8B1E3F-FFE699)" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="36" y="748" font-size="11" fill="#1A1A1A">Flow or your choice (red/blue/yellow stripes): cytometer slot for the groups that need it, otherwise wet lab or computational</text>
 </svg>
