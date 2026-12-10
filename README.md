@@ -3620,7 +3620,7 @@ F27.2, where each group has its own laminar flow hood reserved all day, every da
 
 ### Week 2: polarize and characterize (Tue 23 - Thu 25 March 2027)
 
-![Week 2: polarize and characterize (Tue 23 - Thu 25 March 2027)](stuff/figures/schedule/week-2.svg?v=073a9f11)
+![Week 2: polarize and characterize (Tue 23 - Thu 25 March 2027)](stuff/figures/schedule/week-2.svg?v=23d40af4)
 
 ### Week 3: polarize and challenge (Tue 6 - Fri 9 April 2027)
 
@@ -3628,7 +3628,7 @@ F27.2, where each group has its own laminar flow hood reserved all day, every da
 
 ### Week 4: close the story (Tue 13 - Fri 16 April 2027)
 
-![Week 4: close the story (Tue 13 - Fri 16 April 2027)](stuff/figures/schedule/week-4.svg?v=67aa1e24)
+![Week 4: close the story (Tue 13 - Fri 16 April 2027)](stuff/figures/schedule/week-4.svg?v=cb72f235)
 
 <!-- schedule:end -->
 
