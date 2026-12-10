@@ -43,24 +43,23 @@ dark (plenary) blocks are mandatory, everything else is the default plan for all
 #### Wed 24 Mar
 
 - 08:00-09:00: Self-study: reading for the day, notebook, group branch
-- 09:00-10:00: [Flow cytometry] Facility lecture: flow cytometry and FlowJo (Florian Mair) [TODO: confirm slot]
+- 09:00-10:00: [Flow cytometry] Facility lecture: flow cytometry and FlowJo (Florian Mair): 45 min theory, 15 min introduction to the experiment
 - 10:00-12:00: [Flow cytometry] C3 Harvest the adherent cells, count, viability dye, Fc block, surface stain
-- 12:00-13:00: Lunch
-- 13:00-15:00: [Flow cytometry] C3 continued: fix and perm, intracellular CD206 and Arg1, store at 4 °C until acquisition. Wet-lab goal: harvest, staining, fixation. Staining plan and FMOs in the notebook.
-- 15:00-16:00: [Dry lab and desk work, poster] Dry lab: scRNA-seq part 1 continued; poster: draft the introduction. If the bench runs over, the dry lab moves home.
-- 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: finish and tidy up. 16:30-17:00: daily debrief with Joel Zindel: results of the day, problems, plan for tomorrow
+- 12:00-13:00: Lunch (flexible during incubation)
+- 13:00-16:00: [Flow cytometry] C3 continued: fix and perm, intracellular CD206 and Arg1, store at 4 °C until acquisition; the time until 16:00 is buffer. Wet-lab goal: harvest, staining, fixation. Staining plan and FMOs in the notebook.
+- 16:00-17:00: [Flow cytometry] Introduction to data analysis and plan for tomorrow (Florian Mair)
 - Staff: Antibody panel, viability dye, fix/perm buffers, compensation beads. Nothing in the incubator but the stock flasks.
 - Resources: 4 hoods HPL F27.2, one per group, available at all times. Cooled centrifuge. Fridge. Conference room HPL F22 for lectures and dry lab.
 
 #### Thu 25 Mar
 
 - 08:00-09:00: Self-study: reading for the day, notebook, group branch
-- 09:00-12:00: [Flow cytometry] C3 Acquisition at the facility, two batches of 1.5 h, two groups each [TODO: reservation]
+- 09:00-12:00: [Flow cytometry] C3 Acquisition at the facility, two batches of 1.5 h, two groups each
 - 12:00-13:00: Lunch
 - 13:00-16:00: [Flow cytometry] FlowJo session: gating, FMOs, export statistics; the first figure [TODO: check with Florian Mair the available teaching seats]. Wet-lab goal: acquisition and gating.
 - 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: journal club 1. 16:30-17:00: debrief with Joel Zindel: did the polarizer do what the menu says on this readout? Stick or pivot; decision in the group branch
 - Staff: Escort the groups to the facility. Stock flasks: split, two or three backup vials to -80 per group, carried over the break by the staff. Easter: no course.
-- Resources: Cytometer: 2 slots of 1.5 h [TODO: facility]. Conference room HPL F22 for lectures and dry lab. FlowJo seats [TODO].
+- Resources: Cytometer: 2 slots of 1.5 h, reserved. Conference room HPL F22 for lectures and dry lab. FlowJo seats [TODO].
 
 ### Week 3: polarize and challenge (Tue 6 - Fri 9 April 2027)
 
