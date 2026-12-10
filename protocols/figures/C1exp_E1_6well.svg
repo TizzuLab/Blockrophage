@@ -1,0 +1,50 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='840' height='449' viewBox='0 0 840 449'>
+<rect width='840' height='449' fill='white'/>
+<text x='420.2' y='30.0' font-family='Helvetica, Arial, sans-serif' font-size='15' text-anchor='middle' font-weight='bold' fill='#222' >C1 experimental E1, 6-well: one plate per time point, 2 mL per well</text>
+<rect x='40' y='90' width='355.2' height='281.2' rx='10' fill='#fafafa' stroke='#555' stroke-width='1.5'/>
+<text x='217.6' y='80.0' font-family='Helvetica, Arial, sans-serif' font-size='14' text-anchor='middle' font-weight='bold' fill='#222' >Plate 24 h</text>
+<text x='143.6' y='134.4' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >1</text>
+<text x='217.6' y='134.4' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >2</text>
+<text x='291.6' y='134.4' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >3</text>
+<text x='73.3' y='197.6' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >A</text>
+<circle cx='143.6' cy='193.6' r='31' fill='#9ecae1' stroke='#444' stroke-width='1'/>
+<text x='143.6' y='197.1' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' >7×10⁵</text>
+<circle cx='217.6' cy='193.6' r='31' fill='#3182bd' stroke='#444' stroke-width='1'/>
+<text x='217.6' y='197.1' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='white' >1×10⁶</text>
+<circle cx='291.6' cy='193.6' r='31' fill='#08306b' stroke='#444' stroke-width='1'/>
+<text x='291.6' y='197.1' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='white' >1.4×10⁶</text>
+<text x='73.3' y='271.6' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >B</text>
+<circle cx='143.6' cy='267.6' r='31' fill='#9ecae1' stroke='#444' stroke-width='1'/>
+<text x='143.6' y='271.1' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' >7×10⁵</text>
+<circle cx='217.6' cy='267.6' r='31' fill='#3182bd' stroke='#444' stroke-width='1'/>
+<text x='217.6' y='271.1' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='white' >1×10⁶</text>
+<circle cx='291.6' cy='267.6' r='31' fill='#08306b' stroke='#444' stroke-width='1'/>
+<text x='291.6' y='271.1' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='white' >1.4×10⁶</text>
+<text x='143.6' y='389.2' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#555' >low</text>
+<text x='217.6' y='389.2' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#555' >mid</text>
+<text x='291.6' y='389.2' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#555' >high</text>
+<rect x='445.20000000000005' y='90' width='355.2' height='281.2' rx='10' fill='#fafafa' stroke='#555' stroke-width='1.5'/>
+<text x='622.8' y='80.0' font-family='Helvetica, Arial, sans-serif' font-size='14' text-anchor='middle' font-weight='bold' fill='#222' >Plate 48 h</text>
+<text x='548.8' y='134.4' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >1</text>
+<text x='622.8' y='134.4' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >2</text>
+<text x='696.8' y='134.4' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >3</text>
+<text x='478.5' y='197.6' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >A</text>
+<circle cx='548.8' cy='193.6' r='31' fill='#9ecae1' stroke='#444' stroke-width='1'/>
+<text x='548.8' y='197.1' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' >3.1×10⁵</text>
+<circle cx='622.8' cy='193.6' r='31' fill='#3182bd' stroke='#444' stroke-width='1'/>
+<text x='622.8' y='197.1' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='white' >4.4×10⁵</text>
+<circle cx='696.8' cy='193.6' r='31' fill='#08306b' stroke='#444' stroke-width='1'/>
+<text x='696.8' y='197.1' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='white' >6.2×10⁵</text>
+<text x='478.5' y='271.6' font-family='Helvetica, Arial, sans-serif' font-size='10' text-anchor='middle' font-weight='normal' fill='#666' >B</text>
+<circle cx='548.8' cy='267.6' r='31' fill='#9ecae1' stroke='#444' stroke-width='1'/>
+<text x='548.8' y='271.1' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' >3.1×10⁵</text>
+<circle cx='622.8' cy='267.6' r='31' fill='#3182bd' stroke='#444' stroke-width='1'/>
+<text x='622.8' y='271.1' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='white' >4.4×10⁵</text>
+<circle cx='696.8' cy='267.6' r='31' fill='#08306b' stroke='#444' stroke-width='1'/>
+<text x='696.8' y='271.1' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='white' >6.2×10⁵</text>
+<text x='548.8' y='389.2' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#555' >low</text>
+<text x='622.8' y='389.2' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#555' >mid</text>
+<text x='696.8' y='389.2' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='middle' font-weight='normal' fill='#555' >high</text>
+<text x='40.0' y='419.2' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='start' font-weight='normal' fill='#555' >Cells per well in each well. Columns = density, rows A and B = duplicates.</text>
+<text x='40.0' y='436.2' font-family='Helvetica, Arial, sans-serif' font-size='12' text-anchor='start' font-weight='normal' fill='#555' >The 24 h plate is read at 24 h, the 48 h plate at 48 h.</text>
+</svg>
