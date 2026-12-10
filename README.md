@@ -110,7 +110,9 @@ this course.
 > - Protocol index
 >   - `protocols/README.md`
 > - Core protocols
+>   - `protocols/C1_experimental.md`
 >   - `protocols/C1_j774_culture.md`
+>   - `protocols/C2_experimental.md`
 >   - `protocols/C2_polarization.md`
 >   - `protocols/C3_flow_cytometry.md`
 >   - `protocols/C4_prr_challenge.md`
@@ -384,19 +386,19 @@ this course.
 >
 > #### Week 1: orientation (Thu 18 - Fri 19 March 2027)
 >
-> ![Week 1: orientation (Thu 18 - Fri 19 March 2027)](stuff/figures/schedule/week-1.svg?v=f413a645)
+> ![Week 1: orientation (Thu 18 - Fri 19 March 2027)](stuff/figures/schedule/week-1.svg?v=1371e8cf)
 >
 > #### Week 2: polarize and characterize (Tue 23 - Thu 25 March 2027)
 >
-> ![Week 2: polarize and characterize (Tue 23 - Thu 25 March 2027)](stuff/figures/schedule/week-2.svg?v=048d8869)
+> ![Week 2: polarize and characterize (Tue 23 - Thu 25 March 2027)](stuff/figures/schedule/week-2.svg?v=45ef4454)
 >
 > #### Week 3: polarize and challenge (Tue 6 - Fri 9 April 2027)
 >
-> ![Week 3: polarize and challenge (Tue 6 - Fri 9 April 2027)](stuff/figures/schedule/week-3.svg?v=c2e0e2bc)
+> ![Week 3: polarize and challenge (Tue 6 - Fri 9 April 2027)](stuff/figures/schedule/week-3.svg?v=98635a71)
 >
 > #### Week 4: close the story (Tue 13 - Fri 16 April 2027)
 >
-> ![Week 4: close the story (Tue 13 - Fri 16 April 2027)](stuff/figures/schedule/week-4.svg?v=3b0647a7)
+> ![Week 4: close the story (Tue 13 - Fri 16 April 2027)](stuff/figures/schedule/week-4.svg?v=c7ab9afb)
 >
 > <!-- schedule:end -->
 >
@@ -635,17 +637,19 @@ this course.
 > - 11:00-12:00: [Plenary, lecture, debrief] Working in the lab and biosafety (Tea Kocijan), 10:30-12:00: Q&A, then the admission sheet (safety and data) is signed
 > - 12:00-13:00: Lunch
 > - 13:00-14:00: [Plenary, lecture, debrief] Introduction of the supervisors (what they do and why) and group formation
-> - 14:00-17:00: [Dry lab and desk work] Experiment planning with your supervisors: hand-draw the pathway you will test (ligand, receptor, output, how an inhibitor proves it, where the polarizer acts), pick your polarizer, stimulus and cytokine (C2, C4, C5) and your extension. Read C1 and C3 for Friday and Tuesday.
+> - 14:00-16:00: [Dry lab and desk work, poster] Experiment planning with your supervisors: hand-draw the pathway you will test (ligand, receptor, output, how an inhibitor proves it, where the polarizer acts), pick your polarizer, stimulus and cytokine (C2, C4, C5) and your extension. Read C1 and C3 for Friday and Tuesday.
+> - 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: finish and tidy up. 16:30-17:00: daily debrief with Joel Zindel: results of the day, problems, plan for tomorrow
 > - Staff: Rooms, safety officer. Signed admission sheets collected at 12:00. Supervisors sit with their group from 14:00.
 > - Resources: Conference room HPL F22 for lectures and dry lab.
 >
 > ##### Fri 19 Mar
 >
 > - 08:00-09:00: Self-study: reading for the day, notebook, group branch
-> - 09:00-12:00: [Wet lab Exp 1] Hands-on cell culture with the staff culture: hood and sterile technique, microscope, C1 scrape, count, split and seed, cell counter. Then C1: thaw and seed your group's stock flask (course passage 0). Lab tour.
+> - 09:00-12:00: [Wet lab] Hands-on cell culture with the staff culture: hood and sterile technique, microscope, C1 scrape, count, split and seed, cell counter. Then C1: thaw and seed your group's stock flask (course passage 0). Lab tour.
 > - 12:00-13:00: Lunch
-> - 13:00-17:00: [Dry lab and desk work] Working with git and RStudio, step by step with the supervisors: GitHub account, install R, RStudio and Git if you did not at home, token, clone the course repository from RStudio, switch to your group's branch, open the ELISA script and run it. Then the first commit: a new text file in notebooks/ with your first notes, saved under a name you like, committed as "hello world" and pushed to your branch. Then the rest of the environment with your AI tool. Group plan (the drawing and your menu choices) committed to the group branch at 17:00.
-> - Staff: One low-passage vial per group. Supervisors carry the stock flasks over the weekend and the break: split every 2 to 3 days, course passage counted from this thaw. Afternoon: one supervisor per two laptops; the 08:00 slot is the installation help desk for latecomers. Collect the plans at 17:00.
+> - 13:00-16:00: [Dry lab and desk work, poster] Working with git and RStudio, step by step with the supervisors: GitHub account, install R, RStudio and Git if you did not at home, token, clone the course repository from RStudio, switch to your group's branch, open the ELISA script and run it. Then the first commit: a new text file in notebooks/ with your first notes, saved under a name you like, committed as "hello world" and pushed to your branch. Then the rest of the environment with your AI tool. Group plan (the drawing and your menu choices) committed to the group branch by 16:30.
+> - 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: finish and tidy up. 16:30-17:00: daily debrief with Joel Zindel: results of the day, problems, plan for tomorrow
+> - Staff: One low-passage vial per group. Supervisors carry the stock flasks over the weekend and the break: split every 2 to 3 days, course passage counted from this thaw. Afternoon: one supervisor per two laptops; the 08:00 slot is the installation help desk for latecomers. Collect the plans at 16:30.
 > - Resources: 4 hoods HPL F27.2, one per group, available at all times. Cell counter. Conference room HPL F22 for lectures and dry lab. Own laptops, Wi-Fi.
 >
 > #### Week 2: polarize and characterize (Tue 23 - Thu 25 March 2027)
@@ -654,8 +658,9 @@ this course.
 >
 > - 08:00-12:00: Your other lectures (not course time)
 > - 12:00-13:00: Lunch
-> - 13:00-15:00: [Wet lab Exp 1] C1 and C2: plate cells from your stock with the polarizer already in the seeding suspension. Vehicle control, M(pol) and LPS control on the flow plate (6- or 12-well). Plate-and-polarize in one step, about 19 h. Wet-lab goal: plate at a defined density with a stimulus.
-> - 15:00-17:00: [Dry lab and desk work] Dry lab: scRNA-seq part 1, download and load the data, QC figure. If the bench runs over, the dry lab moves home.
+> - 13:00-15:00: [Wet lab] C1 and C2: plate cells from your stock with the polarizer already in the seeding suspension. Vehicle control, M(pol) and LPS control on the flow plate (6- or 12-well). Plate-and-polarize in one step, about 19 h. Wet-lab goal: plate at a defined density with a stimulus.
+> - 15:00-16:00: [Dry lab and desk work, poster] Dry lab: scRNA-seq part 1, download and load the data, QC figure. If the bench runs over, the dry lab moves home.
+> - 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: finish and tidy up. 16:30-17:00: daily debrief with Joel Zindel: results of the day, problems, plan for tomorrow
 > - Staff: Stock flasks counted per group at 12:30. Polarizers, vehicle and LPS at working concentration; plate maps checked before anyone pipettes.
 > - Resources: 4 hoods HPL F27.2, one per group, available at all times. Cell counter.
 >
@@ -663,10 +668,11 @@ this course.
 >
 > - 08:00-09:00: Self-study: reading for the day, notebook, group branch
 > - 09:00-10:00: [Facility slot] Facility lecture: flow cytometry and FlowJo (Florian Mair) [TODO: confirm slot]
-> - 10:00-12:00: [Wet lab Exp 1] C3 Harvest the adherent cells, count, viability dye, Fc block, surface stain
+> - 10:00-12:00: [Wet lab] C3 Harvest the adherent cells, count, viability dye, Fc block, surface stain
 > - 12:00-13:00: Lunch
-> - 13:00-15:00: [Wet lab Exp 1] C3 continued: fix and perm, intracellular CD206 and Arg1, store at 4 °C until acquisition. Wet-lab goal: harvest, staining, fixation. Staining plan and FMOs in the notebook.
-> - 15:00-17:00: [Dry lab and desk work] Dry lab: scRNA-seq part 1 continued; poster: draft the introduction. If the bench runs over, the dry lab moves home.
+> - 13:00-15:00: [Wet lab] C3 continued: fix and perm, intracellular CD206 and Arg1, store at 4 °C until acquisition. Wet-lab goal: harvest, staining, fixation. Staining plan and FMOs in the notebook.
+> - 15:00-16:00: [Dry lab and desk work, poster] Dry lab: scRNA-seq part 1 continued; poster: draft the introduction. If the bench runs over, the dry lab moves home.
+> - 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: finish and tidy up. 16:30-17:00: daily debrief with Joel Zindel: results of the day, problems, plan for tomorrow
 > - Staff: Antibody panel, viability dye, fix/perm buffers, compensation beads. Nothing in the incubator but the stock flasks.
 > - Resources: 4 hoods HPL F27.2, one per group, available at all times. Cooled centrifuge. Fridge. Conference room HPL F22 for lectures and dry lab.
 >
@@ -676,7 +682,7 @@ this course.
 > - 09:00-12:00: [Facility slot] C3 Acquisition at the facility, two batches of 1.5 h, two groups each [TODO: reservation]
 > - 12:00-13:00: Lunch
 > - 13:00-16:00: [Facility slot] FlowJo session: gating, FMOs, export statistics; the first figure [TODO: check with Florian Mair the available teaching seats]. Wet-lab goal: acquisition and gating.
-> - 16:00-17:00: [Plenary, lecture, debrief] Journal club 1 and debrief in one session: did the polarizer do what the menu says on this readout? Stick or pivot; decision in the group branch
+> - 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: journal club 1. 16:30-17:00: debrief with Joel Zindel: did the polarizer do what the menu says on this readout? Stick or pivot; decision in the group branch
 > - Staff: Escort the groups to the facility. Stock flasks: split, two or three backup vials to -80 per group, carried over the break by the staff. Easter: no course.
 > - Resources: Cytometer: 2 slots of 1.5 h [TODO: facility]. Conference room HPL F22 for lectures and dry lab. FlowJo seats [TODO].
 >
@@ -686,40 +692,42 @@ this course.
 >
 > - 08:00-12:00: Your other lectures (not course time)
 > - 12:00-13:00: Lunch
-> - 13:00-16:00: [Wet lab Exp 3] C1 and C2: plate from your stock (carried over the break) with the chosen polarizer, own approach or the standard that worked. 96-well for supernatants, extra wells for lysates. Passage the stock.
-> - 16:00-17:00: [Plenary, lecture, debrief] Cutting Edge Immunology Seminar 16:30-17:30 (tbd)
+> - 13:00-16:00: [Wet lab] C1 and C2: plate from your stock (carried over the break) with the chosen polarizer, own approach or the standard that worked. 96-well for supernatants, extra wells for lysates. Passage the stock.
+> - 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: finish and tidy up. 16:30-17:00: daily debrief with Joel Zindel: results of the day, problems, plan for tomorrow
 > - Staff: Stock flasks counted at 12:30. Polarizers, stimuli, inhibitors, LPS at working concentration. Plate maps checked.
 > - Resources: 4 hoods HPL F27.2, one per group, available at all times. Plate centrifuge.
 >
 > ##### Wed 7 Apr
 >
 > - 08:00-09:00: Self-study: reading for the day, notebook, group branch
-> - 09:00-12:00: [Wet lab Exp 3] C4 Challenge: your stimulus, optional inhibitor (TAK-242 1 h before, polymyxin B premixed), LPS on M(-) as everyone's control. Default: overnight, IL-6. Alternative: 6 h, TNF, harvest 15:00. Wet-lab goal: stimulate with inhibitor logic.
+> - 09:00-12:00: [Wet lab] C4 Challenge: your stimulus, optional inhibitor (TAK-242 1 h before, polymyxin B premixed), LPS on M(-) as everyone's control. Default: overnight, IL-6. Alternative: 6 h, TNF, harvest 15:00. Wet-lab goal: stimulate with inhibitor logic.
 > - 12:00-13:00: Lunch
 > - 13:00-14:00: [Plenary, lecture, debrief] Lecture: single-cell transcriptomics for immunologists, what a signature score means (tbd)
-> - 14:00-16:00: [Dry lab and desk work] Dry lab during the challenge: scRNA-seq part 2, markers of the macrophage clusters and the M1/M2 scores. TNF groups: harvest at 15:00, supernatants and lysates to the freezer.
-> - 16:00-17:00: [Wet lab Exp 3] 16:30: coat the ELISA plates with capture antibody, overnight at 4 °C (C5), 30 min at the bench
+> - 14:00-15:00: [Dry lab and desk work, poster] Dry lab during the challenge: scRNA-seq part 2, markers of the macrophage clusters and the M1/M2 scores.
+> - 15:00-16:00: [Wet lab] 15:00: TNF groups harvest, supernatants and lysates to the freezer. 15:30: all groups coat the ELISA plates with capture antibody, overnight at 4 °C (C5), 30 min at the bench; then dry lab until the debrief.
+> - 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: finish and tidy up. 16:30-17:00: daily debrief with Joel Zindel: results of the day, problems, plan for tomorrow
 > - Staff: Ligands, inhibitors and vehicle ready; -20 space and labelled tubes. Lysis buffers for RNA and protein.
 > - Resources: 4 hoods HPL F27.2, one per group, available at all times. Conference room HPL F22 for lectures and dry lab.
 >
 > ##### Thu 8 Apr
 >
 > - 08:00-09:00: Self-study: reading for the day, notebook, group branch
-> - 09:00-10:00: [Wet lab Exp 3] C4 Harvest (overnight groups): supernatants in aliquots, cells as RNA or protein lysate to the freezer
-> - 10:00-12:00: [Wet lab Exp 3] C5 ELISA: blocking, standards, samples; dry lab in the incubations
+> - 09:00-10:00: [Wet lab] C4 Harvest (overnight groups): supernatants in aliquots, cells as RNA or protein lysate to the freezer
+> - 10:00-12:00: [Wet lab] C5 ELISA: blocking, standards, samples; dry lab in the incubations
 > - 12:00-13:00: Lunch
-> - 13:00-15:00: [Dry lab and desk work] Dry lab during the ELISA incubations: the assay waits for 3.5 h in total, which is used to prepare the next steps and for dry lab (scRNA-seq part 2). The split of wet and dry lab may shift a little.
-> - 15:00-17:00: [Wet lab Exp 3] C5 ELISA: detection and read-out; first look at the numbers. Passage the stock. Wet-lab goal: an ELISA from coating to concentration.
+> - 13:00-15:00: [Dry lab and desk work, poster] Dry lab during the ELISA incubations: the assay waits for 3.5 h in total, which is used to prepare the next steps and for dry lab (scRNA-seq part 2). The split of wet and dry lab may shift a little.
+> - 15:00-16:00: [Wet lab] C5 ELISA: detection and read-out by 16:30 [TODO: check the timing with Franziska Ampenberger]; first look at the numbers. Passage the stock. Wet-lab goal: an ELISA from coating to concentration.
+> - 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: finish and tidy up. 16:30-17:00: daily debrief with Joel Zindel: results of the day, problems, plan for tomorrow
 > - Staff: ELISA reagents, plate reader booked. Flow on challenged cells only if a group found a slot in the regular booking.
 > - Resources: Plate reader (450 nm). 4 hoods HPL F27.2, one per group, available at all times. Conference room HPL F22 for lectures and dry lab.
 >
 > ##### Fri 9 Apr
 >
 > - 08:00-09:00: Self-study: reading for the day, notebook, group branch
-> - 09:00-12:00: [Dry lab and desk work] ELISA analysis: standard curve, concentrations. Flow statistics from week 2 in R. scRNA-seq part 2 continued.
+> - 09:00-12:00: [Dry lab and desk work, poster] ELISA analysis: standard curve, concentrations. Flow statistics from week 2 in R. scRNA-seq part 2 continued.
 > - 12:00-13:00: Lunch
-> - 13:00-16:00: [Poster and writing] Poster: what the story has and what it is missing; week 4 plan agreed with your supervisor (repeat, add, or wrap up)
-> - 16:00-17:00: [Plenary, lecture, debrief] Debrief Exp 3: results and week 4 decisions
+> - 13:00-16:00: [Dry lab and desk work, poster] Poster: what the story has and what it is missing; week 4 plan agreed with your supervisor (repeat, add, or wrap up)
+> - 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: finish and tidy up. 16:30-17:00: debrief with Joel Zindel: Exp 3 results and week 4 decisions
 > - Staff: Stock flasks: keep or freeze according to each group's week 4 plan.
 > - Resources: Conference room HPL F22 for lectures and dry lab. 4 hoods HPL F27.2, one per group, available at all times.
 >
@@ -729,39 +737,40 @@ this course.
 >
 > - 08:00-12:00: Your other lectures (not course time)
 > - 12:00-13:00: Lunch
-> - 13:00-16:00: [Extension / nerd factor] Optional, as agreed on 9 April: repeat the polarization or the challenge, or a further experiment. Or dry lab: finish the in silico part and the poster. Never at the cost of wrapping up.
-> - 16:00-17:00: [Plenary, lecture, debrief] Cutting Edge Immunology Seminar 16:30-17:30 (tbd)
+> - 13:00-16:00: [Wet lab] Nerd factor (optional, as agreed on 9 April): repeat the polarization or the challenge, or a further experiment. Or dry lab: finish the in silico part and the poster. Never at the cost of wrapping up.
+> - 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: finish and tidy up. 16:30-17:00: daily debrief with Joel Zindel: results of the day, problems, plan for tomorrow
 > - Staff: Reagents for the agreed repeats or extensions. Stock flasks for the groups that plate.
 > - Resources: 4 hoods HPL F27.2, one per group, available at all times. Extension-specific instruments as agreed. Conference room HPL F22 for lectures and dry lab.
 >
 > ##### Wed 14 Apr
 >
 > - 08:00-09:00: Self-study: reading for the day, notebook, group branch
-> - 09:00-12:00: [Extension / nerd factor] Optional harvest and ELISA for groups at the bench; otherwise poster: figures and legends
+> - 09:00-12:00: [Wet lab] Nerd factor (optional): harvest and ELISA for groups at the bench; otherwise poster: figures and legends
 > - 12:00-13:00: Lunch
-> - 13:00-16:00: [Poster and writing] Wrap up: code, figures and poster; scRNA-seq part 3, your own signature for the poster
-> - 16:00-17:00: [Plenary, lecture, debrief] Publish or perish: a critical discussion on scientific integrity and output metrics
+> - 13:00-16:00: [Dry lab and desk work, poster] Wrap up: code, figures and poster; scRNA-seq part 3, your own signature for the poster
+> - 16:00-17:00: [Plenary, lecture, debrief] Publish or perish with Joel Zindel: a critical discussion on scientific integrity and output metrics, 16:00-17:00; it doubles as the day's debrief
 > - Staff: Poster template distributed. Plate reader for the groups that ran an ELISA.
 > - Resources: 4 hoods HPL F27.2, one per group, available at all times. Conference room HPL F22 for lectures and dry lab.
 >
 > ##### Thu 15 Apr
 >
 > - 08:00-09:00: Self-study: reading for the day, notebook, group branch
-> - 09:00-12:00: [Poster and writing] Wrap up: code, figures and poster, with your supervisor. Print when ready (signprint.ch); the PDF goes to the group branch first
+> - 09:00-12:00: [Dry lab and desk work, poster] Wrap up: code, figures and poster, with your supervisor. Print when ready (signprint.ch); the PDF goes to the group branch first
 > - 12:00-13:00: Lunch
-> - 13:00-17:00: [Poster and writing] Wrap up, continued: code, figures, poster, group branch. Stock flask frozen or discarded.
+> - 13:00-16:00: [Dry lab and desk work, poster] Wrap up, continued: code, figures, poster, group branch. Stock flask frozen or discarded.
+> - 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: finish and tidy up. 16:30-17:00: daily debrief with Joel Zindel: results of the day, problems, plan for tomorrow
 > - Staff: Poster boards ready. Exam papers printed. Course evaluation goes out as a written survey.
 > - Resources: Conference room HPL F22 for lectures and dry lab. Poster boards.
 >
 > ##### Fri 16 Apr
 >
 > - 08:00-09:00: Self-study: reading for the day, notebook, group branch
-> - 09:00-10:00: [Dry lab and desk work] Lab cleaning
-> - 10:00-12:00: [Dry lab and desk work] Finish the group branch; poster pickup, self-service
+> - 09:00-10:00: [Wet lab] Lab cleaning
+> - 10:00-12:00: [Dry lab and desk work, poster] Finish the group branch; poster pickup, self-service
 > - 12:00-13:00: Lunch
 > - 13:00-14:00: [Plenary, lecture, debrief] Written exam, individual [TODO: duration and room]
 > - 14:00-16:00: [Plenary, lecture, debrief] Poster session: presentations and discussion; prize
-> - 16:00-17:00: [Plenary, lecture, debrief] Open 360° feedback round: closes the poster session and opens the apéro
+> - 16:00-17:00: [Plenary, lecture, debrief] Open 360° feedback round with Joel Zindel, the last debrief: closes the poster session and opens the apéro
 > - Staff: Exam papers, jury, prize, clean-up checklist. Apéro ordered [TODO: catering]; evaluation survey sent after the course.
 > - Resources: Conference room HPL F22 for lectures and dry lab. Apéro room [TODO: catering].
 >
@@ -825,7 +834,7 @@ this course.
 >   (C2); C3 harvests, stains and fixes on Wednesday, acquires on Thursday morning.
 > - Exp 3 (week 3): C1 plates on Tuesday 13:00 with the polarizer (C2); C4
 >   challenges on Wednesday 09:00, overnight (default) or 6 h; C5 plates are coated
->   on Wednesday 16:30 and run on Thursday. X04 (extension) runs on the same
+>   on Wednesday 15:30 and run on Thursday. X04 (extension) runs on the same
 >   supernatants.
 > - X02 needs a cytometer slot on the day the peritoneal cells are available; X03
 >   tissue must reach the facility in week 1. Both depend on surplus primary material
@@ -851,6 +860,250 @@ this course.
 > ---
 >
 > # Core protocols
+>
+> <!-- file: protocols/C1_experimental.md -->
+>
+> ## C1 experimental: seeding densities for J774A.1 in 6-well and 96-well plates
+>
+> > **Under construction.** This course runs for the first time in spring 2027 and is being built in the open. Interested students are welcome to apply and to give input ([contact](https://zindellab.ch/contact.html), [issues](https://github.com/TizzuLab/Blockrophage/issues)). **Please do not use these protocols in the lab yet.** Values are unverified until this notice is gone.
+>
+> | | |
+> |---|---|
+> | ID | C1 experimental (validation, staff) |
+> | Used in | Before the first course run; not a student protocol |
+> | Hands-on time | E1 1.5 h seeding, 1 h at 24 h, 1 h at 48 h |
+> | Wall-clock time | E1 3 days |
+> | Resources | hood, incubator shelf (37 °C, 5% CO2), centrifuge, Neubauer chamber or Countess III, microscope with camera |
+> | Depends on | one J774A.1 T75 flask at 70–80% confluence (C1, Part B) |
+> | Lab SOP | as C1: Zindel lab 0203 "RAW 264.7 – adherent cells" (v1.0, 2025-12-01) and the lab's RAW 264.7 polarisation protocol (v1.0, 2025-12-08), seeding section. Both written for RAW 264.7. The SOP wins over this page. |
+>
+> ### Purpose
+>
+> Find how many J774A.1 cells to seed per well so that the monolayer is confluent
+> 24 h or 48 h later, in the two plate formats the course uses: the 6-well for flow
+> cytometry (C3) and the 96-well for the challenge and the ELISA (C4, C5). The current
+> densities in C1 step 14 come from RAW 264.7; this page calculates new ones for
+> J774A.1 from a growth model and tests three of them per format and time point.
+>
+> | Exp | Question | Answers |
+> |---|---|---|
+> | E1 | Cells per well for a confluent 6-well and 96-well at 24 h and at 48 h; confluent density of J774A.1 in plates | C1 step 14 table and its "To verify" callout; C1 checkpoint "next morning after seeding" |
+> | E2 | Doubling time and lag of J774A.1 in plates, from the E1 counts | C1 step 13; T_d and L of the E1 formula |
+>
+> ### Materials
+>
+> - One J774A.1 T75 flask at 70–80% confluence (C1)
+> - Complete medium, about 50 mL, and DPBS, warm (C1)
+> - Plates, tissue-culture treated: two 6-well, two 96-well flat-bottom. Note the
+>   brand: growth areas differ slightly between suppliers.
+> - Six 15 mL tubes (6-well) and six 1.5 mL tubes (96-well)
+> - Cell scrapers, trypan blue, Neubauer chamber or Countess III
+> - Optional: MTT reagents for the 96-well plates (X05)
+>
+> ### Before you start
+>
+> - Label the 12 seeding tubes: format, time point, density (6-24-low ... 96-48-high).
+> - Label the plates on the lid and the side: "24 h" or "48 h", date.
+> - Outer ring of both 96-well plates: 200 µL DPBS.
+> - Plan the clock: seeded at 14:00, the plates are read at 14:00 on day 1 (24 h) and
+>   day 2 (48 h).
+>
+> ### E1 Seeding densities for 24 h and 48 h
+>
+> #### Densities
+>
+> Per format and time point, three densities: the calculated one (mid), and one
+> step of √2 below (low) and above (high).
+>
+> | Format | Growth area | Volume per well | Confluent at | Low | **Mid (calculated)** | High |
+> |---|---|---|---|---|---|---|
+> | 6-well | 9.5 cm² | 2 mL | 24 h | 7 × 10^5 | **1.0 × 10^6** | 1.4 × 10^6 |
+> | 6-well | 9.5 cm² | 2 mL | 48 h | 3.1 × 10^5 | **4.4 × 10^5** | 6.2 × 10^5 |
+> | 96-well | 0.32 cm² | 200 µL | 24 h | 2.4 × 10^4 | **3.4 × 10^4** | 4.8 × 10^4 |
+> | 96-well | 0.32 cm² | 200 µL | 48 h | 1.05 × 10^4 | **1.5 × 10^4** | 2.1 × 10^4 |
+>
+> Cells per well. For comparison, C1 now seeds 6 × 10^5 per 6-well and 2 × 10^4 per
+> 96-well: both fall inside the 48 h range.
+>
+> **Formula.** The number of cells to seed so that the well is confluent at time t:
+>
+> N₀ = A × N_conf × 2^(−(t − L) / T_d)
+>
+> | Symbol | Meaning | Value used |
+> |---|---|---|
+> | N₀ | cells to seed per well | |
+> | A | growth area of the well | 9.5 cm² (6-well), 0.32 cm² (96-well); typical values, check the plate brand |
+> | N_conf | cells per cm² in a confluent J774A.1 monolayer | 2 × 10^5 cells/cm² `[TODO: measured in this run, see step 12]` |
+> | t | time from seeding to the read | 24 h or 48 h |
+> | L | lag after scraping and seeding, before the cells divide | 6 h `[TODO: E2]` |
+> | T_d | doubling time of J774A.1 | 20 h `[TODO: E2]` |
+>
+> Worked example, 6-well at 48 h: N₀ = 9.5 × 2 × 10^5 × 2^(−(48 − 6) / 20)
+> = 1.9 × 10^6 / 4.29 = 4.4 × 10^5 cells per well.
+>
+> Low and high are the mid value divided and multiplied by √2 (1.41), half a
+> doubling. They cover a doubling time between 17 and 24 h: at 48 h these give a
+> needed seeding number of 0.78× to 1.29× the mid value, at 24 h 0.90× to 1.12×. They
+> also cover an N_conf that is off by up to 40%. If all three wells are far from
+> confluent, or all three overgrown, the assumptions are off by more: recalculate
+> with the measured values (step 12) and repeat.
+>
+> #### Cell numbers and seeding tubes
+>
+> 6-well: duplicates, one plate per time point. 96-well: triplicates, one plate per
+> time point. Each tube is made with extra volume. The master suspension is
+> 2.0 × 10^6 live cells/mL.
+>
+> | Tube | Cells per well | Cells/mL in tube | Wells | Cells into wells | Tube volume | Cells in tube | Master (2 × 10^6/mL) | Medium |
+> |---|---|---|---|---|---|---|---|---|
+> | 6-24-low | 7 × 10^5 | 3.5 × 10^5 | 2 | 1.4 × 10^6 | 5 mL | 1.75 × 10^6 | 875 µL | 4.13 mL |
+> | 6-24-mid | 1.0 × 10^6 | 5 × 10^5 | 2 | 2.0 × 10^6 | 5 mL | 2.5 × 10^6 | 1.25 mL | 3.75 mL |
+> | 6-24-high | 1.4 × 10^6 | 7 × 10^5 | 2 | 2.8 × 10^6 | 5 mL | 3.5 × 10^6 | 1.75 mL | 3.25 mL |
+> | 6-48-low | 3.1 × 10^5 | 1.55 × 10^5 | 2 | 6.2 × 10^5 | 5 mL | 7.8 × 10^5 | 388 µL | 4.61 mL |
+> | 6-48-mid | 4.4 × 10^5 | 2.2 × 10^5 | 2 | 8.8 × 10^5 | 5 mL | 1.1 × 10^6 | 550 µL | 4.45 mL |
+> | 6-48-high | 6.2 × 10^5 | 3.1 × 10^5 | 2 | 1.24 × 10^6 | 5 mL | 1.55 × 10^6 | 775 µL | 4.23 mL |
+> | **6-well total** | | | **12** | **8.94 × 10^6** | | **1.12 × 10^7** | **5.59 mL** | |
+> | 96-24-low | 2.4 × 10^4 | 1.2 × 10^5 | 3 | 7.2 × 10^4 | 1 mL | 1.2 × 10^5 | 60 µL | 940 µL |
+> | 96-24-mid | 3.4 × 10^4 | 1.7 × 10^5 | 3 | 1.02 × 10^5 | 1 mL | 1.7 × 10^5 | 85 µL | 915 µL |
+> | 96-24-high | 4.8 × 10^4 | 2.4 × 10^5 | 3 | 1.44 × 10^5 | 1 mL | 2.4 × 10^5 | 120 µL | 880 µL |
+> | 96-48-low | 1.05 × 10^4 | 5.25 × 10^4 | 3 | 3.2 × 10^4 | 1 mL | 5.3 × 10^4 | 26 µL | 974 µL |
+> | 96-48-mid | 1.5 × 10^4 | 7.5 × 10^4 | 3 | 4.5 × 10^4 | 1 mL | 7.5 × 10^4 | 38 µL | 963 µL |
+> | 96-48-high | 2.1 × 10^4 | 1.05 × 10^5 | 3 | 6.3 × 10^4 | 1 mL | 1.05 × 10^5 | 53 µL | 948 µL |
+> | **96-well total** | | | **18** | **4.6 × 10^5** | | **7.6 × 10^5** | **0.38 mL** | |
+> | **All** | | | **30** | **9.4 × 10^6** | | **1.19 × 10^7** | **5.97 mL** | |
+>
+> You need about **1.2 × 10^7 live cells**, 6 mL of master suspension: one T75 at
+> 70–80% `[TODO: live cells per T75 of J774A.1 in our hands]`.
+>
+> If the master is not exactly 2.0 × 10^6/mL, recalculate: master volume = cells in
+> tube / measured cells per mL; medium = tube volume − master volume.
+>
+> #### Plate maps
+>
+> ![6-well: one plate per time point, columns low, mid, high, rows A and B duplicates](figures/C1exp_E1_6well.svg)
+>
+> ![96-well: one plate per time point, rows B to D low, mid, high in columns 2 to 4, medium-only wells in E2 to E4, DPBS outer ring](figures/C1exp_E1_96well.svg)
+>
+> #### Day 0, 14:00
+>
+> 1. Check the flask at the microscope and photograph one field at 10× (C1, step 8).
+> 2. Scrape the flask (C1, steps 9 to 11) and count twice with trypan blue (C1,
+>    step 12). Record total, live, viability, clumping.
+> 3. Centrifuge **`300 × g, 5 min`**. Resuspend in warm complete medium at
+>    2.0 × 10^6 live cells/mL, about 7 mL. Count once more; if the count is more than
+>    10% off, recalculate the master volumes with the measured value.
+> 4. Make the 12 tubes from the table: medium first, then the master. Mix by
+>    inverting five times.
+> 5. Plate the volume per well from the plate maps. Invert each tube again right
+>    before plating it: the cells settle within minutes.
+>
+> > [!WARNING]
+> > A tube that stood for five minutes without mixing seeds its first wells sparse and
+> > its last wells dense. That ruins a density comparison more than any counting error.
+>
+> 6. Rock each plate gently in a cross pattern (C1, tip after step 14); do not swirl.
+>    Record the time: t = 0.
+> 7. Incubate at **`37 °C, 5% CO2`**, the four plates side by side on one shelf.
+> 8. At **`4 h`**, photograph one well per density in both 96-well plates at 10×: are
+>    the cells attached and spreading? Back in the incubator within 5 min.
+>
+> #### Day 1, 14:00 (24 h) and day 2, 14:00 (48 h)
+>
+> Read only the plates of that time point; the others stay closed.
+>
+> 9. For each well: photograph one field at 10× in the centre and one near the edge,
+>    estimate the confluence by eye in 10% steps, note the medium colour and whether
+>    the monolayer is even.
+> 10. 6-well: scrape each well in its own medium, pipette up and down 3 to 5 times,
+>     check under the microscope that the well is empty, and count twice with trypan
+>     blue. Record live and dead cells per well.
+> 11. 96-well: the photographs are the read-out. The plate can then go into MTT
+>     (X05) as a cell-number proxy, with E2 to E4 as the blank.
+>
+> #### Analysis
+>
+> 12. From the 6-well counts, per well: live cells per cm² (count / 9.5). The wells
+>     that are just confluent (90–100%) give N_conf, the confluent density of J774A.1
+>     in our hands. The doubling time and the lag come from the same counts (E2).
+> 13. Choose per format and time point the lowest density that is confluent (at least
+>     90%, even from centre to edge) at the read, with a medium that has not turned
+>     yellow.
+> 14. If none of the three fits, put the measured N_conf and T_d into the formula,
+>     recalculate, and repeat with the new mid value.
+>
+> ### E2 Doubling time from the E1 counts
+>
+> No extra cells: E2 uses the 6-well counts of E1 (steps 9 and 10).
+>
+> 1. Open `code/growth/data/C1exp_E1_counts.csv`. The plate map and the seeded
+>    numbers are filled in. Per well, enter the two live counts and the two dead
+>    counts in cells per mL of the scraped suspension (trypan blue dilution already
+>    taken into account), and the confluence from the photograph.
+> 2. Run [`code/growth/doubling_time.R`](../code/growth/doubling_time.R) in RStudio
+>    (Source). It writes per-well values, a summary, the result and a figure to
+>    `code/growth/output/`.
+> 3. Read the result. Each well grew from a known number of cells, so its growth is
+>    the fold change live / seeded. If the cells wait L hours and then double every
+>    T_d hours:
+>
+>    log₂(N / N₀) = (t − L) / T_d
+>
+>    With wells at 24 h and at 48 h this is a straight line in t: the script fits
+>    it and gives T_d = 1 / slope and L = −intercept / slope. It also gives T_d per
+>    well with the L from the settings (6 h): T_d = (t − L) × ln 2 / ln(N / N₀).
+> 4. Wells at 90% confluence or more are left out of the fit: near confluence the
+>    cells slow down and the doubling time reads too long. If too few wells remain,
+>    lower the threshold in the script (`max_confluence`) and say so in the notebook.
+> 5. Put T_d and L into the E1 formula, recalculate the densities, and write T_d into
+>    C1 step 13.
+>
+> > [!NOTE]
+> > A negative lag means the cells grew faster on the first day than on the second:
+> > growth slowing towards confluence, even below the threshold. Trust the per-well
+> > values of the low densities more than the fit in that case.
+>
+> ### Controls
+>
+> - Medium-only wells E2 to E4 on both 96-well plates: contamination check and MTT
+>   blank.
+> - Two counts per 6-well; recount if they differ by more than 20% (C1).
+>
+> ### Checkpoints
+>
+> - After step 2: viability above 90%, mostly single cells (C1). Below that, note it;
+>   the densities will read low.
+> - At 4 h: cells attached in all densities. If not, check the medium temperature and
+>   the FCS lot (C1, known failure modes) before reading the rest.
+> - At 24 h: the centre and the edge photographs look alike. If the cells are piled in
+>   the centre, the plate was swirled; exclude that well.
+>
+> ### Known failure modes
+>
+> - Low, mid and high look the same at 24 h: tubes not mixed before plating, or the
+>   master count was off. Look at the 4 h photographs first.
+> - All wells overgrown, or all sparse: N_conf, T_d or the lag is off by more than the
+>   √2 steps cover. Recalculate with the measured values (step 14).
+> - Outer wells of the 6-well denser or sparser than the centre: the plate was swirled
+>   or stood on an uneven shelf.
+> - Medium yellow at the read: overgrown or acidified; that density is out regardless
+>   of the confluence.
+>
+> ### Output
+>
+> Into the notebook, and back into C1:
+>
+> - Per well: confluence, live cells per well and per cm² (6-well), viability,
+>   photographs at 4 h, 24 h and 48 h named by plate, well and time.
+> - Measured N_conf, T_d and lag (E2: `code/growth/output/doubling_time_result.csv`
+>   and the figure); the recalculated table if they differ from the values above.
+> - The filled-in count file `code/growth/data/C1exp_E1_counts.csv`, committed.
+> - The chosen density per format for 24 h and for 48 h: into the C1 step 14 table
+>   and the C1 checkpoint "next morning after seeding".
+>
+> Commit with the date and the chosen densities in the message, for example
+> "C1 experimental E1: tested 2027-01-20, 6-well 4.4 × 10^5 confluent at 48 h".
+>
+> ---
 >
 > <!-- file: protocols/C1_j774_culture.md -->
 >
@@ -1027,6 +1280,422 @@ this course.
 >
 > ---
 >
+> <!-- file: protocols/C2_experimental.md -->
+>
+> ## C2 experimental: validation runs on J774A.1 before the course
+>
+> > **Under construction.** This course runs for the first time in spring 2027 and is being built in the open. Interested students are welcome to apply and to give input ([contact](https://zindellab.ch/contact.html), [issues](https://github.com/TizzuLab/Blockrophage/issues)). **Please do not use these protocols in the lab yet.** Values are unverified until this notice is gone.
+>
+> | | |
+> |---|---|
+> | ID | C2 experimental (validation, staff) |
+> | Used in | Before the first course run; not a student protocol |
+> | Hands-on time | E3: 1 h seed, 1 h challenge, 1 h harvest, plus C5. E4 and E5 each: 1 h seed, 1 h challenge, 1.5 h harvest and lysis, plus C5 and X01 |
+> | Wall-clock time | E3 to E6 3 days each; E4 and E5 each plus about 2 days for the qPCR (X01) |
+> | Resources | hood, incubator shelf, centrifuge, plate centrifuge, Neubauer chamber or Countess III, microscope with camera, plate reader (450 nm), −20 °C and −80 °C; for E4 and E5 the qPCR equipment of X01 |
+> | Depends on | a J774A.1 stock flask at 60–80% confluence (C1); ELISA plates coated the afternoon before each harvest (C5) |
+> | Lab SOP | Zindel lab "Polarisation of RAW 264.7 Cell Line", A. Halbach: 202609_V1.0 (LPS ladder, 96-well, IL-6 ELISA) and 261124_V1.1 (cytokine working dilutions, 12-well, qPCR). Both written for RAW 264.7. The SOP wins over this page. |
+>
+> ### Purpose
+>
+> Turn the `[TODO]`s of the core protocols into numbers measured on J774A.1, in the
+> course timing: plate with the polarizer on day 0 (C1, C2), challenge on the morning
+> of day 1 (C4), read IL-6 on day 2 (C5). Experimental values (densities, dilutions,
+> volumes, harvest) follow the lab SOPs above. Each experiment names the protocol line
+> it answers; the result goes back into that line.
+>
+> | Exp | Question | Answers |
+> |---|---|---|
+> | E3 | LPS dose-response on J774A.1, ± polymyxin B | C5 worked example, C4 LPS dose and polymyxin B control |
+> | E4 | Polarizer panel ± LPS challenge, IL-6 and qPCR from the same wells | C2 menu test, C5 dilution for M(IFNγ) + LPS |
+> | E5 | Vehicle tolerance, DMSO and ethanol | C2 step 2 |
+> | E6 | PAMP menu and TAK-242 on J774A.1 | C4 PAMP menu |
+>
+> ### Materials
+>
+> - J774A.1 stock flask (C1), complete medium and DPBS, warm (C1)
+> - LPS, E. coli O111:B4 ultrapure, lab stock 2.5 mg/mL
+> - Polymyxin B, 100× stock at 1 mg/mL in complete medium (final 10 µg/mL)
+> - IFNγ, IL-4, IL-10, recombinant mouse, stocks at 100 µg/mL `[TODO: confirm the
+>   IFNγ and IL-10 stock concentrations on the vial; IL-4 is 100 µg/mL in the SOP]`
+> - PBS for the cytokine working dilutions; DMSO and ethanol for E5
+> - Plates: 96-well flat-bottom and V-bottom (Faust 6091901) for E3 and E6; five
+>   two 12-well plates for E4, three for E5; 1.5 mL tubes for the supernatants;
+>   a fresh 96-well plate and adhesive foil for the frozen E3 supernatants
+> - Invitrogen Mouse IL-6 Uncoated ELISA Kit (88-7064-88)
+> - E4 and E5: RNA lysis buffer and RNA kit `[TODO: the lab's RNA SOP]`; cDNA and
+>   qPCR reagents and primers as in X01 (E4: Arg1, Chil3, Retnla, Mrc1, Nos2, Gapdh,
+>   Rps29; E5: Nos2, Gapdh, Rps29)
+> - E6 only: Pam3CSK4, poly(I:C) HMW, R848, CpG ODN 1826, zymosan depleted, TAK-242,
+>   endotoxin-tested `[TODO: order; suppliers and catalogue numbers as in C4]`
+>
+> ### Before you start
+>
+> - One experiment per page in the notebook: plate map, clock times, lot numbers,
+>   passage, and every deviation from this page.
+> - Vortex the LPS vial before use and between every dilution step; vortex the
+>   cytokine dilutions too, they stick to the plastic. Make all dilutions fresh on the
+>   day.
+> - Outer ring of every 96-well plate: 200 µL DPBS, cells in the inner 60 wells only.
+> - Coat the ELISA plate the afternoon before each harvest (C5).
+>
+> ### E3 LPS dose-response on J774A.1, ± polymyxin B
+>
+> Repeats the lab's RAW 264.7 ladder (C5, worked example) on J774A.1 in the course
+> timing, and validates polymyxin B as the neutralisation control of C4.
+>
+> Day 0, afternoon
+>
+> 1. Seed 30 inner wells of a 96-well plate at 2 × 10^4 cells in 200 µL: prepare
+>    7 mL at 1 × 10^5 cells/mL. Three more inner wells get 200 µL medium without cells.
+> 2. Incubate at **`37 °C, 5% CO2, about 19 h`**.
+>
+> Day 1, 09:00
+>
+> 3. LPS ladder, 100× stocks in complete medium, as in C2:
+>
+>    | Tube | From | Add | Result | 100× for |
+>    |---|---|---|---|---|
+>    | L1 | LPS stock (2.5 mg/mL) | 2 µL + 498 µL medium | 10,000 ng/mL | 100 ng/mL |
+>    | L2 | L1 | 50 µL + 450 µL medium | 1,000 ng/mL | 10 ng/mL |
+>    | L3 | L2 | 50 µL + 450 µL medium | 100 ng/mL | 1 ng/mL |
+>    | L4 | L3 | 50 µL + 450 µL medium | 10 ng/mL | 0.1 ng/mL |
+>
+> 4. Base mixes, 4 mL each:
+>
+>    | Base mix | Complete medium | Polymyxin B 100× (1 mg/mL) | Polymyxin B final |
+>    |---|---|---|---|
+>    | A | 4,000 µL | – | – |
+>    | B | 3,960 µL | 40 µL | 10 µg/mL |
+>
+> 5. Stimulation tubes, 707 µL each (enough for 3 wells of 200 µL). Make tubes 6 to
+>    10 first and let them stand **`room temperature, 30 min`** before they go on the
+>    cells; make tubes 1 to 5 during the wait.
+>
+>    | Tube | Base mix | + 7 µL of | LPS final | Polymyxin B final | Wells |
+>    |---|---|---|---|---|---|
+>    | 6 | 700 µL B | medium | 0 | 10 µg/mL | B5–B7 |
+>    | 7 | 700 µL B | L4 | 0.1 ng/mL | 10 µg/mL | C5–C7 |
+>    | 8 | 700 µL B | L3 | 1 ng/mL | 10 µg/mL | D5–D7 |
+>    | 9 | 700 µL B | L2 | 10 ng/mL | 10 µg/mL | E5–E7 |
+>    | 10 | 700 µL B | L1 | 100 ng/mL | 10 µg/mL | F5–F7 |
+>    | 1 | 700 µL A | medium | 0 | – | B2–B4 |
+>    | 2 | 700 µL A | L4 | 0.1 ng/mL | – | C2–C4 |
+>    | 3 | 700 µL A | L3 | 1 ng/mL | – | D2–D4 |
+>    | 4 | 700 µL A | L2 | 10 ng/mL | – | E2–E4 |
+>    | 5 | 700 µL A | L1 | 100 ng/mL | – | F2–F4 |
+>
+>    Each well then holds about 2 µg polymyxin B (200 µL at 10 µg/mL). The 7 µL of
+>    LPS dilutes it to 9.9 µg/mL, which is negligible.
+>
+> > [!WARNING]
+> > Polymyxin B binds lipid A in solution: it has to meet the LPS before the cells
+> > do. Added separately, it neutralises nothing.
+>
+> 6. Remove the medium and add 200 µL per well, triplicates:
+>
+>    | Row | Cols 2–4 | Cols 5–7 |
+>    |---|---|---|
+>    | B | vehicle | polymyxin B |
+>    | C | LPS 0.1 | LPS 0.1 + PMB |
+>    | D | LPS 1 | LPS 1 + PMB |
+>    | E | LPS 10 | LPS 10 + PMB |
+>    | F | LPS 100 | LPS 100 + PMB |
+>    | G | medium, no cells | |
+>
+>    ![E3 plate map: LPS ladder in rows B to F, polymyxin B in columns 5 to 7, medium-only wells in G2 to G4](figures/C2exp_E3_plate.svg)
+>
+> 7. Incubate at **`37 °C, 5% CO2, 16 h`**. Record the clock time. Coat the ELISA plate
+>    at 16:30 (C5).
+>
+> Day 2, 09:00
+>
+> 8. Photograph each condition at 10×.
+> 9. Start the ELISA (C5). While the plate blocks, transfer 180 µL supernatant per
+>    well to a V-bottom plate, same layout. Centrifuge **`900 × g, 5 min`**.
+> 10. 100 µL cleared supernatant onto the ELISA plate, neat. Freeze the rest
+>     (about 70 µL per well) as a reserve: transfer it to a fresh 96-well plate in
+>     the same layout without touching the pellet, seal with adhesive foil, label
+>     plate and foil with "C2exp E3", the date and your initials, and store at
+>     **`−20 °C`** (up to `[TODO: weeks at −20 °C, the C5 kit insert]`; at
+>     **`−80 °C`** for longer). One freeze-thaw at most.
+>
+> > [!TIP]
+> > If the ELISA cannot run on Day 2, freeze all the cleared supernatant at step 9
+> > and run C5 later. Thaw on ice, mix, and centrifuge **`900 × g, 5 min`** again
+> > before loading: freezing precipitates debris that sticks to the ELISA plate.
+>
+> Reading the result: RAW 264.7 gave below 7.8, about 30, 140 and 320 pg/mL at 0.1,
+> 1, 10 and 100 ng/mL. The course LPS dose is the lowest dose whose neat supernatant
+> lands in the upper third of the standard curve. Polymyxin B passes if it brings the
+> LPS wells to near vehicle and leaves the vehicle wells and the morphology unchanged;
+> if it fails only at 100 ng/mL, note it, because C4 uses it on low-endotoxin
+> stimuli.
+>
+> ### E4 Polarizer panel ± LPS challenge
+>
+> Tests the C2 menu (IFNγ, IL-4, IL-10) on J774A.1 in the course timing: polarize at
+> seeding, challenge with LPS the next morning, the polarizer stays in the well. Every
+> well gives both readouts: the supernatant goes to the IL-6 ELISA (C5), the cells to
+> qPCR (X01). Two 12-well plates: plate 1 without LPS, plate 2 with LPS.
+>
+> ![E4 plate map: two 12-well plates, M(-), IFNγ, IL-4 and IL-10 in columns 1 to 4, triplicates, plate 1 without and plate 2 with LPS](figures/C2exp_E4_12well.svg)
+>
+> Day 0, afternoon
+>
+> 1. Count the stock flask (C1) and dilute to 2.6 × 10^5 live cells/mL in complete
+>    medium: 30 mL, 7.8 × 10^6 live cells (one T75 at 70–80%).
+> 2. Working dilutions, 1 µg/mL: 5 µL cytokine stock (100 µg/mL) + 495 µL PBS,
+>    vortexed, one each for IFNγ, IL-4 and IL-10.
+> 3. Seeding suspensions, 7 mL each, mixed by inverting:
+>
+>    | Suspension | Cells at 2.6 × 10^5/mL | Working dilution | PBS | Final | Wells |
+>    |---|---|---|---|---|---|
+>    | E4-S1 M(-) | 6,860 µL | – | 140 µL | – | col 1 of plates 1 and 2 |
+>    | E4-S2 IFNγ | 6,860 µL | 140 µL IFNγ | – | 20 ng/mL | col 2 of plates 1 and 2 |
+>    | E4-S3 IL-4 | 6,860 µL | 140 µL IL-4 | – | 20 ng/mL | col 3 of plates 1 and 2 |
+>    | E4-S4 IL-10 | 6,860 µL | 140 µL IL-10 | – | 20 ng/mL | col 4 of plates 1 and 2 |
+>
+>    Plate 1 mL per well (2.5 × 10^5 cells). Rock in a cross pattern (C1). Record
+>    the time: start of polarization.
+> 4. Incubate at **`37 °C, 5% CO2, about 19 h`**.
+>
+> > [!NOTE]
+> > C2 adds polarizers as 100× stocks in medium; this page uses the lab SOP's 1:50
+> > dilution in PBS. The final concentration is the same; C2 takes whichever worked.
+>
+> Day 1, 09:00
+>
+> 5. Photograph one field per well at 10× before anything is touched.
+> 6. Fresh working dilutions as in step 2, and LPS L1: 2 µL LPS stock (2.5 mg/mL) +
+>    498 µL medium = 10,000 ng/mL, vortexed. Challenge tubes, 3,535 µL each (3 wells
+>    of 1 mL plus extra); polarizer or PBS first, L1 last:
+>
+>    | Tube | Medium | Working dilution | PBS | L1 | Medium instead of L1 | Onto |
+>    |---|---|---|---|---|---|---|
+>    | E4-T1 M(-) | 3,430 µL | – | 70 µL | – | 35 µL | plate 1, col 1 |
+>    | E4-T2 M(-) + LPS | 3,430 µL | – | 70 µL | 35 µL | – | plate 2, col 1 |
+>    | E4-T3 IFNγ | 3,430 µL | 70 µL IFNγ | – | – | 35 µL | plate 1, col 2 |
+>    | E4-T4 IFNγ + LPS | 3,430 µL | 70 µL IFNγ | – | 35 µL | – | plate 2, col 2 |
+>    | E4-T5 IL-4 | 3,430 µL | 70 µL IL-4 | – | – | 35 µL | plate 1, col 3 |
+>    | E4-T6 IL-4 + LPS | 3,430 µL | 70 µL IL-4 | – | 35 µL | – | plate 2, col 3 |
+>    | E4-T7 IL-10 | 3,430 µL | 70 µL IL-10 | – | – | 35 µL | plate 1, col 4 |
+>    | E4-T8 IL-10 + LPS | 3,430 µL | 70 µL IL-10 | – | 35 µL | – | plate 2, col 4 |
+>
+>    Final: polarizer 20 ng/mL, LPS 100 ng/mL (or the dose E3 chose).
+> 7. Remove the medium, do not wash, add 1 mL per well. Incubate
+>    **`37 °C, 5% CO2, 16 h`**. Coat the ELISA plate at 16:30 (C5).
+>
+> Day 2, 09:00
+>
+> 8. Photograph one field per well at 10×.
+> 9. Supernatant: 900 µL per well into a labelled 1.5 mL tube (e.g. "E4 P1 A1 M(-)
+>    2027-03-03"), centrifuge **`900 × g, 5 min`**. Of the cleared supernatant,
+>    150 µL go to the ELISA; the rest goes, without touching the pellet, into two
+>    tubes of about 375 µL at **`−20 °C`** (up to `[TODO: weeks at −20 °C, the C5
+>    kit insert]`; **`−80 °C`** for longer). One freeze-thaw at most.
+> 10. Cells, plate by plate, right after their supernatant is off: wash once with
+>     1 mL cold PBS, lyse in the well in RNA lysis buffer `[TODO: kit and volume per
+>     well, the lab's RNA SOP]`, transfer to a labelled tube, **`−80 °C`**. Record
+>     the box position of every tube.
+>
+> > [!WARNING]
+> > Work one plate at a time: washed wells left without liquid dry out, and their RNA
+> > degrades.
+>
+> > [!TIP]
+> > No ELISA on Day 2? Freeze the 150 µL too and run C5 later. Thaw on ice, mix, and
+> > centrifuge **`900 × g, 5 min`** again before loading.
+>
+> 11. ELISA (C5): wells without LPS neat, LPS wells 1:5, IFNγ + LPS also 1:25, in
+>     assay diluent `[TODO: confirm the dilutions in the first run]`. The 12-well
+>     holds 2.6 times more cells per mL than the 96-well of C5, so M(-) + LPS lands
+>     above the top standard when run neat. 27 wells plus the standard curve in
+>     duplicate: one ELISA plate.
+> 12. qPCR (X01, steps 2 to 8) on every lysate: Arg1, Chil3, Retnla, Mrc1 (IL-4),
+>     Nos2 (IFNγ and LPS); housekeepers Gapdh and Rps29. ΔΔCt against M(-) without
+>     LPS. 24 lysates × 7 genes in duplicate plus controls: one 384-well plate.
+>
+> > [!NOTE]
+> > X01 lyses 6 h after the challenge; here the cells are lysed at 16 h, so that ELISA
+> > and qPCR come from the same well. The polarization genes and Nos2 are still up at
+> > 16 h; Il6 mRNA has passed its peak, so IL-6 is read as protein.
+>
+> What each condition should show:
+>
+> | Condition | Plate, col | Why | IL-6 (ELISA) | Genes (qPCR) |
+> |---|---|---|---|---|
+> | M(-), no LPS | 1, col 1 | baseline; the qPCR reference | baseline | reference (1) |
+> | M(-) + LPS | 2, col 1 | positive control; the ELISA reference | high (1) | Nos2 up |
+> | IFNγ, no LPS | 1, col 2 | IFNγ alone primes, little output | baseline | Nos2 slightly up |
+> | IFNγ + LPS | 2, col 2 | priming: IFNγ plus LPS | above M(-) + LPS (> 1) | Nos2 highest |
+> | IL-4, no LPS | 1, col 3 | IL-4 polarizes on its own | baseline | Arg1, Chil3, Retnla, Mrc1 up |
+> | IL-4 + LPS | 2, col 3 | does M(IL-4) dampen LPS? | about M(-) + LPS (about 1) | IL-4 genes up; Nos2 below M(-) + LPS |
+> | IL-10, no LPS | 1, col 4 | nothing to suppress without a stimulus | baseline | about 1 |
+> | IL-10 + LPS | 2, col 4 | suppression of the LPS response | below M(-) + LPS (< 1) | Nos2 below M(-) + LPS |
+>
+> Baseline: at or near the lowest ELISA standard. Fold changes in brackets: ELISA
+> against M(-) + LPS, qPCR against M(-) without LPS. The directions come from the C2
+> menu and the literature (mostly RAW 264.7). Triplicates are technical: report
+> mean ± SD, no statistics; repeat on a second day for that. A well without LPS that
+> is clearly positive in the ELISA is contaminated.
+>
+> > [!IMPORTANT]
+> > **To verify:** the lab SOP polarizes for 24 h after a 24 h attachment and a PBS
+> > wash; the course polarizes 19 h from seeding. If no polarizer shows an effect,
+> > repeat E4 with the SOP timing before changing the doses.
+>
+> ### E5 Vehicle tolerance, DMSO and ethanol
+>
+> Answers whether 0.1% DMSO or ethanol, the vehicle of dexamethasone, ATRA and PGE2 in
+> C2, changes the cells; 0.5% is the safety margin. Same timing and readouts as E4,
+> without polarizer. Three 12-well plates: plate 1 without LPS, plate 2 with LPS,
+> plate 3 for ethanol 0.5% and the wells without cells.
+>
+> ![E5 plate map: three 12-well plates, no solvent, DMSO 0.1% and 0.5%, ethanol 0.1% in columns 1 to 4 of plates 1 (no LPS) and 2 (+ LPS), ethanol 0.5% and medium-only wells on plate 3](figures/C2exp_E5_12well.svg)
+>
+> Day 0, afternoon
+>
+> 1. Count the stock flask (C1) and dilute to 2.6 × 10^5 live cells/mL in complete
+>    medium: 38 mL, 9.9 × 10^6 live cells (one or two T75 at 70–80%).
+> 2. Seeding suspensions, 7 mL each, mixed by inverting. Every tube gets 35 µL of
+>    additive, so all hold the same number of cells. DMSO and ethanol undiluted,
+>    cell-culture grade; pipette slowly and rinse the tip in the suspension.
+>
+>    | Suspension | Cells at 2.6 × 10^5/mL | DMSO | Ethanol | Medium | Final | Wells |
+>    |---|---|---|---|---|---|---|
+>    | E5-S1 no solvent | 6,965 µL | – | – | 35 µL | 0 | col 1 of plates 1 and 2 |
+>    | E5-S2 DMSO 0.1% | 6,965 µL | 7 µL | – | 28 µL | 0.1% | col 2 of plates 1 and 2 |
+>    | E5-S3 DMSO 0.5% | 6,965 µL | 35 µL | – | – | 0.5% | col 3 of plates 1 and 2 |
+>    | E5-S4 ethanol 0.1% | 6,965 µL | – | 7 µL | 28 µL | 0.1% | col 4 of plates 1 and 2 |
+>    | E5-S5 ethanol 0.5% | 6,965 µL | – | 35 µL | – | 0.5% | cols 1 and 2 of plate 3 |
+>
+>    Plate 1 mL per well (2.6 × 10^5 cells); plate 3, col 3 gets 1 mL medium without
+>    cells. Rock in a cross pattern (C1). Record the time.
+> 3. Incubate at **`37 °C, 5% CO2, about 19 h`**.
+>
+> Day 1, 09:00
+>
+> 4. Photograph one field per well at 10×.
+> 5. LPS L1: 2 µL LPS stock (2.5 mg/mL) + 498 µL medium = 10,000 ng/mL, vortexed.
+>    Challenge tubes, 3,500 µL each (3 wells of 1 mL plus extra), with the same
+>    solvent as at seeding; solvent first, L1 last:
+>
+>    | Tube | Medium | DMSO | Ethanol | L1 | Medium instead of L1 | Onto |
+>    |---|---|---|---|---|---|---|
+>    | E5-T1 no solvent | 3,465 µL | – | – | – | 35 µL | plate 1, col 1 |
+>    | E5-T2 no solvent + LPS | 3,465 µL | – | – | 35 µL | – | plate 2, col 1 |
+>    | E5-T3 DMSO 0.1% | 3,461.5 µL | 3.5 µL | – | – | 35 µL | plate 1, col 2 |
+>    | E5-T4 DMSO 0.1% + LPS | 3,461.5 µL | 3.5 µL | – | 35 µL | – | plate 2, col 2 |
+>    | E5-T5 DMSO 0.5% | 3,447.5 µL | 17.5 µL | – | – | 35 µL | plate 1, col 3 |
+>    | E5-T6 DMSO 0.5% + LPS | 3,447.5 µL | 17.5 µL | – | 35 µL | – | plate 2, col 3 |
+>    | E5-T7 ethanol 0.1% | 3,461.5 µL | – | 3.5 µL | – | 35 µL | plate 1, col 4 |
+>    | E5-T8 ethanol 0.1% + LPS | 3,461.5 µL | – | 3.5 µL | 35 µL | – | plate 2, col 4 |
+>    | E5-T9 ethanol 0.5% | 3,447.5 µL | – | 17.5 µL | – | 35 µL | plate 3, col 1 |
+>    | E5-T10 ethanol 0.5% + LPS | 3,447.5 µL | – | 17.5 µL | 35 µL | – | plate 3, col 2 |
+>
+>    Final: solvent as at seeding, LPS 100 ng/mL (or the dose E3 chose). Half
+>    microlitres can be rounded to the next microlitre. The wells without cells get
+>    1 mL fresh medium.
+> 6. Remove the medium, do not wash, add 1 mL per well. Incubate
+>    **`37 °C, 5% CO2, 16 h`**. Coat the ELISA plate at 16:30 (C5).
+>
+> Day 2, 09:00
+>
+> 7. Photograph one field per well at 10×.
+> 8. Supernatant and cells as in E4, steps 9 and 10, labelled with "E5" (e.g.
+>    "E5 P1 B2 DMSO 0.1% 2027-03-03"). The wells without cells give supernatant only.
+> 9. ELISA (C5): wells without LPS neat, LPS wells 1:5 `[TODO: confirm in the first
+>    run]`. 33 wells plus the standard curve in duplicate: one ELISA plate, or the
+>    free wells of the E4 plate if both run on the same day.
+> 10. qPCR (X01, steps 2 to 8) on every lysate: Nos2 (the LPS response); Gapdh and
+>     Rps29 (housekeepers, the cell-number check). ΔΔCt against no solvent without
+>     LPS. 30 lysates × 3 genes in duplicate plus controls: one 384-well plate.
+>
+> What each condition should show:
+>
+> | Condition | Plate, col | Why | IL-6 (ELISA) | Genes (qPCR) |
+> |---|---|---|---|---|
+> | No solvent, no LPS | 1, col 1 | reference | baseline | reference (1) |
+> | No solvent + LPS | 2, col 1 | reference for the LPS response | high | Nos2 up |
+> | DMSO 0.1%, no LPS | 1, col 2 | C2 vehicle dose (dexamethasone, ATRA): does the solvent act alone? | baseline | as no solvent |
+> | DMSO 0.1% + LPS | 2, col 2 | does the solvent change the LPS response? | within 20% of no solvent + LPS | as no solvent + LPS |
+> | DMSO 0.5%, no LPS | 1, col 3 | five times the C2 dose: safety margin | baseline | as no solvent |
+> | DMSO 0.5% + LPS | 2, col 3 | as above, with LPS | within 20%; may drop | as no solvent + LPS; may drop |
+> | Ethanol 0.1%, no LPS | 1, col 4 | C2 vehicle dose (PGE2): does the solvent act alone? | baseline | as no solvent |
+> | Ethanol 0.1% + LPS | 2, col 4 | does the solvent change the LPS response? | within 20% of no solvent + LPS | as no solvent + LPS |
+> | Ethanol 0.5%, no LPS | 3, col 1 | safety margin | baseline | as no solvent |
+> | Ethanol 0.5% + LPS | 3, col 2 | as above, with LPS | within 20%; may drop | as no solvent + LPS; may drop |
+> | Medium, no cells | 3, col 3 | contamination; ELISA background | below the lowest standard | none |
+>
+> A solvent percentage passes if the LPS-induced IL-6 is within 20% of the no-solvent
+> wells `[TODO: threshold to agree with the course lead]`, Nos2 is within the
+> no-solvent wells, and morphology is unchanged. RNA yield (NanoDrop) and housekeeper
+> Cp are the cell-number check: a solvent that kills cells gives less RNA and a later
+> housekeeper Cp.
+>
+> ### E6 PAMP menu and TAK-242
+>
+> Run when the C4 reagents have arrived. On M(-) cells, in the E3 format and timing,
+> triplicates, IL-6 at 16 h.
+>
+> 1. Stimuli at the C4 working concentrations: LPS 100 ng/mL, Pam3CSK4 1 µg/mL,
+>    poly(I:C) 10 µg/mL, R848 1 µg/mL, CpG 1826 1 µM, zymosan 10 µg/mL; vehicle.
+> 2. TAK-242 1 µM or 0.1% DMSO, added **`1 h`** before LPS and Pam3CSK4.
+> 3. Passes if each PAMP gives IL-6 above the vehicle, TAK-242 removes the LPS signal
+>    and leaves the Pam3CSK4 signal. A PAMP that gives nothing on J774A.1 comes off
+>    the C4 menu.
+>
+> ### Controls
+>
+> - Medium-only wells on every 96-well plate, and on plate 3 of E5: contamination of
+>   medium or reagents.
+> - Vehicle wells (PBS for cytokines, medium for LPS, solvent for E5 and E6).
+> - M(-) + LPS (E3, E4, E6) and no solvent + LPS (E5): the positive control all
+>   comparisons use.
+> - qPCR: no-RT control per sample, no-template control per primer pair (X01).
+>
+> ### Checkpoints
+>
+> - After detachment: single cells, viability above 90% (C1). Below that, note it.
+> - 19 h after seeding: even monolayer; the confluence is the number C1 asks for.
+> - E3, day 2: LPS 100 wells visibly activated before harvest; if not, ask before
+>   harvesting.
+>
+> ### Known failure modes
+>
+> - Polymyxin B tubes no different from LPS: PMB added without the 30 min
+>   pre-incubation, or LPS dose above what 10 µg/mL neutralises.
+> - No polarizer effect: cytokine inactive (freeze-thawed aliquot, diluted in PBS
+>   without vortexing), or the 19 h polarization too short (see E4 callout).
+>
+> ### Output
+>
+> Per experiment, into the notebook and back into the protocol line it answers:
+>
+> - E3: IL-6 per LPS dose with and without polymyxin B, the chosen course dose, the
+>   plot of IL-6 against log LPS; tidy CSV and the output of
+>   `code/elisa/elisa_standard_curve.R`.
+> - E4: IL-6 per condition and fold changes; Cp table and ΔΔCt per gene and
+>   condition; NanoDrop values; freezer positions of the lysates and the frozen
+>   supernatants; photographs before challenge and before harvest; which polarizers
+>   stay on the menu.
+> - E5: the same for the solvent conditions; which solvent percentages pass.
+> - E6: IL-6 per condition and fold changes, photographs before challenge and
+>   before harvest; which PAMPs stay on the menu.
+>
+> Commit one experiment at a time, with the date and the key value in the message.
+>
+> ### Open items with no bench experiment
+>
+> Not answered by this page, listed so they are not forgotten: J774A.1 lab SOP;
+> mycoplasma test date of the stock (C1); suppliers and catalogue numbers of the
+> polarizers, PAMPs and LPS (C2, C4); TNF kit (C5); RNA kit and primer sequences
+> (X01); Griess reagent (X04); MTT reagents and the GloMax filters (X05); flow
+> titration times and facility slots (C3).
+>
+> ---
+>
 > <!-- file: protocols/C2_polarization.md -->
 >
 > ## C2 Polarization of J774A.1: the menu
@@ -1093,6 +1762,9 @@ this course.
 >   catalogue number of the lab's stock]`
 > - Complete medium, warm (recipe in C1); DPBS, warm
 > - 1.5 mL tubes for the 100× stocks, 5 mL or 15 mL tubes for the master mixes
+> - For the frozen samples: 1.5 mL tubes for the supernatants, RNase-free tubes,
+>   cold DPBS and RNA lysis buffer `[TODO: the lab's RNA SOP]` for the qPCR wells,
+>   a −80 °C box
 > - Vortex
 >
 > ### Before you start
@@ -1101,6 +1773,9 @@ this course.
 >   plate, 6- or 12-well): vehicle, M(pol), LPS control, one well each, and a second set
 >   for the FMOs and the unstained and live/dead controls of C3. Week 3 (96-well, C4): the six conditions of the
 >   challenge in triplicate plus the inhibitor wells.
+> - qPCR in week 2: add one 24-well per condition (vehicle, M(pol), LPS control) to
+>   the plate map, at 1.2 × 10^5 cells in 500 µL (C1). The 6-well goes to flow
+>   cytometry; a 96-well gives too little RNA for X01.
 > - Stimuli are added as 100× stocks to the seeding suspension, 1 part in 100, so
 >   every well gets the same volume of additive and no medium change is needed.
 > - Vortex the LPS vial before use and between every dilution step: LPS aggregates.
@@ -1134,8 +1809,33 @@ this course.
 > > Rock the plate in a cross pattern; do not swirl.
 >
 > 5. Incubate overnight at **`37 °C, 5% CO2, about 19 h`**.
-> 6. Wednesday 09:00, week 2: harvest for flow cytometry (C3). Week 3: the challenge
->    goes onto the polarized cells (C4); the polarizer stays in the well.
+> 6. Wednesday 09:00, week 2: freeze the supernatant for the ELISA (step 7) and lyse
+>    the qPCR wells (step 8) first, then harvest for flow cytometry (C3). Week 3: the
+>    challenge goes onto the polarized cells (C4); the polarizer stays in the well.
+>    The supernatants and lysates after the challenge are frozen in C4 (steps 5 to 7).
+> 7. Supernatant for the ELISA, week 2, from the 6-well of each condition before C3
+>    scrapes it: take 1 mL of the medium into a labelled 1.5 mL tube and centrifuge
+>    **`900 × g, 5 min`**. Transfer the cleared supernatant without touching the
+>    pellet into three tubes of about 300 µL: one per ELISA run, plus a reserve.
+>    Label: condition, "C2 wk2", date. Freeze at **`−80 °C`** until the ELISA (C5);
+>    −20 °C is fine for a few days. One freeze-thaw at most.
+> 8. Cells for qPCR, week 2, from the extra 24-well of each condition (see Before you
+>    start): aspirate the medium, wash once with 500 µL cold DPBS, add RNA lysis
+>    buffer `[TODO: kit and volume per well, the lab's RNA SOP]`, pipette up and down
+>    over the whole well, and transfer the lysate to a labelled RNase-free tube.
+>    Freeze at **`−80 °C`**; the RNA is isolated later (X01, from step 2). Record the
+>    box position of every tube.
+>
+> > [!WARNING]
+> > Lyse before you freeze. Cells frozen without lysis buffer, as a pellet or in the
+> > well, lose their RNA as they thaw. Work one condition at a time: a washed well
+> > left without liquid dries out within minutes.
+>
+> > [!TIP]
+> > For the ELISA, thaw the supernatants on ice, mix, and centrifuge
+> > **`900 × g, 5 min`** again before loading: freezing precipitates debris that
+> > sticks to the ELISA plate. Expect little IL-6 without a challenge: only the LPS
+> > control should be clearly positive (see C2 experimental, E4).
 >
 > ### Controls
 >
@@ -1165,8 +1865,9 @@ this course.
 >
 > ### Output
 >
-> Plate map with the plating time, lot numbers and dilution tubes of the stimuli, and
-> the photograph of each condition on Wednesday morning.
+> Plate map with the plating time, lot numbers and dilution tubes of the stimuli, the
+> photograph of each condition on Wednesday morning, and the freezer positions of the
+> supernatants and lysates.
 >
 > ---
 >
@@ -1501,7 +2202,7 @@ this course.
 > - Necrotic lysate: scrape 10^6 of your own cells into 1 mL medium, freeze at −80 °C
 >   and thaw at 37 °C three times, centrifuge **`900 × g, 5 min`**, keep the supernatant
 >   on ice and use it the same day at 1:10.
-> - The ELISA plates are coated on Wednesday at 16:30 (C5), 30 min at the bench, so
+> - The ELISA plates are coated on Wednesday at 15:30 (C5), 30 min at the bench, so
 >   that they are ready on Thursday morning.
 >
 > ### Procedure
@@ -1585,7 +2286,7 @@ this course.
 > | Hands-on time | 3–4 h, with incubation waits, plus coating the day before |
 > | Wall-clock time | 2 days (coating overnight) |
 > | Resources | plate reader (450 nm; the lab uses a Promega GloMax Discover), multichannel pipette, plate washer or wash bottle, bench space |
-> | Depends on | C4 supernatants (overnight default, 6 h alternative); plates coated on Wednesday 16:30 |
+> | Depends on | C4 supernatants (overnight default, 6 h alternative); plates coated on Wednesday 15:30 |
 > | Lab SOP | Zindel lab "RAW 264.7 polarisation" (v1.0, 2025-12-08), harvesting section (written for RAW 264.7, applied to J774A.1), and the kit insert of the Invitrogen Mouse IL-6 Uncoated ELISA Kit (88-7064-88). The kit insert wins over this page. |
 >
 > ### Purpose
@@ -1603,7 +2304,7 @@ this course.
 > A group that wants robust data picks IL-6. The mouse IL-6 kit is in stock, the TNF kit
 > is pre-bought; another cytokine can be ordered if its kit arrives in time.
 >
-> In the course rhythm the plates are coated on Wednesday at 16:30 of week 3 (30 min at
+> In the course rhythm the plates are coated on Wednesday at 15:30 of week 3 (30 min at
 > the bench, overnight at 4 °C), blocking and samples run on Thursday morning, the
 > 3.5 h of incubations are used for the next steps and the dry lab, and detection and
 > read-out follow from 15:00.
@@ -2770,6 +3471,7 @@ this course.
 > | Folder | Purpose | Input | Output |
 > |---|---|---|---|
 > | [`elisa/`](elisa/README.md) | Four-parameter logistic standard curve, concentration table, plots by condition (C5). Runs on the lab's IL-6 example data | tidy CSV (one row per well) | `elisa_results.csv`, `elisa_summary.csv`, figure |
+> | [`growth/`](growth/doubling_time.R) | Doubling time and lag of J774A.1 from the 6-well counts of C1 experimental, E1 (E2) | `growth/data/C1exp_E1_counts.csv` (one row per well) | per-well and summary tables, doubling time, figure in `growth/output/` |
 > | [`flow/`](flow/panel_spectra.R) | Emission spectra of the flow panels by laser with the detector filters, and a theoretical spillover matrix (C3, X02) | public spectra from FPbase, downloaded by the script | four figures in `protocols/figures/`, matrices as CSV in `flow/output/` |
 > | [`scrnaseq/`](scrnaseq/README.md) | Experiment 2, three parts (below), five scripts; run from GEO in about 3 min | GEO matrices and a published signature table, downloaded by the scripts | figures, Seurat objects, scores |
 >
@@ -2915,19 +3617,19 @@ F27.2, where each group has its own laminar flow hood reserved all day, every da
 
 ### Week 1: orientation (Thu 18 - Fri 19 March 2027)
 
-![Week 1: orientation (Thu 18 - Fri 19 March 2027)](stuff/figures/schedule/week-1.svg?v=f413a645)
+![Week 1: orientation (Thu 18 - Fri 19 March 2027)](stuff/figures/schedule/week-1.svg?v=1371e8cf)
 
 ### Week 2: polarize and characterize (Tue 23 - Thu 25 March 2027)
 
-![Week 2: polarize and characterize (Tue 23 - Thu 25 March 2027)](stuff/figures/schedule/week-2.svg?v=048d8869)
+![Week 2: polarize and characterize (Tue 23 - Thu 25 March 2027)](stuff/figures/schedule/week-2.svg?v=45ef4454)
 
 ### Week 3: polarize and challenge (Tue 6 - Fri 9 April 2027)
 
-![Week 3: polarize and challenge (Tue 6 - Fri 9 April 2027)](stuff/figures/schedule/week-3.svg?v=c2e0e2bc)
+![Week 3: polarize and challenge (Tue 6 - Fri 9 April 2027)](stuff/figures/schedule/week-3.svg?v=98635a71)
 
 ### Week 4: close the story (Tue 13 - Fri 16 April 2027)
 
-![Week 4: close the story (Tue 13 - Fri 16 April 2027)](stuff/figures/schedule/week-4.svg?v=3b0647a7)
+![Week 4: close the story (Tue 13 - Fri 16 April 2027)](stuff/figures/schedule/week-4.svg?v=c7ab9afb)
 
 <!-- schedule:end -->
 

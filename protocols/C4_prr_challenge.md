@@ -92,7 +92,7 @@ Another cytokine on request, if its kit arrives in time.
 - Necrotic lysate: scrape 10^6 of your own cells into 1 mL medium, freeze at −80 °C
   and thaw at 37 °C three times, centrifuge **`900 × g, 5 min`**, keep the supernatant
   on ice and use it the same day at 1:10.
-- The ELISA plates are coated on Wednesday at 16:30 (C5), 30 min at the bench, so
+- The ELISA plates are coated on Wednesday at 15:30 (C5), 30 min at the bench, so
   that they are ready on Thursday morning.
 
 ## Procedure

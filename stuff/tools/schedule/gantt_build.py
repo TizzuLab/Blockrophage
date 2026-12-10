@@ -32,10 +32,19 @@ HERE = Path(__file__).resolve().parent
 XLSX = HERE / "Blockcourse_Gantt_FS2027.xlsx"
 
 # ---------------------------------------------------------------- styles
-FILL = {  # must match the Legend sheet, column A
-    "PLENARY": "1F4E5F", "FACILITY": "8B1E3F", "EXP1": "C6E0B4", "EXP3": "BDD7EE",
-    "DRY": "FFE699", "POSTER": "D9C3E9", "EXT": "F8CBAD", "BUFFER": "EDEDED",
+FILL = {  # written into the Legend sheet, column A, by main()
+    "PLENARY": "1F4E5F", "FACILITY": "8B1E3F", "WET": "BDD7EE", "DRY": "FFE699", "BUFFER": "EDEDED",
 }
+# Since 2026-12-10 two colours for the students' own work: every wet-lab unit is blue (all led
+# by Franziska Ampenberger), every dry-lab and desk unit is yellow (poster work included).
+LEGEND = [  # (row, kind, text); the README label is the text before the first ":" or " ("
+    (5, "PLENARY", "Plenary, lecture, debrief (fixed; debrief 16:30 with Joel Zindel)"),
+    (6, "FACILITY", "Facility slot: cytometer, facility lecture (fixed, reserved)"),
+    (7, "WET", "Wet lab (Franziska Ampenberger; incl. wet-lab nerd factor)"),
+    (8, "DRY", "Dry lab and desk work, poster"),
+    (9, "BUFFER", "Buffer / free"),
+]
+LEGEND_CLEAR = [10, 11, 12]  # rows of the old seven-colour legend
 FONT_RGB = {"PLENARY": "FFFFFF", "FACILITY": "FFFFFF", "BUFFER": "5A5A5A"}
 BOLD = {"PLENARY", "FACILITY"}
 HEADER_FILL, META_FILL = "F2F2F2", "FAFAFA"
@@ -47,12 +56,13 @@ FIRST_HOUR_ROW = HEADER_ROWS + 1
 
 SUBTITLE = ("Dark cells in bold are plenary and mandatory. Everything else is the default plan for "
             "all four groups; each group has its own hood all day, so bench work may shift with your "
-            "supervisors' agreement. Lectures and dry lab: conference room HPL F22. Bench: HPL F27.2.")
+            "supervisors' agreement. Blue: wet lab (Franziska Ampenberger). Yellow: dry lab. Every day closes "
+            "with a debrief with Joel Zindel at 16:30. Lectures and dry lab: conference room HPL F22. Bench: HPL F27.2.")
 
 LUNCH = (12, 1, "Lunch", "BUFFER")
 OTHER = (8, 4, "Your other lectures (not course time)", "BUFFER")
 SELF_STUDY = (8, 1, "Self-study: reading for the day, notebook, group branch", "BUFFER")
-CUTTING_EDGE = (16, 1, "Cutting Edge Immunology Seminar 16:30-17:30 (tbd)", "PLENARY")
+DEBRIEF = (16, 1, "16:00-16:30: finish and tidy up. 16:30-17:00: daily debrief with Joel Zindel: results of the day, problems, plan for tomorrow", "PLENARY")
 HOODS = "4 hoods HPL F27.2, one per group, available at all times."
 F22 = "Conference room HPL F22 for lectures and dry lab."
 
@@ -63,41 +73,41 @@ SPEC = [
   ("Thu 18 Mar", False, [(9,2,"Welcome address and introductory lecture: macrophages, why they matter, why we do what we do (Joel Zindel), 09:00-10:15","PLENARY"),
    (11,1,"Working in the lab and biosafety (Tea Kocijan), 10:30-12:00: Q&A, then the admission sheet (safety and data) is signed","PLENARY"),LUNCH,
    (13,1,"Introduction of the supervisors (what they do and why) and group formation","PLENARY"),
-   (14,3,"Experiment planning with your supervisors: hand-draw the pathway you will test (ligand, receptor, output, how an inhibitor proves it, where the polarizer acts), pick your polarizer, stimulus and cytokine (C2, C4, C5) and your extension. Read C1 and C3 for Friday and Tuesday.","DRY")],
+   (14,2,"Experiment planning with your supervisors: hand-draw the pathway you will test (ligand, receptor, output, how an inhibitor proves it, where the polarizer acts), pick your polarizer, stimulus and cytokine (C2, C4, C5) and your extension. Read C1 and C3 for Friday and Tuesday.","DRY"),DEBRIEF],
    "Rooms, safety officer. Signed admission sheets collected at 12:00. Supervisors sit with their group from 14:00.", F22),
-  ("Fri 19 Mar", False, [(9,3,"Hands-on cell culture with the staff culture: hood and sterile technique, microscope, C1 scrape, count, split and seed, cell counter. Then C1: thaw and seed your group's stock flask (course passage 0). Lab tour.","EXP1"),LUNCH,
-   (13,4,"Working with git and RStudio, step by step with the supervisors: GitHub account, install R, RStudio and Git if you did not at home, token, clone the course repository from RStudio, switch to your group's branch, open the ELISA script and run it. Then the first commit: a new text file in notebooks/ with your first notes, saved under a name you like, committed as \"hello world\" and pushed to your branch. Then the rest of the environment with your AI tool. Group plan (the drawing and your menu choices) committed to the group branch at 17:00.","DRY")],
-   "One low-passage vial per group. Supervisors carry the stock flasks over the weekend and the break: split every 2 to 3 days, course passage counted from this thaw. Afternoon: one supervisor per two laptops; the 08:00 slot is the installation help desk for latecomers. Collect the plans at 17:00.",
+  ("Fri 19 Mar", False, [(9,3,"Hands-on cell culture with the staff culture: hood and sterile technique, microscope, C1 scrape, count, split and seed, cell counter. Then C1: thaw and seed your group's stock flask (course passage 0). Lab tour.","WET"),LUNCH,
+   (13,3,"Working with git and RStudio, step by step with the supervisors: GitHub account, install R, RStudio and Git if you did not at home, token, clone the course repository from RStudio, switch to your group's branch, open the ELISA script and run it. Then the first commit: a new text file in notebooks/ with your first notes, saved under a name you like, committed as \"hello world\" and pushed to your branch. Then the rest of the environment with your AI tool. Group plan (the drawing and your menu choices) committed to the group branch by 16:30.","DRY"),DEBRIEF],
+   "One low-passage vial per group. Supervisors carry the stock flasks over the weekend and the break: split every 2 to 3 days, course passage counted from this thaw. Afternoon: one supervisor per two laptops; the 08:00 slot is the installation help desk for latecomers. Collect the plans at 16:30.",
    HOODS+" Cell counter. "+F22+" Own laptops, Wi-Fi.")]),
  dict(n=2, title="Week 2: polarize and characterize (Tue 23 - Thu 25 March 2027)", days=[
-  ("Tue 23 Mar", True, [OTHER,LUNCH,(13,2,"C1 and C2: plate cells from your stock with the polarizer already in the seeding suspension. Vehicle control, M(pol) and LPS control on the flow plate (6- or 12-well). Plate-and-polarize in one step, about 19 h. Wet-lab goal: plate at a defined density with a stimulus.","EXP1"),(15,2,"Dry lab: scRNA-seq part 1, download and load the data, QC figure. If the bench runs over, the dry lab moves home.","DRY")],
+  ("Tue 23 Mar", True, [OTHER,LUNCH,(13,2,"C1 and C2: plate cells from your stock with the polarizer already in the seeding suspension. Vehicle control, M(pol) and LPS control on the flow plate (6- or 12-well). Plate-and-polarize in one step, about 19 h. Wet-lab goal: plate at a defined density with a stimulus.","WET"),(15,1,"Dry lab: scRNA-seq part 1, download and load the data, QC figure. If the bench runs over, the dry lab moves home.","DRY"),DEBRIEF],
    "Stock flasks counted per group at 12:30. Polarizers, vehicle and LPS at working concentration; plate maps checked before anyone pipettes.", HOODS+" Cell counter."),
-  ("Wed 24 Mar", False, [(9,1,"Facility lecture: flow cytometry and FlowJo (Florian Mair) [TODO: confirm slot]","FACILITY"),(10,2,"C3 Harvest the adherent cells, count, viability dye, Fc block, surface stain","EXP1"),LUNCH,
-   (13,2,"C3 continued: fix and perm, intracellular CD206 and Arg1, store at 4 °C until acquisition. Wet-lab goal: harvest, staining, fixation. Staining plan and FMOs in the notebook.","EXP1"),(15,2,"Dry lab: scRNA-seq part 1 continued; poster: draft the introduction. If the bench runs over, the dry lab moves home.","DRY")],
+  ("Wed 24 Mar", False, [(9,1,"Facility lecture: flow cytometry and FlowJo (Florian Mair) [TODO: confirm slot]","FACILITY"),(10,2,"C3 Harvest the adherent cells, count, viability dye, Fc block, surface stain","WET"),LUNCH,
+   (13,2,"C3 continued: fix and perm, intracellular CD206 and Arg1, store at 4 °C until acquisition. Wet-lab goal: harvest, staining, fixation. Staining plan and FMOs in the notebook.","WET"),(15,1,"Dry lab: scRNA-seq part 1 continued; poster: draft the introduction. If the bench runs over, the dry lab moves home.","DRY"),DEBRIEF],
    "Antibody panel, viability dye, fix/perm buffers, compensation beads. Nothing in the incubator but the stock flasks.", HOODS+" Cooled centrifuge. Fridge. "+F22),
   ("Thu 25 Mar", False, [(9,3,"C3 Acquisition at the facility, two batches of 1.5 h, two groups each [TODO: reservation]","FACILITY"),LUNCH,(13,3,"FlowJo session: gating, FMOs, export statistics; the first figure [TODO: check with Florian Mair the available teaching seats]. Wet-lab goal: acquisition and gating.","FACILITY"),
-   (16,1,"Journal club 1 and debrief in one session: did the polarizer do what the menu says on this readout? Stick or pivot; decision in the group branch","PLENARY")],
+   (16,1,"16:00-16:30: journal club 1. 16:30-17:00: debrief with Joel Zindel: did the polarizer do what the menu says on this readout? Stick or pivot; decision in the group branch","PLENARY")],
    "Escort the groups to the facility. Stock flasks: split, two or three backup vials to -80 per group, carried over the break by the staff. Easter: no course.", "Cytometer: 2 slots of 1.5 h [TODO: facility]. "+F22+" FlowJo seats [TODO].")]),
  dict(n=3, title="Week 3: polarize and challenge (Tue 6 - Fri 9 April 2027)", days=[
-  ("Tue 6 Apr", True, [OTHER,LUNCH,(13,3,"C1 and C2: plate from your stock (carried over the break) with the chosen polarizer, own approach or the standard that worked. 96-well for supernatants, extra wells for lysates. Passage the stock.","EXP3"),CUTTING_EDGE],
+  ("Tue 6 Apr", True, [OTHER,LUNCH,(13,3,"C1 and C2: plate from your stock (carried over the break) with the chosen polarizer, own approach or the standard that worked. 96-well for supernatants, extra wells for lysates. Passage the stock.","WET"),DEBRIEF],
    "Stock flasks counted at 12:30. Polarizers, stimuli, inhibitors, LPS at working concentration. Plate maps checked.", HOODS+" Plate centrifuge."),
-  ("Wed 7 Apr", False, [(9,3,"C4 Challenge: your stimulus, optional inhibitor (TAK-242 1 h before, polymyxin B premixed), LPS on M(-) as everyone's control. Default: overnight, IL-6. Alternative: 6 h, TNF, harvest 15:00. Wet-lab goal: stimulate with inhibitor logic.","EXP3"),LUNCH,
-   (13,1,"Lecture: single-cell transcriptomics for immunologists, what a signature score means (tbd)","PLENARY"),(14,2,"Dry lab during the challenge: scRNA-seq part 2, markers of the macrophage clusters and the M1/M2 scores. TNF groups: harvest at 15:00, supernatants and lysates to the freezer.","DRY"),(16,1,"16:30: coat the ELISA plates with capture antibody, overnight at 4 \u00b0C (C5), 30 min at the bench","EXP3")],
+  ("Wed 7 Apr", False, [(9,3,"C4 Challenge: your stimulus, optional inhibitor (TAK-242 1 h before, polymyxin B premixed), LPS on M(-) as everyone's control. Default: overnight, IL-6. Alternative: 6 h, TNF, harvest 15:00. Wet-lab goal: stimulate with inhibitor logic.","WET"),LUNCH,
+   (13,1,"Lecture: single-cell transcriptomics for immunologists, what a signature score means (tbd)","PLENARY"),(14,1,"Dry lab during the challenge: scRNA-seq part 2, markers of the macrophage clusters and the M1/M2 scores.","DRY"),(15,1,"15:00: TNF groups harvest, supernatants and lysates to the freezer. 15:30: all groups coat the ELISA plates with capture antibody, overnight at 4 \u00b0C (C5), 30 min at the bench; then dry lab until the debrief.","WET"),DEBRIEF],
    "Ligands, inhibitors and vehicle ready; -20 space and labelled tubes. Lysis buffers for RNA and protein.", HOODS+" "+F22),
-  ("Thu 8 Apr", False, [(9,1,"C4 Harvest (overnight groups): supernatants in aliquots, cells as RNA or protein lysate to the freezer","EXP3"),(10,2,"C5 ELISA: blocking, standards, samples; dry lab in the incubations","EXP3"),LUNCH,
-   (13,2,"Dry lab during the ELISA incubations: the assay waits for 3.5 h in total, which is used to prepare the next steps and for dry lab (scRNA-seq part 2). The split of wet and dry lab may shift a little.","DRY"),(15,2,"C5 ELISA: detection and read-out; first look at the numbers. Passage the stock. Wet-lab goal: an ELISA from coating to concentration.","EXP3")],
+  ("Thu 8 Apr", False, [(9,1,"C4 Harvest (overnight groups): supernatants in aliquots, cells as RNA or protein lysate to the freezer","WET"),(10,2,"C5 ELISA: blocking, standards, samples; dry lab in the incubations","WET"),LUNCH,
+   (13,2,"Dry lab during the ELISA incubations: the assay waits for 3.5 h in total, which is used to prepare the next steps and for dry lab (scRNA-seq part 2). The split of wet and dry lab may shift a little.","DRY"),(15,1,"C5 ELISA: detection and read-out by 16:30 [TODO: check the timing with Franziska Ampenberger]; first look at the numbers. Passage the stock. Wet-lab goal: an ELISA from coating to concentration.","WET"),DEBRIEF],
    "ELISA reagents, plate reader booked. Flow on challenged cells only if a group found a slot in the regular booking.", "Plate reader (450 nm). "+HOODS+" "+F22),
-  ("Fri 9 Apr", False, [(9,3,"ELISA analysis: standard curve, concentrations. Flow statistics from week 2 in R. scRNA-seq part 2 continued.","DRY"),LUNCH,(13,3,"Poster: what the story has and what it is missing; week 4 plan agreed with your supervisor (repeat, add, or wrap up)","POSTER"),(16,1,"Debrief Exp 3: results and week 4 decisions","PLENARY")],
+  ("Fri 9 Apr", False, [(9,3,"ELISA analysis: standard curve, concentrations. Flow statistics from week 2 in R. scRNA-seq part 2 continued.","DRY"),LUNCH,(13,3,"Poster: what the story has and what it is missing; week 4 plan agreed with your supervisor (repeat, add, or wrap up)","DRY"),(16,1,"16:00-16:30: finish and tidy up. 16:30-17:00: debrief with Joel Zindel: Exp 3 results and week 4 decisions","PLENARY")],
    "Stock flasks: keep or freeze according to each group's week 4 plan.", F22+" "+HOODS)]),
  dict(n=4, title="Week 4: close the story (Tue 13 - Fri 16 April 2027)", days=[
-  ("Tue 13 Apr", True, [OTHER,LUNCH,(13,3,"Optional, as agreed on 9 April: repeat the polarization or the challenge, or a further experiment. Or dry lab: finish the in silico part and the poster. Never at the cost of wrapping up.","EXT"),CUTTING_EDGE],
+  ("Tue 13 Apr", True, [OTHER,LUNCH,(13,3,"Nerd factor (optional, as agreed on 9 April): repeat the polarization or the challenge, or a further experiment. Or dry lab: finish the in silico part and the poster. Never at the cost of wrapping up.","WET"),DEBRIEF],
    "Reagents for the agreed repeats or extensions. Stock flasks for the groups that plate.", HOODS+" Extension-specific instruments as agreed. "+F22),
-  ("Wed 14 Apr", False, [(9,3,"Optional harvest and ELISA for groups at the bench; otherwise poster: figures and legends","EXT"),LUNCH,(13,3,"Wrap up: code, figures and poster; scRNA-seq part 3, your own signature for the poster","POSTER"),(16,1,"Publish or perish: a critical discussion on scientific integrity and output metrics","PLENARY")],
+  ("Wed 14 Apr", False, [(9,3,"Nerd factor (optional): harvest and ELISA for groups at the bench; otherwise poster: figures and legends","WET"),LUNCH,(13,3,"Wrap up: code, figures and poster; scRNA-seq part 3, your own signature for the poster","DRY"),(16,1,"Publish or perish with Joel Zindel: a critical discussion on scientific integrity and output metrics, 16:00-17:00; it doubles as the day's debrief","PLENARY")],
    "Poster template distributed. Plate reader for the groups that ran an ELISA.", HOODS+" "+F22),
-  ("Thu 15 Apr", False, [(9,3,"Wrap up: code, figures and poster, with your supervisor. Print when ready (signprint.ch); the PDF goes to the group branch first","POSTER"),LUNCH,(13,4,"Wrap up, continued: code, figures, poster, group branch. Stock flask frozen or discarded.","POSTER")],
+  ("Thu 15 Apr", False, [(9,3,"Wrap up: code, figures and poster, with your supervisor. Print when ready (signprint.ch); the PDF goes to the group branch first","DRY"),LUNCH,(13,3,"Wrap up, continued: code, figures, poster, group branch. Stock flask frozen or discarded.","DRY"),DEBRIEF],
    "Poster boards ready. Exam papers printed. Course evaluation goes out as a written survey.", F22+" Poster boards."),
-  ("Fri 16 Apr", False, [(9,1,"Lab cleaning","DRY"),(10,2,"Finish the group branch; poster pickup, self-service","DRY"),LUNCH,(13,1,"Written exam, individual [TODO: duration and room]","PLENARY"),
-   (14,2,"Poster session: presentations and discussion; prize","PLENARY"),(16,1,"Open 360° feedback round: closes the poster session and opens the apéro","PLENARY")],
+  ("Fri 16 Apr", False, [(9,1,"Lab cleaning","WET"),(10,2,"Finish the group branch; poster pickup, self-service","DRY"),LUNCH,(13,1,"Written exam, individual [TODO: duration and room]","PLENARY"),
+   (14,2,"Poster session: presentations and discussion; prize","PLENARY"),(16,1,"Open 360° feedback round with Joel Zindel, the last debrief: closes the poster session and opens the apéro","PLENARY")],
    "Exam papers, jury, prize, clean-up checklist. Apéro ordered [TODO: catering]; evaluation survey sent after the course.", F22+" Apéro room [TODO: catering].")]),
 ]
 
@@ -105,38 +115,35 @@ OVERVIEW = {
     "title": "Overview: the four weeks at a glance (default plan)",
     "rows": [  # (label, [(Mon..Fri text, kind or None)])
         ("Week 1", [None, None, None, ("Welcome and introductory lecture; lab and biosafety; supervisors and groups; the pathway drawing and the menu choices", "PLENARY"),
-                    ("Hands-on cell culture; thaw and seed the group's stock flask; git and RStudio from scratch; plan committed", "EXP1")]),
-        ("Week 2", [("Other lectures", "BUFFER"), ("Morning: other lectures. 13:00 plate with the polarizer; dry lab", "EXP1"),
-                    ("Facility lecture; harvest, stain, fix", "EXP1"),
+                    ("Hands-on cell culture; thaw and seed the group's stock flask; git and RStudio from scratch; plan committed", "WET")]),
+        ("Week 2", [("Other lectures", "BUFFER"), ("Morning: other lectures. 13:00 plate with the polarizer; dry lab", "WET"),
+                    ("Facility lecture; harvest, stain, fix", "WET"),
                     ("Flow acquisition; FlowJo session; journal club and debrief: stick or pivot", "FACILITY"), ("Good Friday", "BUFFER")]),
         ("Easter", [("Break 26 Mar - 4 Apr; staff carry the stock flasks", "BUFFER"), None, None, None, None]),
         ("Week 3", [("Other lectures", "BUFFER"),
-                    ("Morning: other lectures. 13:00 plate with the chosen polarizer; passage the stock", "EXP3"),
-                    ("Challenge (overnight IL-6 default, 6 h TNF alternative); lecture; coat ELISA plates", "EXP3"),
-                    ("Harvest; ELISA with dry lab in the incubations", "EXP3"),
-                    ("ELISA analysis; poster: what is missing; debrief", "EXP3")]),
+                    ("Morning: other lectures. 13:00 plate with the chosen polarizer; passage the stock", "WET"),
+                    ("Challenge (overnight IL-6 default, 6 h TNF alternative); lecture; coat ELISA plates", "WET"),
+                    ("Harvest; ELISA with dry lab in the incubations", "WET"),
+                    ("ELISA analysis; poster: what is missing; debrief", "DRY")]),
         ("Week 4", [("Other lectures", "BUFFER"),
-                    ("Morning: other lectures. 13:00 optional repeat, further experiment, or dry lab", "EXT"),
-                    ("Optional harvest and ELISA; wrap up; publish or perish", "POSTER"),
-                    ("Wrap up: code, figures, poster; print when ready", "POSTER"),
+                    ("Morning: other lectures. 13:00 optional repeat, further experiment, or dry lab", "WET"),
+                    ("Optional harvest and ELISA; wrap up; publish or perish", "DRY"),
+                    ("Wrap up: code, figures, poster; print when ready", "DRY"),
                     ("Lab cleaning; finish the branch; written exam 13:00; poster session; 360° feedback; Apéro", "PLENARY")]),
     ],
     "foot": ["Course days run 08:00 to 17:00, Tuesdays from 13:00; Monday and Tuesday morning are the students' other "
              "lectures. Every full day opens with a self-study hour. All four groups follow the same plan, each at its "
              "own hood; see the week sheets.",
-             "Lectures and dry lab in conference room HPL F22, bench in HPL F27.2. Cutting Edge Immunology Seminar "
-             "Tue 16:30-17:30 in weeks 3 and 4."],
+             "Lectures and dry lab in conference room HPL F22, bench in HPL F27.2. Every course day closes with a "
+             "debrief with Joel Zindel, 16:30-17:00. Blue: wet lab, all units led by Franziska Ampenberger. Yellow: dry lab."],
 }
 
 LEGEND_TEXT = {
-    "B7": "Wet lab Exp 1: polarize and characterize (plate with the polarizer, harvest, stain, acquire)",
-    "B8": "Wet lab Exp 3: polarize and challenge (plate, stimulate, harvest, ELISA)",
-    "A8": "EXP3",
     "A2": "Built by tools/schedule/gantt_build.py on {today}. Hand edits are fine, but a rebuild overwrites the "
           "Overview and the week sheets; lasting changes go into the script. After editing, run "
           "stuff/tools/schedule/gantt2readme.py.",
     "B14": "One sheet per week: one column per day, one row per hour, 08:00 to 17:00 (Tuesdays from 13:00; Monday and Tuesday morning are the students' other lectures). Every full day opens with a self-study hour. Below the hour grid: a staff row and a resources row, one cell per day.",
-    "B15": "Lecture slots, the facility lecture, cytometer slots and the FlowJo session, journal club, the Tuesday Cutting Edge Immunology Seminar (16:30-17:30) in weeks 3 and 4, the publish-or-perish discussion, exam, poster session. Drawn by the teaching staff, dark cells, thick border, locked. Everything else is flexible.",
+    "B15": "Lecture slots, the facility lecture, cytometer slots and the FlowJo session, journal club, the daily debrief with Joel Zindel (16:30-17:00), the publish-or-perish discussion, exam, poster session. Drawn by the teaching staff, dark cells, thick border, locked. Everything else is flexible.",
     "B16": "Plenary sessions (dark cells, bold) are mandatory. All four groups follow the same plan. Each group "
            "has its own laminar flow hood in HPL F27.2, reserved all day every day, so bench work may shift with "
            "the supervisors' agreement. Lectures and dry lab in conference room HPL F22. Nobody submits a "
@@ -249,6 +256,13 @@ def main():
             del wb[name]
     legend = wb["Legend"]
     today = dt.date.today().isoformat()
+    for r, kind, txt in LEGEND:
+        style(legend.cell(row=r, column=1, value=kind), fill=FILL[kind], color=FONT_RGB.get(kind, "1A1A1A"))
+        legend.cell(row=r, column=2, value=txt)
+    for r in LEGEND_CLEAR:
+        for c in (1, 2):
+            cell = legend.cell(row=r, column=c, value=None)
+            cell.fill = PatternFill(fill_type=None)
     for ref, txt in LEGEND_TEXT.items():
         legend[ref] = txt.format(today=today)
     build_overview(wb)

@@ -103,6 +103,42 @@ branch, in RStudio or with `git switch 2027/group-a`.
 *Students never create branches. Branch rules with the supervisor as reviewer are set
 by Joel on github.com.*
 
+## 10. Your own branch: before you start, after a merge
+
+Staff work on their own branch from `dev`, named person/task, e.g.
+`romy/protocol-validation`, and open a pull request into `dev`.
+
+**Before you start working**, bring your branch up to date:
+```bash
+git switch romy/protocol-validation
+git pull --ff-only origin dev
+git push
+```
+*`--ff-only` only moves your branch forward to the current `dev` and never creates a
+merge commit. If it stops with an error, you have commits that are not on `dev` yet:
+`git pull --rebase origin dev`, or ask.*
+
+**After your pull request is merged**, either keep working on the same branch (update
+it as above) or start a fresh one for the next topic:
+```bash
+git fetch --prune
+git switch dev
+git pull --ff-only
+git switch -c romy/next-topic
+```
+*Old branches can then go: `git branch -d romy/old-topic` locally, and on github.com
+under Branches. Deleting a branch on GitHub never touches your computer: your local
+branch, worktrees and uncommitted changes stay.*
+
+**With Claude Code**, ask in plain words, e.g.:
+> My branch `romy/protocol-validation` was merged into dev. Fetch with prune, update
+> dev, and create a new branch `romy/next-topic` from it. Explain each command first.
+
+*Read what it proposes before you approve a delete, especially of a worktree with
+uncommitted changes. If your SSH key has a passphrase, Claude cannot type it: first
+run `ssh-add ~/.ssh/id_ed25519` once in your own terminal.*
+`[TODO: ssh-agent setup so that ssh-add is needed only once per restart]`
+
 ## If something goes wrong
 
 | Message | Meaning and fix |
@@ -113,3 +149,5 @@ by Joel on github.com.*
 | `repository rule violations` | A rule blocks this branch name: ask Joel. |
 | `a branch named ... already exists` | It is already on your computer: `git push -u origin 2027/group-X`. |
 | `claude: command not found` | Close and reopen the terminal after the install. |
+| `Not possible to fast-forward` | Your branch has commits that `dev` does not have: `git pull --rebase origin dev`, or ask. |
+| `cannot lock ref 'refs/heads/NAME/...'` | A branch called just `NAME` exists, so `NAME/task` is not allowed: rename the old one or pick another name. |

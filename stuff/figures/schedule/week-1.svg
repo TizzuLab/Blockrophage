@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 662" width="1200" height="662" font-family="Arial, Helvetica, sans-serif">
-<rect x="0" y="0" width="1200" height="662" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 644" width="1200" height="644" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1200" height="644" fill="#ffffff"/>
 <rect x="0" y="0" width="84" height="26" fill="#F2F2F2" stroke="#BFBFBF" stroke-width="0.8"/>
 <text x="6" y="18" font-size="12" fill="#1A1A1A" font-weight="bold">Time</text>
 <rect x="84.0" y="0" width="558.0" height="26" fill="#F2F2F2" stroke="#BFBFBF" stroke-width="0.8"/>
@@ -35,7 +35,7 @@
 <rect x="84.0" y="72" width="558.0" height="92" fill="#1F4E5F" stroke="#1A1A1A" stroke-width="2"/>
 <text x="90" y="115" font-size="12" fill="#FFFFFF" font-weight="bold">Welcome address and introductory lecture: macrophages, why they matter,</text>
 <text x="90" y="130" font-size="12" fill="#FFFFFF" font-weight="bold">why we do what we do (Joel Zindel), 09:00-10:15</text>
-<rect x="642.0" y="72" width="558.0" height="138" fill="#C6E0B4" stroke="#BFBFBF" stroke-width="0.8"/>
+<rect x="642.0" y="72" width="558.0" height="138" fill="#BDD7EE" stroke="#BFBFBF" stroke-width="0.8"/>
 <text x="648" y="130" font-size="12" fill="#1A1A1A">Hands-on cell culture with the staff culture: hood and sterile technique,</text>
 <text x="648" y="146" font-size="12" fill="#1A1A1A">microscope, C1 scrape, count, split and seed, cell counter. Then C1: thaw and</text>
 <text x="648" y="160" font-size="12" fill="#1A1A1A">seed your group&#x27;s stock flask (course passage 0). Lab tour.</text>
@@ -49,19 +49,25 @@
 <rect x="84.0" y="256" width="558.0" height="46" fill="#1F4E5F" stroke="#1A1A1A" stroke-width="2"/>
 <text x="90" y="274" font-size="12" fill="#FFFFFF" font-weight="bold">Introduction of the supervisors (what they do and why) and group</text>
 <text x="90" y="289" font-size="12" fill="#FFFFFF" font-weight="bold">formation</text>
-<rect x="642.0" y="256" width="558.0" height="184" fill="#FFE699" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="648" y="308" font-size="12" fill="#1A1A1A">Working with git and RStudio, step by step with the supervisors: GitHub account,</text>
-<text x="648" y="322" font-size="12" fill="#1A1A1A">install R, RStudio and Git if you did not at home, token, clone the course</text>
-<text x="648" y="338" font-size="12" fill="#1A1A1A">repository from RStudio, switch to your group&#x27;s branch, open the ELISA script and</text>
-<text x="648" y="352" font-size="12" fill="#1A1A1A">run it. Then the first commit: a new text file in notebooks/ with your first</text>
-<text x="648" y="368" font-size="12" fill="#1A1A1A">notes, saved under a name you like, committed as &quot;hello world&quot; and pushed to your</text>
-<text x="648" y="382" font-size="12" fill="#1A1A1A">branch. Then the rest of the environment with your AI tool. Group plan (the</text>
-<text x="648" y="398" font-size="12" fill="#1A1A1A">drawing and your menu choices) committed to the group branch at 17:00.</text>
-<rect x="84.0" y="302" width="558.0" height="138" fill="#FFE699" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="90" y="353" font-size="12" fill="#1A1A1A">Experiment planning with your supervisors: hand-draw the pathway you will test</text>
-<text x="90" y="368" font-size="12" fill="#1A1A1A">(ligand, receptor, output, how an inhibitor proves it, where the polarizer acts),</text>
-<text x="90" y="383" font-size="12" fill="#1A1A1A">pick your polarizer, stimulus and cytokine (C2, C4, C5) and your extension. Read</text>
-<text x="90" y="398" font-size="12" fill="#1A1A1A">C1 and C3 for Friday and Tuesday.</text>
+<rect x="642.0" y="256" width="558.0" height="138" fill="#FFE699" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="648" y="284" font-size="12" fill="#1A1A1A">Working with git and RStudio, step by step with the supervisors: GitHub account,</text>
+<text x="648" y="300" font-size="12" fill="#1A1A1A">install R, RStudio and Git if you did not at home, token, clone the course</text>
+<text x="648" y="314" font-size="12" fill="#1A1A1A">repository from RStudio, switch to your group&#x27;s branch, open the ELISA script and</text>
+<text x="648" y="330" font-size="12" fill="#1A1A1A">run it. Then the first commit: a new text file in notebooks/ with your first</text>
+<text x="648" y="344" font-size="12" fill="#1A1A1A">notes, saved under a name you like, committed as &quot;hello world&quot; and pushed to your</text>
+<text x="648" y="360" font-size="12" fill="#1A1A1A">branch. Then the rest of the environment with your AI tool. Group plan (the</text>
+<text x="648" y="374" font-size="12" fill="#1A1A1A">drawing and your menu choices) committed to the group branch by 16:30.</text>
+<rect x="84.0" y="302" width="558.0" height="92" fill="#FFE699" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="90" y="330" font-size="12" fill="#1A1A1A">Experiment planning with your supervisors: hand-draw the pathway you will test</text>
+<text x="90" y="345" font-size="12" fill="#1A1A1A">(ligand, receptor, output, how an inhibitor proves it, where the polarizer acts),</text>
+<text x="90" y="360" font-size="12" fill="#1A1A1A">pick your polarizer, stimulus and cytokine (C2, C4, C5) and your extension. Read</text>
+<text x="90" y="375" font-size="12" fill="#1A1A1A">C1 and C3 for Friday and Tuesday.</text>
+<rect x="84.0" y="394" width="558.0" height="46" fill="#1F4E5F" stroke="#1A1A1A" stroke-width="2"/>
+<text x="90" y="412" font-size="12" fill="#FFFFFF" font-weight="bold">16:00-16:30: finish and tidy up. 16:30-17:00: daily debrief with Joel</text>
+<text x="90" y="427" font-size="12" fill="#FFFFFF" font-weight="bold">Zindel: results of the day, problems, plan for tomorrow</text>
+<rect x="642.0" y="394" width="558.0" height="46" fill="#1F4E5F" stroke="#1A1A1A" stroke-width="2"/>
+<text x="648" y="412" font-size="12" fill="#FFFFFF" font-weight="bold">16:00-16:30: finish and tidy up. 16:30-17:00: daily debrief with Joel</text>
+<text x="648" y="427" font-size="12" fill="#FFFFFF" font-weight="bold">Zindel: results of the day, problems, plan for tomorrow</text>
 <rect x="84.0" y="440" width="558.0" height="72" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
 <text x="90" y="458" font-size="12" fill="#1A1A1A">Rooms, safety officer. Signed admission sheets collected at 12:00. Supervisors</text>
 <text x="90" y="473" font-size="12" fill="#1A1A1A">sit with their group from 14:00.</text>
@@ -69,7 +75,7 @@
 <text x="648" y="458" font-size="12" fill="#1A1A1A">One low-passage vial per group. Supervisors carry the stock flasks over the</text>
 <text x="648" y="473" font-size="12" fill="#1A1A1A">weekend and the break: split every 2 to 3 days, course passage counted from this</text>
 <text x="648" y="488" font-size="12" fill="#1A1A1A">thaw. Afternoon: one supervisor per two laptops; the 08:00 slot is the</text>
-<text x="648" y="503" font-size="12" fill="#1A1A1A">installation help desk for latecomers. Collect the plans at 17:00.</text>
+<text x="648" y="503" font-size="12" fill="#1A1A1A">installation help desk for latecomers. Collect the plans at 16:30.</text>
 <rect x="84.0" y="512" width="558.0" height="42" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
 <text x="90" y="530" font-size="12" fill="#1A1A1A">Conference room HPL F22 for lectures and dry lab.</text>
 <rect x="642.0" y="512" width="558.0" height="42" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
@@ -77,19 +83,13 @@
 <text x="648" y="545" font-size="12" fill="#1A1A1A">Conference room HPL F22 for lectures and dry lab. Own laptops, Wi-Fi.</text>
 <text x="4" y="578" font-size="12" font-weight="bold" fill="#1A1A1A">Legend</text>
 <rect x="4" y="586" width="26" height="13" fill="#1F4E5F" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="36" y="597" font-size="11" fill="#1A1A1A">Plenary, lecture, debrief (fixed)</text>
+<text x="36" y="597" font-size="11" fill="#1A1A1A">Plenary, lecture, debrief (fixed; debrief 16:30 with Joel Zindel)</text>
 <rect x="604" y="586" width="26" height="13" fill="#8B1E3F" stroke="#BFBFBF" stroke-width="0.8"/>
 <text x="636" y="597" font-size="11" fill="#1A1A1A">Facility slot: cytometer, facility lecture (fixed, reserved)</text>
-<rect x="4" y="604" width="26" height="13" fill="#C6E0B4" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="36" y="615" font-size="11" fill="#1A1A1A">Wet lab Exp 1: polarize and characterize (plate with the polarizer, harvest, stain, acquire)</text>
-<rect x="604" y="604" width="26" height="13" fill="#BDD7EE" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="636" y="615" font-size="11" fill="#1A1A1A">Wet lab Exp 3: polarize and challenge (plate, stimulate, harvest, ELISA)</text>
-<rect x="4" y="622" width="26" height="13" fill="#FFE699" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="36" y="633" font-size="11" fill="#1A1A1A">Dry lab and desk work: setup, analysis, planning</text>
-<rect x="604" y="622" width="26" height="13" fill="#D9C3E9" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="636" y="633" font-size="11" fill="#1A1A1A">Poster and writing: introduction, significance, figures</text>
-<rect x="4" y="640" width="26" height="13" fill="#F8CBAD" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="36" y="651" font-size="11" fill="#1A1A1A">Extension / nerd factor (group&#x27;s choice)</text>
-<rect x="604" y="640" width="26" height="13" fill="#EDEDED" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="636" y="651" font-size="11" fill="#1A1A1A">Buffer / free</text>
+<rect x="4" y="604" width="26" height="13" fill="#BDD7EE" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="36" y="615" font-size="11" fill="#1A1A1A">Wet lab (Franziska Ampenberger; incl. wet-lab nerd factor)</text>
+<rect x="604" y="604" width="26" height="13" fill="#FFE699" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="636" y="615" font-size="11" fill="#1A1A1A">Dry lab and desk work, poster</text>
+<rect x="4" y="622" width="26" height="13" fill="#EDEDED" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="36" y="633" font-size="11" fill="#1A1A1A">Buffer / free</text>
 </svg>
