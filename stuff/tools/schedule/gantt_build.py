@@ -37,9 +37,10 @@ FILL = {  # written into the Legend sheet, column A, by main()
 }
 # Since 2026-12-10 two colours for the students' own work: every wet-lab unit is blue (all led
 # by Franziska Ampenberger), every dry-lab and desk unit is yellow (poster work included).
+# Flow cytometry is red (Florian Mair): facility lecture, the staining day Wed 24 Mar, acquisition, FlowJo.
 LEGEND = [  # (row, kind, text); the README label is the text before the first ":" or " ("
     (5, "PLENARY", "Plenary, lecture, debrief (fixed; debrief 16:30 with Joel Zindel)"),
-    (6, "FACILITY", "Facility slot: cytometer, facility lecture (fixed, reserved)"),
+    (6, "FACILITY", "Flow cytometry (Florian Mair; facility lecture, staining day, cytometer, FlowJo)"),
     (7, "WET", "Wet lab (Franziska Ampenberger; incl. wet-lab nerd factor)"),
     (8, "DRY", "Dry lab and desk work, poster"),
     (9, "BUFFER", "Buffer / free"),
@@ -56,7 +57,7 @@ FIRST_HOUR_ROW = HEADER_ROWS + 1
 
 SUBTITLE = ("Dark cells in bold are plenary and mandatory. Everything else is the default plan for "
             "all four groups; each group has its own hood all day, so bench work may shift with your "
-            "supervisors' agreement. Blue: wet lab (Franziska Ampenberger). Yellow: dry lab. Every day closes "
+            "supervisors' agreement. Blue: wet lab (Franziska Ampenberger). Red: flow cytometry and the staining day (Florian Mair). Yellow: dry lab. Every day closes "
             "with a debrief with Joel Zindel at 16:30. Lectures and dry lab: conference room HPL F22. Bench: HPL F27.2.")
 
 LUNCH = (12, 1, "Lunch", "BUFFER")
@@ -82,8 +83,8 @@ SPEC = [
  dict(n=2, title="Week 2: polarize and characterize (Tue 23 - Thu 25 March 2027)", days=[
   ("Tue 23 Mar", True, [OTHER,LUNCH,(13,2,"C1 and C2: plate cells from your stock with the polarizer already in the seeding suspension. Vehicle control, M(pol) and LPS control on the flow plate (6- or 12-well). Plate-and-polarize in one step, about 19 h. Wet-lab goal: plate at a defined density with a stimulus.","WET"),(15,1,"Dry lab: scRNA-seq part 1, download and load the data, QC figure. If the bench runs over, the dry lab moves home.","DRY"),DEBRIEF],
    "Stock flasks counted per group at 12:30. Polarizers, vehicle and LPS at working concentration; plate maps checked before anyone pipettes.", HOODS+" Cell counter."),
-  ("Wed 24 Mar", False, [(9,1,"Facility lecture: flow cytometry and FlowJo (Florian Mair) [TODO: confirm slot]","FACILITY"),(10,2,"C3 Harvest the adherent cells, count, viability dye, Fc block, surface stain","WET"),LUNCH,
-   (13,2,"C3 continued: fix and perm, intracellular CD206 and Arg1, store at 4 °C until acquisition. Wet-lab goal: harvest, staining, fixation. Staining plan and FMOs in the notebook.","WET"),(15,1,"Dry lab: scRNA-seq part 1 continued; poster: draft the introduction. If the bench runs over, the dry lab moves home.","DRY"),DEBRIEF],
+  ("Wed 24 Mar", False, [(9,1,"Facility lecture: flow cytometry and FlowJo (Florian Mair) [TODO: confirm slot]","FACILITY"),(10,2,"C3 Harvest the adherent cells, count, viability dye, Fc block, surface stain","FACILITY"),LUNCH,
+   (13,2,"C3 continued: fix and perm, intracellular CD206 and Arg1, store at 4 °C until acquisition. Wet-lab goal: harvest, staining, fixation. Staining plan and FMOs in the notebook.","FACILITY"),(15,1,"Dry lab: scRNA-seq part 1 continued; poster: draft the introduction. If the bench runs over, the dry lab moves home.","DRY"),DEBRIEF],
    "Antibody panel, viability dye, fix/perm buffers, compensation beads. Nothing in the incubator but the stock flasks.", HOODS+" Cooled centrifuge. Fridge. "+F22),
   ("Thu 25 Mar", False, [(9,3,"C3 Acquisition at the facility, two batches of 1.5 h, two groups each [TODO: reservation]","FACILITY"),LUNCH,(13,3,"FlowJo session: gating, FMOs, export statistics; the first figure [TODO: check with Florian Mair the available teaching seats]. Wet-lab goal: acquisition and gating.","FACILITY"),
    (16,1,"16:00-16:30: journal club 1. 16:30-17:00: debrief with Joel Zindel: did the polarizer do what the menu says on this readout? Stick or pivot; decision in the group branch","PLENARY")],
@@ -117,7 +118,7 @@ OVERVIEW = {
         ("Week 1", [None, None, None, ("Welcome and introductory lecture; lab and biosafety; supervisors and groups; the pathway drawing and the menu choices", "PLENARY"),
                     ("Hands-on cell culture; thaw and seed the group's stock flask; git and RStudio from scratch; plan committed", "WET")]),
         ("Week 2", [("Other lectures", "BUFFER"), ("Morning: other lectures. 13:00 plate with the polarizer; dry lab", "WET"),
-                    ("Facility lecture; harvest, stain, fix", "WET"),
+                    ("Facility lecture; harvest, stain, fix", "FACILITY"),
                     ("Flow acquisition; FlowJo session; journal club and debrief: stick or pivot", "FACILITY"), ("Good Friday", "BUFFER")]),
         ("Easter", [("Break 26 Mar - 4 Apr; staff carry the stock flasks", "BUFFER"), None, None, None, None]),
         ("Week 3", [("Other lectures", "BUFFER"),
@@ -135,7 +136,7 @@ OVERVIEW = {
              "lectures. Every full day opens with a self-study hour. All four groups follow the same plan, each at its "
              "own hood; see the week sheets.",
              "Lectures and dry lab in conference room HPL F22, bench in HPL F27.2. Every course day closes with a "
-             "debrief with Joel Zindel, 16:30-17:00. Blue: wet lab, all units led by Franziska Ampenberger. Yellow: dry lab."],
+             "debrief with Joel Zindel, 16:30-17:00. Blue: wet lab, all units led by Franziska Ampenberger. Red: flow cytometry, the staining day included, led by Florian Mair. Yellow: dry lab."],
 }
 
 LEGEND_TEXT = {
