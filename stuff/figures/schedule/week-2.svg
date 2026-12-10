@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 713" width="1200" height="713" font-family="Arial, Helvetica, sans-serif">
-<rect x="0" y="0" width="1200" height="713" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 706" width="1200" height="706" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1200" height="706" fill="#ffffff"/>
 <rect x="0" y="0" width="84" height="26" fill="#F2F2F2" stroke="#BFBFBF" stroke-width="0.8"/>
 <text x="6" y="18" font-size="12" fill="#1A1A1A" font-weight="bold">Time</text>
 <rect x="84.0" y="0" width="372.0" height="26" fill="#F2F2F2" stroke="#BFBFBF" stroke-width="0.8"/>
@@ -22,14 +22,14 @@
 <text x="6" y="274" font-size="12" fill="#1A1A1A" font-weight="bold">13:00</text>
 <rect x="0" y="307" width="84" height="51" fill="#F2F2F2" stroke="#BFBFBF" stroke-width="0.8"/>
 <text x="6" y="325" font-size="12" fill="#1A1A1A" font-weight="bold">14:00</text>
-<rect x="0" y="358" width="84" height="46" fill="#F2F2F2" stroke="#BFBFBF" stroke-width="0.8"/>
+<rect x="0" y="358" width="84" height="57" fill="#F2F2F2" stroke="#BFBFBF" stroke-width="0.8"/>
 <text x="6" y="376" font-size="12" fill="#1A1A1A" font-weight="bold">15:00</text>
-<rect x="0" y="404" width="84" height="72" fill="#F2F2F2" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="6" y="422" font-size="12" fill="#1A1A1A" font-weight="bold">16:00</text>
-<rect x="0" y="476" width="84" height="72" fill="#F2F2F2" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="6" y="494" font-size="12" fill="#1A1A1A" font-weight="bold">Staff</text>
-<rect x="0" y="548" width="84" height="57" fill="#F2F2F2" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="6" y="566" font-size="12" fill="#1A1A1A" font-weight="bold">Resources</text>
+<rect x="0" y="415" width="84" height="72" fill="#F2F2F2" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="6" y="433" font-size="12" fill="#1A1A1A" font-weight="bold">16:00</text>
+<rect x="0" y="487" width="84" height="72" fill="#F2F2F2" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="6" y="505" font-size="12" fill="#1A1A1A" font-weight="bold">Staff</text>
+<rect x="0" y="559" width="84" height="57" fill="#F2F2F2" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="6" y="577" font-size="12" fill="#1A1A1A" font-weight="bold">Resources</text>
 <rect x="84.0" y="26" width="372.0" height="184" fill="#EDEDED" stroke="#BFBFBF" stroke-width="0.8"/>
 <text x="90" y="122" font-size="12" fill="#5A5A5A">Your other lectures (not course time)</text>
 <rect x="456.0" y="26" width="372.0" height="46" fill="#EDEDED" stroke="#BFBFBF" stroke-width="0.8"/>
@@ -44,7 +44,7 @@
 <rect x="828.0" y="72" width="372.0" height="138" fill="#8B1E3F" stroke="#1A1A1A" stroke-width="2"/>
 <text x="834" y="138" font-size="12" fill="#FFFFFF" font-weight="bold">C3 Acquisition at the facility, two batches of</text>
 <text x="834" y="153" font-size="12" fill="#FFFFFF" font-weight="bold">1.5 h, two groups each [TODO: reservation]</text>
-<rect x="456.0" y="118" width="372.0" height="92" fill="#C6E0B4" stroke="#BFBFBF" stroke-width="0.8"/>
+<rect x="456.0" y="118" width="372.0" height="92" fill="#BDD7EE" stroke="#BFBFBF" stroke-width="0.8"/>
 <text x="462" y="161" font-size="12" fill="#1A1A1A">C3 Harvest the adherent cells, count, viability dye,</text>
 <text x="462" y="176" font-size="12" fill="#1A1A1A">Fc block, surface stain</text>
 <rect x="84.0" y="210" width="372.0" height="46" fill="#EDEDED" stroke="#BFBFBF" stroke-width="0.8"/>
@@ -53,75 +53,77 @@
 <text x="462" y="228" font-size="12" fill="#5A5A5A">Lunch</text>
 <rect x="828.0" y="210" width="372.0" height="46" fill="#EDEDED" stroke="#BFBFBF" stroke-width="0.8"/>
 <text x="834" y="228" font-size="12" fill="#5A5A5A">Lunch</text>
-<rect x="84.0" y="256" width="372.0" height="102" fill="#C6E0B4" stroke="#BFBFBF" stroke-width="0.8"/>
+<rect x="84.0" y="256" width="372.0" height="102" fill="#BDD7EE" stroke="#BFBFBF" stroke-width="0.8"/>
 <text x="90" y="274" font-size="12" fill="#1A1A1A">C1 and C2: plate cells from your stock with the</text>
 <text x="90" y="289" font-size="12" fill="#1A1A1A">polarizer already in the seeding suspension. Vehicle</text>
 <text x="90" y="304" font-size="12" fill="#1A1A1A">control, M(pol) and LPS control on the flow plate (6-</text>
 <text x="90" y="319" font-size="12" fill="#1A1A1A">or 12-well). Plate-and-polarize in one step, about 19</text>
 <text x="90" y="334" font-size="12" fill="#1A1A1A">h. Wet-lab goal: plate at a defined density with a</text>
 <text x="90" y="349" font-size="12" fill="#1A1A1A">stimulus.</text>
-<rect x="456.0" y="256" width="372.0" height="102" fill="#C6E0B4" stroke="#BFBFBF" stroke-width="0.8"/>
+<rect x="456.0" y="256" width="372.0" height="102" fill="#BDD7EE" stroke="#BFBFBF" stroke-width="0.8"/>
 <text x="462" y="289" font-size="12" fill="#1A1A1A">C3 continued: fix and perm, intracellular CD206 and</text>
 <text x="462" y="304" font-size="12" fill="#1A1A1A">Arg1, store at 4 °C until acquisition. Wet-lab goal:</text>
 <text x="462" y="319" font-size="12" fill="#1A1A1A">harvest, staining, fixation. Staining plan and FMOs</text>
 <text x="462" y="334" font-size="12" fill="#1A1A1A">in the notebook.</text>
-<rect x="828.0" y="256" width="372.0" height="148" fill="#8B1E3F" stroke="#1A1A1A" stroke-width="2"/>
-<text x="834" y="312" font-size="12" fill="#FFFFFF" font-weight="bold">FlowJo session: gating, FMOs, export statistics;</text>
-<text x="834" y="327" font-size="12" fill="#FFFFFF" font-weight="bold">the first figure [TODO: check with Florian Mair</text>
-<text x="834" y="342" font-size="12" fill="#FFFFFF" font-weight="bold">the available teaching seats]. Wet-lab goal:</text>
-<text x="834" y="357" font-size="12" fill="#FFFFFF" font-weight="bold">acquisition and gating.</text>
-<rect x="84.0" y="358" width="372.0" height="118" fill="#FFE699" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="90" y="406" font-size="12" fill="#1A1A1A">Dry lab: scRNA-seq part 1, download and load the</text>
-<text x="90" y="422" font-size="12" fill="#1A1A1A">data, QC figure. If the bench runs over, the dry lab</text>
-<text x="90" y="436" font-size="12" fill="#1A1A1A">moves home.</text>
-<rect x="456.0" y="358" width="372.0" height="118" fill="#FFE699" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="462" y="406" font-size="12" fill="#1A1A1A">Dry lab: scRNA-seq part 1 continued; poster: draft</text>
-<text x="462" y="422" font-size="12" fill="#1A1A1A">the introduction. If the bench runs over, the dry lab</text>
-<text x="462" y="436" font-size="12" fill="#1A1A1A">moves home.</text>
-<rect x="828.0" y="404" width="372.0" height="72" fill="#1F4E5F" stroke="#1A1A1A" stroke-width="2"/>
-<text x="834" y="422" font-size="12" fill="#FFFFFF" font-weight="bold">Journal club 1 and debrief in one session: did</text>
-<text x="834" y="437" font-size="12" fill="#FFFFFF" font-weight="bold">the polarizer do what the menu says on this</text>
-<text x="834" y="452" font-size="12" fill="#FFFFFF" font-weight="bold">readout? Stick or pivot; decision in the group</text>
-<text x="834" y="467" font-size="12" fill="#FFFFFF" font-weight="bold">branch</text>
-<rect x="84.0" y="476" width="372.0" height="72" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="90" y="494" font-size="12" fill="#1A1A1A">Stock flasks counted per group at 12:30. Polarizers,</text>
-<text x="90" y="509" font-size="12" fill="#1A1A1A">vehicle and LPS at working concentration; plate maps</text>
-<text x="90" y="524" font-size="12" fill="#1A1A1A">checked before anyone pipettes.</text>
-<rect x="456.0" y="476" width="372.0" height="72" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="462" y="494" font-size="12" fill="#1A1A1A">Antibody panel, viability dye, fix/perm buffers,</text>
-<text x="462" y="509" font-size="12" fill="#1A1A1A">compensation beads. Nothing in the incubator but the</text>
-<text x="462" y="524" font-size="12" fill="#1A1A1A">stock flasks.</text>
-<rect x="828.0" y="476" width="372.0" height="72" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="834" y="494" font-size="12" fill="#1A1A1A">Escort the groups to the facility. Stock flasks:</text>
-<text x="834" y="509" font-size="12" fill="#1A1A1A">split, two or three backup vials to -80 per group,</text>
-<text x="834" y="524" font-size="12" fill="#1A1A1A">carried over the break by the staff. Easter: no</text>
-<text x="834" y="539" font-size="12" fill="#1A1A1A">course.</text>
-<rect x="84.0" y="548" width="372.0" height="57" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="90" y="566" font-size="12" fill="#1A1A1A">4 hoods HPL F27.2, one per group, available at all</text>
-<text x="90" y="581" font-size="12" fill="#1A1A1A">times. Cell counter.</text>
-<rect x="456.0" y="548" width="372.0" height="57" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="462" y="566" font-size="12" fill="#1A1A1A">4 hoods HPL F27.2, one per group, available at all</text>
-<text x="462" y="581" font-size="12" fill="#1A1A1A">times. Cooled centrifuge. Fridge. Conference room HPL</text>
-<text x="462" y="596" font-size="12" fill="#1A1A1A">F22 for lectures and dry lab.</text>
-<rect x="828.0" y="548" width="372.0" height="57" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="834" y="566" font-size="12" fill="#1A1A1A">Cytometer: 2 slots of 1.5 h [TODO: facility].</text>
-<text x="834" y="581" font-size="12" fill="#1A1A1A">Conference room HPL F22 for lectures and dry lab.</text>
-<text x="834" y="596" font-size="12" fill="#1A1A1A">FlowJo seats [TODO].</text>
-<text x="4" y="629" font-size="12" font-weight="bold" fill="#1A1A1A">Legend</text>
-<rect x="4" y="637" width="26" height="13" fill="#1F4E5F" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="36" y="648" font-size="11" fill="#1A1A1A">Plenary, lecture, debrief (fixed)</text>
-<rect x="604" y="637" width="26" height="13" fill="#8B1E3F" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="636" y="648" font-size="11" fill="#1A1A1A">Facility slot: cytometer, facility lecture (fixed, reserved)</text>
-<rect x="4" y="655" width="26" height="13" fill="#C6E0B4" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="36" y="666" font-size="11" fill="#1A1A1A">Wet lab Exp 1: polarize and characterize (plate with the polarizer, harvest, stain, acquire)</text>
-<rect x="604" y="655" width="26" height="13" fill="#BDD7EE" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="636" y="666" font-size="11" fill="#1A1A1A">Wet lab Exp 3: polarize and challenge (plate, stimulate, harvest, ELISA)</text>
-<rect x="4" y="673" width="26" height="13" fill="#FFE699" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="36" y="684" font-size="11" fill="#1A1A1A">Dry lab and desk work: setup, analysis, planning</text>
-<rect x="604" y="673" width="26" height="13" fill="#D9C3E9" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="636" y="684" font-size="11" fill="#1A1A1A">Poster and writing: introduction, significance, figures</text>
-<rect x="4" y="691" width="26" height="13" fill="#F8CBAD" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="36" y="702" font-size="11" fill="#1A1A1A">Extension / nerd factor (group&#x27;s choice)</text>
-<rect x="604" y="691" width="26" height="13" fill="#EDEDED" stroke="#BFBFBF" stroke-width="0.8"/>
-<text x="636" y="702" font-size="11" fill="#1A1A1A">Buffer / free</text>
+<rect x="828.0" y="256" width="372.0" height="159" fill="#8B1E3F" stroke="#1A1A1A" stroke-width="2"/>
+<text x="834" y="318" font-size="12" fill="#FFFFFF" font-weight="bold">FlowJo session: gating, FMOs, export statistics;</text>
+<text x="834" y="332" font-size="12" fill="#FFFFFF" font-weight="bold">the first figure [TODO: check with Florian Mair</text>
+<text x="834" y="348" font-size="12" fill="#FFFFFF" font-weight="bold">the available teaching seats]. Wet-lab goal:</text>
+<text x="834" y="362" font-size="12" fill="#FFFFFF" font-weight="bold">acquisition and gating.</text>
+<rect x="84.0" y="358" width="372.0" height="57" fill="#FFE699" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="90" y="376" font-size="12" fill="#1A1A1A">Dry lab: scRNA-seq part 1, download and load the</text>
+<text x="90" y="391" font-size="12" fill="#1A1A1A">data, QC figure. If the bench runs over, the dry lab</text>
+<text x="90" y="406" font-size="12" fill="#1A1A1A">moves home.</text>
+<rect x="456.0" y="358" width="372.0" height="57" fill="#FFE699" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="462" y="376" font-size="12" fill="#1A1A1A">Dry lab: scRNA-seq part 1 continued; poster: draft</text>
+<text x="462" y="391" font-size="12" fill="#1A1A1A">the introduction. If the bench runs over, the dry lab</text>
+<text x="462" y="406" font-size="12" fill="#1A1A1A">moves home.</text>
+<rect x="84.0" y="415" width="372.0" height="72" fill="#1F4E5F" stroke="#1A1A1A" stroke-width="2"/>
+<text x="90" y="433" font-size="12" fill="#FFFFFF" font-weight="bold">16:00-16:30: finish and tidy up. 16:30-17:00:</text>
+<text x="90" y="448" font-size="12" fill="#FFFFFF" font-weight="bold">daily debrief with Joel Zindel: results of the</text>
+<text x="90" y="463" font-size="12" fill="#FFFFFF" font-weight="bold">day, problems, plan for tomorrow</text>
+<rect x="456.0" y="415" width="372.0" height="72" fill="#1F4E5F" stroke="#1A1A1A" stroke-width="2"/>
+<text x="462" y="433" font-size="12" fill="#FFFFFF" font-weight="bold">16:00-16:30: finish and tidy up. 16:30-17:00:</text>
+<text x="462" y="448" font-size="12" fill="#FFFFFF" font-weight="bold">daily debrief with Joel Zindel: results of the</text>
+<text x="462" y="463" font-size="12" fill="#FFFFFF" font-weight="bold">day, problems, plan for tomorrow</text>
+<rect x="828.0" y="415" width="372.0" height="72" fill="#1F4E5F" stroke="#1A1A1A" stroke-width="2"/>
+<text x="834" y="433" font-size="12" fill="#FFFFFF" font-weight="bold">16:00-16:30: journal club 1. 16:30-17:00:</text>
+<text x="834" y="448" font-size="12" fill="#FFFFFF" font-weight="bold">debrief with Joel Zindel: did the polarizer do</text>
+<text x="834" y="463" font-size="12" fill="#FFFFFF" font-weight="bold">what the menu says on this readout? Stick or</text>
+<text x="834" y="478" font-size="12" fill="#FFFFFF" font-weight="bold">pivot; decision in the group branch</text>
+<rect x="84.0" y="487" width="372.0" height="72" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="90" y="505" font-size="12" fill="#1A1A1A">Stock flasks counted per group at 12:30. Polarizers,</text>
+<text x="90" y="520" font-size="12" fill="#1A1A1A">vehicle and LPS at working concentration; plate maps</text>
+<text x="90" y="535" font-size="12" fill="#1A1A1A">checked before anyone pipettes.</text>
+<rect x="456.0" y="487" width="372.0" height="72" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="462" y="505" font-size="12" fill="#1A1A1A">Antibody panel, viability dye, fix/perm buffers,</text>
+<text x="462" y="520" font-size="12" fill="#1A1A1A">compensation beads. Nothing in the incubator but the</text>
+<text x="462" y="535" font-size="12" fill="#1A1A1A">stock flasks.</text>
+<rect x="828.0" y="487" width="372.0" height="72" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="834" y="505" font-size="12" fill="#1A1A1A">Escort the groups to the facility. Stock flasks:</text>
+<text x="834" y="520" font-size="12" fill="#1A1A1A">split, two or three backup vials to -80 per group,</text>
+<text x="834" y="535" font-size="12" fill="#1A1A1A">carried over the break by the staff. Easter: no</text>
+<text x="834" y="550" font-size="12" fill="#1A1A1A">course.</text>
+<rect x="84.0" y="559" width="372.0" height="57" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="90" y="577" font-size="12" fill="#1A1A1A">4 hoods HPL F27.2, one per group, available at all</text>
+<text x="90" y="592" font-size="12" fill="#1A1A1A">times. Cell counter.</text>
+<rect x="456.0" y="559" width="372.0" height="57" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="462" y="577" font-size="12" fill="#1A1A1A">4 hoods HPL F27.2, one per group, available at all</text>
+<text x="462" y="592" font-size="12" fill="#1A1A1A">times. Cooled centrifuge. Fridge. Conference room HPL</text>
+<text x="462" y="607" font-size="12" fill="#1A1A1A">F22 for lectures and dry lab.</text>
+<rect x="828.0" y="559" width="372.0" height="57" fill="#FAFAFA" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="834" y="577" font-size="12" fill="#1A1A1A">Cytometer: 2 slots of 1.5 h [TODO: facility].</text>
+<text x="834" y="592" font-size="12" fill="#1A1A1A">Conference room HPL F22 for lectures and dry lab.</text>
+<text x="834" y="607" font-size="12" fill="#1A1A1A">FlowJo seats [TODO].</text>
+<text x="4" y="640" font-size="12" font-weight="bold" fill="#1A1A1A">Legend</text>
+<rect x="4" y="648" width="26" height="13" fill="#1F4E5F" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="36" y="659" font-size="11" fill="#1A1A1A">Plenary, lecture, debrief (fixed; debrief 16:30 with Joel Zindel)</text>
+<rect x="604" y="648" width="26" height="13" fill="#8B1E3F" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="636" y="659" font-size="11" fill="#1A1A1A">Facility slot: cytometer, facility lecture (fixed, reserved)</text>
+<rect x="4" y="666" width="26" height="13" fill="#BDD7EE" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="36" y="677" font-size="11" fill="#1A1A1A">Wet lab (Franziska Ampenberger; incl. wet-lab nerd factor)</text>
+<rect x="604" y="666" width="26" height="13" fill="#FFE699" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="636" y="677" font-size="11" fill="#1A1A1A">Dry lab and desk work, poster</text>
+<rect x="4" y="684" width="26" height="13" fill="#EDEDED" stroke="#BFBFBF" stroke-width="0.8"/>
+<text x="36" y="695" font-size="11" fill="#1A1A1A">Buffer / free</text>
 </svg>

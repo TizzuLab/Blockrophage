@@ -52,7 +52,7 @@ polarization, phenotype, challenge, readout. X-files are optional extensions
   (C2); C3 harvests, stains and fixes on Wednesday, acquires on Thursday morning.
 - Exp 3 (week 3): C1 plates on Tuesday 13:00 with the polarizer (C2); C4
   challenges on Wednesday 09:00, overnight (default) or 6 h; C5 plates are coated
-  on Wednesday 16:30 and run on Thursday. X04 (extension) runs on the same
+  on Wednesday 15:30 and run on Thursday. X04 (extension) runs on the same
   supernatants.
 - X02 needs a cytometer slot on the day the peritoneal cells are available; X03
   tissue must reach the facility in week 1. Both depend on surplus primary material
