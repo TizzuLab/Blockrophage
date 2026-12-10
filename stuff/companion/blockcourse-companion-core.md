@@ -337,7 +337,7 @@ F27.2, where each group has its own laminar flow hood reserved all day, every da
 
 #### Week 2: polarize and characterize (Tue 23 - Thu 25 March 2027)
 
-![Week 2: polarize and characterize (Tue 23 - Thu 25 March 2027)](stuff/figures/schedule/week-2.svg?v=4d11c3f2)
+![Week 2: polarize and characterize (Tue 23 - Thu 25 March 2027)](stuff/figures/schedule/week-2.svg?v=488d929d)
 
 #### Week 3: polarize and challenge (Tue 6 - Fri 9 April 2027)
 
@@ -542,15 +542,13 @@ You agree to this with the [admission sheet](safety/README.md) (section 3).
 - Human data: no fixed human dataset; groups may choose one for the "your field" extension.
 - GitHub organisation setup: student accounts, group branches, branch rulesets with
   the supervisor as required reviewer; a short git training for the supervisors.
-- Flow facility: cytometer slots, facility lecture slot, FlowJo seats and where they run.
+- Flow facility: Florian Mair's lecture slides (Wed 24 March) to be added to the repository.
 - qPCR: extension (current plan) or core.
 - Datasets: core and extension run from GEO (done); answer-key repository.
 - Surplus primary material for the extensions.
 - Pinned environment, fallback environment, AI tool licensing for students.
 - Recognition of extensions (points or otherwise), atlas platform, prize and funding,
-  grading rules for block courses; exam duration and room.
-- Cytometer slots and FlowJo teaching seats for Thu 25 March, facility lecture slot
-  Wed 24 March 09:00 (Florian Mair).
+  grading rules for block courses; exam room.
 - Plate-and-polarize in one step and the polarizer doses: run once on the course
   stock before March.
 - February email to the enrolled students: install R, RStudio and Git, create a
@@ -620,7 +618,7 @@ dark (plenary) blocks are mandatory, everything else is the default plan for all
 - 10:00-12:00: [Flow cytometry] C3 Harvest the adherent cells, count, viability dye, Fc block, surface stain
 - 12:00-13:00: Lunch (flexible during incubation)
 - 13:00-16:00: [Flow cytometry] C3 continued: fix and perm, intracellular CD206 and Arg1, store at 4 °C until acquisition; the time until 16:00 is buffer. Wet-lab goal: harvest, staining, fixation. Staining plan and FMOs in the notebook.
-- 16:00-17:00: [Flow cytometry] Introduction to data analysis and plan for tomorrow (Florian Mair)
+- 16:00-17:00: [Flow cytometry] Introduction to data analysis and plan for tomorrow (Florian Mair), including how to request your FlowJo trial licence: install it on your laptop tonight
 - Staff: Additional person for the flow staining: Agnes. Antibody panel, viability dye, fix/perm buffers, compensation beads. Nothing in the incubator but the stock flasks.
 - Resources: 4 hoods HPL F27.2, one per group, available at all times. Cooled centrifuge. Fridge. Conference room HPL F22 for lectures and dry lab.
 
@@ -629,10 +627,10 @@ dark (plenary) blocks are mandatory, everything else is the default plan for all
 - 08:00-09:00: Self-study: reading for the day, notebook, group branch
 - 09:00-12:00: [Flow cytometry] C3 Acquisition at the facility, two batches of 1.5 h, two groups each
 - 12:00-13:00: Lunch
-- 13:00-16:00: [Flow cytometry] FlowJo session: gating, FMOs, export statistics; the first figure [TODO: check with Florian Mair the available teaching seats]. Wet-lab goal: acquisition and gating.
+- 13:00-16:00: [Flow cytometry] FlowJo session on your own laptop with your FlowJo trial licence: gating, FMOs, export statistics; the first figure. Wet-lab goal: acquisition and gating.
 - 16:00-17:00: [Plenary, lecture, debrief] 16:00-16:30: journal club 1. 16:30-17:00: debrief: did the polarizer do what the menu says on this readout? Stick or pivot; decision in the group branch
 - Staff: Additional person for the acquisition (spectral flow cytometry): Agnes. Escort the groups to the facility. Stock flasks: split, two or three backup vials to -80 per group, carried over the break by the staff. Easter: no course.
-- Resources: Cytometer: 2 slots of 1.5 h, reserved. Conference room HPL F22 for lectures and dry lab. FlowJo seats [TODO].
+- Resources: Cytometer: 2 slots of 1.5 h, reserved. Conference room HPL F22 for lectures and dry lab. FlowJo trial licence on every student laptop.
 
 #### Week 3: polarize and challenge (Tue 6 - Fri 9 April 2027)
 
@@ -754,7 +752,7 @@ polarization, phenotype, challenge, readout. X-files are optional extensions
 |---|---|---|---|---|---|
 | [C1](C1_j774_culture.md) | J774A.1 culture: thaw, split, seed | week 1 Friday (thaw the stock flask); Exp 1 and 3 plating; passaging | 45 min for the thaw, 45 min per split or seeding | the flask lives the whole course; a seeded plate is used the next morning | hood, incubator, centrifuge, counter, microscope |
 | [C2](C2_polarization.md) | Polarization: the menu | Exp 1, Exp 3 | 30 min, at seeding | about 19 h, Tue to Wed | hood, incubator, vortex |
-| [C3](C3_flow_cytometry.md) | Flow cytometry of polarized J774A.1 cells | Exp 1 (week 2), X02 | 2 h stain + 1 h acquisition | half day | hood, cooled plate centrifuge, heating block, cytometer slot, FlowJo seat |
+| [C3](C3_flow_cytometry.md) | Flow cytometry of polarized J774A.1 cells | Exp 1 (week 2), X02 | 2 h stain + 1 h acquisition | half day | hood, cooled plate centrifuge, heating block, cytometer slot, FlowJo trial licence |
 | [C4](C4_prr_challenge.md) | Danger-signal challenge: PAMPs, DAMPs, inhibitors | Exp 3 (week 3 Wed) | 45 min + 45 min harvest | 16 h overnight (default) or 6 h | hood, incubator, plate centrifuge, −20 °C, −80 °C |
 | [C5](C5_elisa.md) | ELISA IL-6 (default) or TNF | Exp 3 (week 3 Thu) | 3–4 h + coating the day before | 2 days | plate reader (450 nm), multichannel pipette |
 
@@ -1831,7 +1829,7 @@ supernatants and lysates.
 | Used in | Exp 1 (core: polarized J774A.1 cells on the minimal panel, week 2); X02 (extension: peritoneal cells on the full panel, listed in X02) |
 | Hands-on time | 3 h staining including fixation and permeabilization, 1 h acquisition |
 | Wall-clock time | half a day; fixed samples can be acquired the next day |
-| Resources | hood, cooled centrifuge with plate rotor, heating block, BD FACSymphony A5 SE slot reserved by the facility (Thu 25 March), FlowJo seat |
+| Resources | hood, cooled centrifuge with plate rotor, heating block, BD FACSymphony A5 SE slot reserved by the facility (Thu 25 March), FlowJo trial licence on your laptop |
 | Depends on | C2 unchallenged 6-well per state, 24 h after polarization |
 | Lab SOP | Zindel lab "Flow cytometry" (v2.0, 2026-02-16) and "Flow cytometry antibody titration" (v1.0, 2025-08-22); panels in the lab's panel workbook (macrophage polarization panels, version 18.11.2026). The SOP wins over this page. |
 
@@ -1941,8 +1939,9 @@ Reagents:
 ### Before you start
 
 - Cytometer slot confirmed: Thursday 25 March, two batches of 1.5 h, two groups
-  each. FlowJo session the same afternoon, teaching
-  seats `[TODO: check with Florian Mair]`.
+  each. FlowJo session the same afternoon, on your own
+  laptop with a FlowJo trial licence: request it as Florian Mair shows on Wednesday
+  at 16:00, and install it that evening.
 - Staining plan in the notebook: samples, unstained, live/dead control, single
   stains on beads, FMOs for CD86 and Arg1 (and for MHCII and CD206 if the wells
   allow).
@@ -2048,8 +2047,8 @@ then fixation and permeabilization, then the intracellular antibodies (CD206, Ar
 
 ### Output
 
-FCS files, compensation matrix, staining plan. Gating in FlowJo (licences from the
-facility `[TODO: confirm seats and whether they run on student laptops]`); export
+FCS files, compensation matrix, staining plan. Gating in FlowJo, on your own laptop with a
+FlowJo trial licence (Florian Mair shows how to request it on Wednesday 16:00); export
 gated population statistics as CSV into the notebook. Do not try to gate in R.
 
 ---
